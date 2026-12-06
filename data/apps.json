@@ -1210,7 +1210,7 @@
     },
     {
       "id": "oeniscan",
-      "nom": "Oeniscan",
+      "nom": "Œniscan",
       "couleur": "#5a3e9c",
       "resume": "Lecture d'étiquettes de vin par photo, avec ou sans IA.",
       "type": "pwa",
