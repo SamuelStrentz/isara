@@ -1,4 +1,4 @@
-# Isara v0.1.0
+# Isara v0.2.0
 
 Le tableau de bord de nos applications : version actuelle, liens, téléchargements APK/EXE, historique des versions et feuille de route. C'est une PWA installable sur téléphone et sur PC, hébergée sur GitHub Pages.
 
@@ -11,57 +11,50 @@ Le tableau de bord de nos applications : version actuelle, liens, téléchargeme
 
 Sur Android (Chrome) : menu ⋮ → **Installer l'application**. Sur iPhone (Safari) : Partager → **Sur l'écran d'accueil**. Sur PC (Chrome/Edge) : icône d'installation dans la barre d'adresse.
 
-## Ajouter un APK ou un EXE
+## Modifier le site depuis le téléphone ou le PC
 
-1. Dépose le fichier dans `telechargements/<appli>/` (voir `telechargements/LISEZMOI.md`).
-2. Dans `data/apps.json`, remplis le champ `fichier` de la plateforme :
+Tout se modifie depuis Isara : fiches, versions, notes, feuille de route, ajout d'applis, textes de l'accueil, et envoi des APK/EXE. Chaque enregistrement écrit dans le dépôt GitHub, puis le site public se met à jour tout seul en 1 à 2 minutes.
 
-```json
-"telechargements": [
-  { "plateforme": "Windows", "fichier": "telechargements/insomnia/Insomnia-1.4-setup.exe" }
-]
-```
+### 1. Créer le jeton GitHub (une fois, environ 2 minutes)
 
-Fichier de plus de 100 Mo : mets-le dans une Release GitHub et colle son lien `https://…` à la place.
+Le jeton est une clé qui permet à Isara d'écrire dans **ce dépôt uniquement**.
 
-## Ajouter le lien d'une PWA
+1. Sur github.com, connecté : clique sur ta photo en haut à droite → **Settings**.
+2. Tout en bas du menu de gauche : **Developer settings** → **Personal access tokens** → **Fine-grained tokens** → **Generate new token**.
+3. Remplis :
+   - **Token name** : `Isara`
+   - **Expiration** : 1 an, par exemple (tu en recréeras un ensuite).
+   - **Repository access** : **Only select repositories**, puis choisis le dépôt d'Isara.
+   - **Permissions** → **Repository permissions** → **Contents** : **Read and write**. Ne touche à rien d'autre.
+4. **Generate token**, puis copie le jeton (il commence par `github_pat_`). GitHub ne le montre qu'une fois.
 
-Dans `data/apps.json`, champ `ouvrir` de l'appli :
+### 2. Connecter Isara
 
-```json
-"ouvrir": "https://<ton-compte>.github.io/macroc/"
-```
+1. Sur le site, en bas de page : **Modifier le site**.
+2. Compte et dépôt sont pré-remplis. Colle le jeton, puis **Tester et enregistrer**.
+3. Un bouton **Modifier** apparaît sur chaque fiche, et **+ Ajouter une appli** sur l'accueil.
 
-## Ajouter une nouvelle version d'une appli
+Fais-le sur chaque appareil (téléphone, PC) : le jeton reste sur l'appareil, il n'est jamais publié. Sur un appareil prêté, utilise **Oublier le jeton sur cet appareil** dans Réglages. Si tu perds le téléphone, supprime le jeton sur GitHub (même page qu'à l'étape 1).
 
-1. Mets à jour le champ `version` de l'appli.
-2. Ajoute un bloc **en haut** de sa liste `versions` (la plus récente en premier) :
+### 3. Ajouter un APK ou un EXE
 
-```json
-{
-  "version": "0.10",
-  "date": "8 déc. 2026",
-  "titre": "Lot 10",
-  "nouveautes": ["…"],
-  "correctifs": ["…"]
-}
-```
+Dans **Modifier** → **Téléchargements** : **Choisir un fichier**, puis **Enregistrer**. Le fichier part dans `telechargements/<appli>/` et le bouton de téléchargement apparaît sur la fiche.
 
-`titre` est facultatif. La date est un texte libre (« ≈ 24 nov. 2026 » fonctionne).
+Limite : 95 Mo par fichier (GitHub refuse au-delà de 100 Mo). Pour un fichier plus lourd, crée une **Release** sur GitHub (lien dans l'éditeur), glisse le fichier dedans, publie, puis copie le lien du fichier et colle-le dans **Fichier ou lien**.
 
-## Feuille de route
+### 4. Ajouter une version
 
-Liste `feuille_de_route` de l'appli :
+**Modifier** → **+ Nouvelle version (en haut)** : numéro, date, nouveautés et correctifs (une ligne par élément). Pense à mettre à jour **Version actuelle** dans la fiche.
+
+## Modifier à la main (facultatif)
+
+Tout est aussi dans `data/apps.json`. Une version :
 
 ```json
-{ "cible": "1.5", "statut": "prévu", "titre": "Copier-coller de clips" }
+{ "version": "0.10", "date": "8 déc. 2026", "titre": "Lot 10", "nouveautes": ["…"], "correctifs": ["…"] }
 ```
 
-`statut` : `piste` (idée), `prévu`, `en cours` ou `fait`. `cible` est facultatif.
-
-## Ajouter une appli
-
-Copie le bloc d'une appli existante dans `apps`, change `id` (minuscules, sans espace, sert d'adresse : `#mon-appli`), `nom`, `couleur`, et `type` : `pwa` (versions 0.x) ou `exe` (APK/EXE, versions 1.x).
+Une étape de feuille de route : `{ "cible": "1.5", "statut": "prévu", "titre": "…" }`, avec `statut` parmi `piste`, `prévu`, `en cours`, `fait`.
 
 ## Publier une nouvelle version d'Isara
 
@@ -79,10 +72,11 @@ data/apps.json           toutes les données (à éditer)
 sw.js                    service worker (hors ligne, mises à jour)
 manifest.webmanifest     installation comme appli
 icons/                   logo et icônes
-telechargements/         APK et EXE
+telechargements/         APK et EXE (un dossier par appli)
 .github/workflows/deploy.yml   déploiement GitHub Pages
 ```
 
 ## Historique d'Isara
 
+- **0.2.0** (6 déc. 2026) : modification de tout le site depuis Isara (fiches, versions, feuille de route, applis, textes), envoi des APK/EXE dans le dépôt, historique de Reflex.
 - **0.1.0** (6 déc. 2026) : première version. Fiches des 8 applis, historique des versions repris du document fourni, feuille de route, emplacements APK/EXE, installation hors ligne, déploiement GitHub Actions.
