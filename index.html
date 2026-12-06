@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Isara</title>
+<meta name="description" content="Toutes les applis Isara : versions, téléchargements, historique et feuille de route.">
+<meta name="theme-color" content="#164a5c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Isara">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#" aria-label="Isara, accueil">
+    <img class="tile" src="icons/icon-192.png" alt="" width="44" height="44">
+    <img class="name name-l" src="icons/isara-nom.png" alt="Isara" height="22">
+    <img class="name name-d" src="icons/isara-nom-clair.png" alt="" height="22">
+  </a>
+  <span class="ver" id="ver"></span>
+</header>
+
+<main id="vue-accueil" class="wrap">
+  <section class="intro">
+    <h1>Nos applications</h1>
+    <p class="sum" id="sum">Chargement…</p>
+  </section>
+  <div class="bar">
+    <input id="q" type="search" placeholder="Chercher une appli" aria-label="Chercher une appli" autocomplete="off">
+    <div class="chips" role="group" aria-label="Filtrer">
+      <button class="chip" data-f="tout" aria-pressed="true">Toutes</button>
+      <button class="chip" data-f="pwa" aria-pressed="false">PWA</button>
+      <button class="chip" data-f="exe" aria-pressed="false">À installer</button>
+    </div>
+  </div>
+  <div id="list"></div>
+</main>
+
+<main id="vue-fiche" class="wrap" hidden></main>
+
+<footer class="foot">
+  <span id="foot"></span>
+</footer>
+
+<div class="maj" id="maj" hidden>
+  <span>Une nouvelle version d'Isara est prête.</span>
+  <button id="maj-ok">Mettre à jour</button>
+</div>
+
+<noscript><p class="wrap">Isara a besoin de JavaScript pour s'afficher.</p></noscript>
+<script src="js/app.js"></script>
+</body>
+</html>

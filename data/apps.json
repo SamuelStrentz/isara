@@ -1,0 +1,374 @@
+{
+  "maj": "2026-12-06",
+  "apps": [
+    {
+      "id": "insomnia",
+      "nom": "Insomnia",
+      "couleur": "#33508f",
+      "resume": "Station audio : pistes audio et MIDI, mixeur, effets VST3, éditeur MIDI.",
+      "type": "exe",
+      "plateformes": ["Windows"],
+      "version": "1.4",
+      "ouvrir": "",
+      "telechargements": [
+        { "plateforme": "Windows", "fichier": "" }
+      ],
+      "remarque": "Les versions s'appelaient 0.1 à 0.5 pendant le développement : penser à corriger le numéro dans CMakeLists.txt.",
+      "versions": [
+        {
+          "version": "1.4", "date": "4 déc. 2026",
+          "nouveautes": ["Projets récents au clic droit sur l'icône de la barre des tâches", "Bouton Tap pour le tempo", "Liste des effets triée par ordre alphabétique, avec glisser-déposer", "Suivi de justesse (topline)", "Barre de transport dans l'éditeur MIDI", "Bouton de retour d'écoute par piste"],
+          "correctifs": ["Souffle dans les enceintes : le retour d'écoute est désormais coupé par défaut", "Une piste dupliquée prend le prochain numéro et garde son entrée", "La fenêtre MIDI disparaissait en sortant du plein écran", "Molette inversée dans l'éditeur MIDI"]
+        },
+        {
+          "version": "1.3.1", "date": "4 déc. 2026",
+          "nouveautes": [],
+          "correctifs": ["Éditeur MIDI : le clic droit place le curseur au lieu d'écrire une note", "Éditeur MIDI : rester appuyé crée une double-croche", "Éditeur MIDI : tout sélectionner et copier-coller des notes", "Éditeur MIDI : vélocité modifiable en glissant", "Écran principal : molette et Ctrl+molette inversées"]
+        },
+        {
+          "version": "1.3", "date": "≈ 4 déc. 2026",
+          "nouveautes": ["Éditeur MIDI type piano roll, ouvert par un double-clic"],
+          "correctifs": ["Le retour au début ramène aussi le curseur", "Les fenêtres VST ne s'affichaient pas"]
+        },
+        {
+          "version": "1.2", "date": "≈ 3 déc. 2026",
+          "nouveautes": ["Un dossier par projet, avec Audio et Renders", "Raccourcis Ctrl+R, S, H, Ctrl+Z, Ctrl+S", "Réglages du métronome au clic droit", "Groupes de pistes imbriqués", "Export d'une sélection de mesures", "Un projet vierge à l'ouverture", "Bulles d'aide au survol", "Fenêtre FX avec instruments et effets séparés"],
+          "correctifs": ["Un clic dans la grille déplace aussi le curseur", "Les raccourcis Ctrl+lettre ne marchaient pas", "Mauvais chemins des fichiers audio"]
+        },
+        {
+          "version": "1.1", "date": "≈ 3 déc. 2026",
+          "nouveautes": ["Logo en croissant de lune bleuté, thème clair bleu et gris", "Duplication de piste, grille plus grande, transport sous la grille", "Master en haut à gauche et dans le mixeur", "Choix de l'entrée 1 ou 2", "Calage sur les temps activé par défaut", "Signature rythmique à côté du BPM, animation au démarrage"],
+          "correctifs": ["Play après pause repart du curseur", "Conflit de nom « Toolbar »"]
+        },
+        {
+          "version": "1.0", "date": "≈ 2 déc. 2026",
+          "nouveautes": ["Pistes audio et MIDI, enregistrement et lecture", "Mixeur, effets VST3, métronome, export en WAV"],
+          "correctifs": ["Compilation sous Windows : chemin avec espace, sous-module récupéré en SSH, dossier build manquant", "Plantage sur les textes accentués"]
+        }
+      ],
+      "feuille_de_route": [
+        { "cible": "1.5", "statut": "prévu", "titre": "Clavier de l'ordinateur utilisable comme clavier MIDI" },
+        { "cible": "1.5", "statut": "prévu", "titre": "Copier-coller de clips" },
+        { "cible": "1.5", "statut": "prévu", "titre": "Note de référence au choix dans le suivi de justesse" },
+        { "cible": "1.6", "statut": "prévu", "titre": "Prises multiples (comping)" },
+        { "cible": "1.6", "statut": "prévu", "titre": "Fondus enchaînés automatiques" },
+        { "cible": "1.6", "statut": "prévu", "titre": "Normalisation, export MP3" },
+        { "cible": "1.7", "statut": "prévu", "titre": "Automation du panoramique et des effets" },
+        { "cible": "1.7", "statut": "prévu", "titre": "Marqueurs" },
+        { "cible": "1.7", "statut": "prévu", "titre": "Compensation de latence" }
+      ]
+    },
+    {
+      "id": "scribis",
+      "nom": "Scribis",
+      "couleur": "#4a5560",
+      "resume": "Éditeur Markdown visuel pour PC et Android.",
+      "type": "exe",
+      "plateformes": ["Windows", "Android"],
+      "version": "1.1.0",
+      "ouvrir": "",
+      "telechargements": [
+        { "plateforme": "Windows", "fichier": "" },
+        { "plateforme": "Android", "fichier": "" }
+      ],
+      "remarque": "Seules la 1.0.0 et la 1.1.0 ont été numérotées pendant le développement ; 1.0.1 à 1.0.7 ont été attribuées après coup.",
+      "versions": [
+        {
+          "version": "1.1.0", "date": "5 déc. 2026", "titre": "Navigation (PC + Android)",
+          "nouveautes": ["PC : crayon et corbeille au survol, et clic droit sur les fichiers et dossiers", "PC : le bouton + crée un fichier ou un dossier", "PC : glisser-déposer, avec les liens d'images recalculés", "PC : suppression vers la corbeille Windows", "Android : appui long pour renommer ou supprimer, appui long puis glisser pour déplacer", "Android : bouton « + Dossier »", "Android : balayage gauche/droite pour le tiroir", "PC et Android : écran d'accueil avec les documents récents", "Outillage : script maj.ps1 qui construit l'installeur PC et l'APK en une commande"],
+          "correctifs": ["Le script refusait de se lancer (blocage PowerShell)", "La compilation Android échouait avec Java 25"]
+        },
+        {
+          "version": "1.0.7", "date": "5 déc. 2026", "titre": "Première version Android",
+          "nouveautes": ["Même éditeur, avec un tiroir latéral", "Barre d'outils au-dessus du clavier", "Enregistrement automatique", "Vrais fichiers .md dans le stockage du téléphone", "Boutons de tableau adaptés au doigt", "Partage en Markdown et en HTML"],
+          "correctifs": []
+        },
+        {
+          "version": "1.0.6", "date": "5 déc. 2026", "titre": "Correctifs Windows",
+          "nouveautes": ["Messages d'erreur fichier compréhensibles", "Clic dans les marges qui place le curseur"],
+          "correctifs": ["Plus aucune frappe possible après une boîte de dialogue", "Éditeur bloqué après un échec d'ouverture"]
+        },
+        {
+          "version": "1.0.5", "date": "5 déc. 2026", "titre": "Installeur Windows",
+          "nouveautes": ["Construction de l'installeur sur le PC (npm run dist)"],
+          "correctifs": []
+        },
+        {
+          "version": "1.0.4", "date": "5 déc. 2026", "titre": "Mise en forme",
+          "nouveautes": ["Logo et nom en bas de la barre latérale", "Maj+Tab pour retirer l'indentation", "Couleur du document (10 teintes ou nuance libre)", "Alignement gauche/centre/droite/justifié", "Menu Mise en page : en-tête et pied de page", "Export Markdown", "Citations sur fond légèrement grisé"],
+          "correctifs": []
+        },
+        {
+          "version": "1.0.3", "date": "5 déc. 2026", "titre": "Tableaux et blocs",
+          "nouveautes": ["Tous les blocs en pleine largeur", "Boutons de tableau au survol (+ colonne, + ligne, corbeilles)", "Redimensionnement des colonnes, largeurs enregistrées dans le fichier", "Citations en italique, tâches cochées atténuées"],
+          "correctifs": ["L'écran sautait au clic et à la sélection", "Le mode machine à écrire bougeait pendant les sélections à la souris"]
+        },
+        {
+          "version": "1.0.2", "date": "5 déc. 2026", "titre": "« Scribis »",
+          "nouveautes": ["L'appli est renommée Scribis", "Nouveau logo : S fin, sans la barre bleue", "Menu / pour insérer un bloc"],
+          "correctifs": ["Un diagramme tapé vite pouvait s'afficher en erreur"]
+        },
+        {
+          "version": "1.0.1", "date": "5 déc. 2026", "titre": "Titres et logo",
+          "nouveautes": ["Titres en TeX Gyre Adventor", "Premier logo : un S dans un carré clair"],
+          "correctifs": []
+        },
+        {
+          "version": "1.0.0", "date": "5 déc. 2026", "titre": "« Escriu », première version PC",
+          "nouveautes": ["Éditeur Markdown visuel façon Typora, mise en page figée (Inter 16 px, interligne 1,7)", "Fichiers, arborescence d'un dossier, plan, mode source, modes concentration et machine à écrire, thème clair/sombre", "Rechercher/remplacer, compteur de mots, formules, diagrammes, coloration du code, images collées dans assets/", "Export PDF et HTML, Word/ODT/EPUB via Pandoc, impression"],
+          "correctifs": []
+        }
+      ],
+      "feuille_de_route": [
+        { "statut": "piste", "titre": "Projet sur GitHub, pour mettre à jour avec git pull au lieu d'extraire des zips" },
+        { "statut": "piste", "titre": "Export PDF et en-tête/pied de page sur Android" },
+        { "statut": "piste", "titre": "Redimensionnement de la hauteur des lignes de tableau" },
+        { "statut": "piste", "titre": "Table des matières [toc] dans le texte et snippets, comme dans Typora" },
+        { "statut": "piste", "titre": "Synchronisation PC ↔ téléphone, gratuite avec Syncthing" }
+      ]
+    },
+    {
+      "id": "macroc",
+      "nom": "Macroc",
+      "couleur": "#c46a1f",
+      "resume": "Suivi des repas et des macros, avec Ciqual, Open Food Facts et envoi à Reflex.",
+      "type": "pwa",
+      "plateformes": ["PWA"],
+      "version": "0.9",
+      "ouvrir": "",
+      "telechargements": [],
+      "remarque": "",
+      "versions": [
+        {
+          "version": "0.9", "date": "2 déc. 2026", "titre": "Lot 9",
+          "nouveautes": ["Envoi des repas à Reflex (par repas ou aliment par aliment, recettes envoyées en ingrédients, boissons en ml)", "Notification du foyer", "Marque « Envoyé à Reflex » avec l'état de la demande", "Confirmation avant un renvoi"],
+          "correctifs": []
+        },
+        {
+          "version": "0.8", "date": "2 déc. 2026", "titre": "Lot 8",
+          "nouveautes": ["Synchro Firebase (projet de Reflex, sous macroc_users)", "Connexion Google comme Reflex", "Envoi automatique des données du téléphone à la première connexion, sans doublon", "Sauvegarde JSON", "SDK Firebase gardé en cache pour marcher hors ligne"],
+          "correctifs": []
+        },
+        {
+          "version": "0.7", "date": "2 déc. 2026", "titre": "Lot 7",
+          "nouveautes": ["Nom « Macroc »", "Carte Burger King complète", "Nutriments cliquables sur l'accueil", "Phrases taquines plus longues", "Case « toute la table » retirée"],
+          "correctifs": ["Collision entre les identifiants Burger King et ceux des aliments perso", "Tuiles qui débordaient"]
+        },
+        {
+          "version": "0.6", "date": "≈ 1er déc. 2026", "titre": "Lot 6",
+          "nouveautes": ["Micronutriments en pastilles (vert, orange, rouge)", "Rétinol", "Produits de boulangerie"],
+          "correctifs": ["Décalage des identifiants de nutriments évité (les nouveaux sont toujours ajoutés à la fin)"]
+        },
+        {
+          "version": "0.5", "date": "fin nov. 2026", "titre": "Lot 5",
+          "nouveautes": ["D'où vient chaque nutriment dans le détail d'un repas", "Phrases taquines (« mon petit lardon »…)"],
+          "correctifs": ["Erreur SQL sur le HAVING"]
+        },
+        {
+          "version": "0.4", "date": "fin nov. 2026", "titre": "Lot 4",
+          "nouveautes": ["Saisie en parts", "Partage de recettes", "Jauge rouge en cas de dépassement", "Inversion restant / consommé"],
+          "correctifs": ["Déploiement remis en workflow deploy.yml en deux étapes", "Service worker qui servait d'anciens fichiers"]
+        },
+        {
+          "version": "0.3", "date": "fin nov. 2026", "titre": "Lot 3",
+          "nouveautes": ["Activités", "Recommandations", "Aliment perso", "Profil en sections repliables", "Nouvelles mensurations", "Onglet Stats"],
+          "correctifs": []
+        },
+        {
+          "version": "0.2", "date": "fin nov. 2026", "titre": "Lot 2",
+          "nouveautes": ["Nom « Lo Marendon! » et logo de pain", "Bandeau", "Standards de petit-déjeuner", "Couleurs des macros", "Aliments ajoutés en vert, animation à l'ajout", "Éditeur de recettes à gauche"],
+          "correctifs": ["Plus d'aliments barrés", "Logo décalé (<symbol> remplacé par <g>)", "Masques et graphiques cassés par le CSS global des SVG"]
+        },
+        {
+          "version": "0.1", "date": "fin nov. 2026", "titre": "Lot 1",
+          "nouveautes": ["Accueil avec le total du jour et les tuiles de repas (pastille pour compter ou non un repas)", "Page repas avec recherche Ciqual et scan Open Food Facts", "Standards de Beuverie", "Profil métabolique (Mifflin, NEAT, EAT, EPOC, TEF, PAL, TDEE)", "Passage d'écran par swipe"],
+          "correctifs": []
+        }
+      ],
+      "feuille_de_route": [
+        { "statut": "prévu", "titre": "Micronutriments Burger King estimés à partir de Ciqual" },
+        { "statut": "prévu", "titre": "Photos des repas" },
+        { "statut": "prévu", "titre": "Activités récupérées de la montre Suunto via Health Connect" },
+        { "statut": "prévu", "titre": "Premier test réel de la synchro et de l'envoi à Reflex sur le vrai Firebase (testés seulement sur un Firebase simulé)" }
+      ]
+    },
+    {
+      "id": "reflex",
+      "nom": "Reflex",
+      "couleur": "#c9423a",
+      "resume": "",
+      "type": "pwa",
+      "plateformes": ["PWA"],
+      "version": "0.x",
+      "ouvrir": "",
+      "telechargements": [],
+      "remarque": "Historique absent du document fourni.",
+      "versions": [],
+      "feuille_de_route": []
+    },
+    {
+      "id": "oenoleptica",
+      "nom": "Œnoleptica",
+      "couleur": "#7a1f3d",
+      "resume": "Gestion de cave : vins, vignerons, stock, dégustation et lecture d'étiquette.",
+      "type": "pwa",
+      "plateformes": ["PWA"],
+      "version": "0.8.0",
+      "ouvrir": "",
+      "telechargements": [],
+      "remarque": "Les 1.x désignent l'ancien logiciel PC (Python), les 0.x la PWA. Dates approximatives.",
+      "versions": [
+        {
+          "version": "0.8.0", "date": "28 nov. 2026", "titre": "Lot 9",
+          "nouveautes": ["Photo d'étiquette avec lecture sur le téléphone, qui pré-remplit le vin et le vigneron", "Import du référentiel dans Profil", "referentiel.db Jurançon (62 domaines, 378 vins)"],
+          "correctifs": ["« inférieure ou égale » dans les messages d'erreur"]
+        },
+        {
+          "version": "0.7.0", "date": "≈ 27 nov. 2026", "titre": "Lot 8",
+          "nouveautes": ["Champ Profil (style du vin)", "Formats en liste, de 37,5 cl à 18 L", "Vignerons triés par prénom et groupés par région", "À côté : 8 PDF de documentation"],
+          "correctifs": ["Espaces en trop quand la quantité est à 0", "Bandeau retiré", "Catégorie VCS masquée, la liste s'ouvre maintenant vers le haut"]
+        },
+        {
+          "version": "0.6.0", "date": "≈ 27 nov. 2026", "titre": "Lot 7",
+          "nouveautes": ["Champ domaine pour le vigneron", "Listes déroulantes pour l'appellation et la catégorie", "Notes sur 100, avec conversion des anciennes", "Boutons discrets Importer/Exporter", "Écran de lancement doré", "« Avis » renommé « Catégorie »", "Onglet Statistiques"],
+          "correctifs": []
+        },
+        {
+          "version": "0.5.x", "date": "≈ 27 nov. 2026", "titre": "Lot 6",
+          "nouveautes": ["Import SQL des vignerons"],
+          "correctifs": ["Zip mal structuré et mal numéroté (« 5b »)"]
+        },
+        {
+          "version": "0.5.0", "date": "≈ 26 nov. 2026", "titre": "Lot 5",
+          "nouveautes": ["Cépage affiché sur la vignette s'il n'y a ni cuvée ni cru", "Vue « En cave » par défaut", "Bouton + qui crée un vigneron sur la page Vignerons", "Export SQL des vignerons par appui long, avec partage", "Effet goutte d'eau", "Liste déroulante des domaines"],
+          "correctifs": ["Un panneau ouvert par appui long se refermait aussitôt"]
+        },
+        {
+          "version": "0.4.0", "date": "≈ 26 nov. 2026", "titre": "Lot 4",
+          "nouveautes": ["Moteur de profil par couches (cépage, appellation, terroir, millésime, âge)", "Fiche de dégustation, ouverte en glissant vers le haut", "Roue des arômes, radar", "Fenêtre de dégustation", "Apprentissage depuis les notes", "Alertes de saisie"],
+          "correctifs": []
+        },
+        {
+          "version": "0.3.0", "date": "≈ 25 nov. 2026", "titre": "Lot 3",
+          "nouveautes": ["Dossier local db/ copié automatiquement", "Bouton Stock dans la fiche et le catalogue"],
+          "correctifs": ["La fiche ne se fermait pas en la glissant vers le bas"]
+        },
+        {
+          "version": "0.2.0", "date": "≈ 25 nov. 2026", "titre": "Lot 2",
+          "nouveautes": ["Saisie de la ville qui remplit CP, département et ancienne région", "Fiche détaillée d'un vin", "Table des profils de cépages", "Nom et logo Œnoleptica", "Plusieurs caves", "Historique des achats", "Catalogue d'un vigneron"],
+          "correctifs": ["Majuscule forcée sur chaque mot", "Script du logo bloquant le commit, retiré"]
+        },
+        {
+          "version": "0.1.0", "date": "≈ 24 nov. 2026", "titre": "Lot 1",
+          "nouveautes": ["Refonte en Vue 3 avec SQLite WASM", "« Créer ma cave »", "Bouton central (tap, ou appui long et glissement)", "Vignettes avec pastilles", "Stock en +/− tracé par des mouvements", "Formulaire d'ajout", "Liste des vignerons", "Profil avec import et export .db"],
+          "correctifs": ["Dossier .github manquant lors de l'envoi sur GitHub, recréé à la main"]
+        },
+        {
+          "version": "Prototype « cave »", "date": "≈ 24 nov. 2026", "titre": "Hors numérotation, abandonné au profit de la refonte",
+          "nouveautes": ["HTML et JS simples, vignettes, bouton vert avec gestes, sql.js"],
+          "correctifs": []
+        },
+        {
+          "version": "1.0 → 1.3", "date": "avant nov. 2026", "titre": "Logiciel PC Python",
+          "nouveautes": ["Base SQLite avec 6 tables et un trigger de stock ; vues", "Ajout, modification et suppression de vins et de vignerons ; avis", "Actions groupées ; catalogues", "Import et export CSV ; commande par mail"],
+          "correctifs": []
+        }
+      ],
+      "feuille_de_route": [
+        { "statut": "prévu", "titre": "Photo d'étiquette : reconnaître par la cuvée seule et lire l'étiquette avec la contre-étiquette ; à terme, brancher le moteur d'Oeniscan" },
+        { "statut": "prévu", "titre": "Référentiel : domaines sans vin, listes Vivino incomplètes, degrés d'alcool, appellations au-delà du Jurançon" },
+        { "statut": "prévu", "titre": "Données : corriger les cépages saisis comme appellations ; compléter millésimes et terroirs du moteur de profil" },
+        { "statut": "piste", "titre": "Hébergement : sauvegarde automatique vers Supabase, ou version APK pour ne plus réautoriser le dossier à chaque lancement" },
+        { "statut": "prévu", "titre": "Synchronisation entre le PC et le téléphone" },
+        { "statut": "piste", "titre": "Porter les fonctions du logiciel PC : import/export CSV, commande par mail, actions groupées (à vérifier)" },
+        { "statut": "prévu", "titre": "Mettre à jour la documentation pour le lot 9" }
+      ]
+    },
+    {
+      "id": "ostel",
+      "nom": "Ostel",
+      "couleur": "#2146b8",
+      "resume": "Charges communes du foyer, épargne, salaires et simulation d'impôt.",
+      "type": "pwa",
+      "plateformes": ["PWA"],
+      "version": "0.13",
+      "ouvrir": "",
+      "telechargements": [],
+      "remarque": "Les numéros ne suivent pas ceux des zips : la 0.10 correspond au lot 9, la 0.13 au lot 12.",
+      "versions": [
+        { "version": "0.13", "date": "3 déc. 2026", "nouveautes": ["Tutoriel guidé en 6 écrans"], "correctifs": ["Définition du brut (brut fixe = base, brut variable = brut réel du mois), conversion des anciens imports"] },
+        { "version": "0.12", "date": "3 déc. 2026", "nouveautes": ["Mode célibataire par défaut, avec bascule vers le mode couple", "Graphique réduit au net à payer, avec un axe des ordonnées", "Colonne de contrôle du brut"], "correctifs": [] },
+        { "version": "0.11", "date": "1er déc. 2026", "nouveautes": ["Numéro de version affiché dans le Profil"], "correctifs": ["L'appli restait bloquée sur l'ancienne version (cache)"] },
+        { "version": "0.10", "date": "1er déc. 2026", "nouveautes": ["Accès libre aux deux profils", "Récupération automatique des bulletins"], "correctifs": ["Blocage « profil déjà utilisé »"] },
+        { "version": "0.9", "date": "1er déc. 2026", "nouveautes": ["Vue simple ou détaillée, années repliables", "Verrou sur les bulletins", "Import de fiche de paie PDF", "Simulation d'impôt (abattement de 10 %, décote)", "Bulletins privés"], "correctifs": ["Un bug d'onglets cassait l'accueil"] },
+        { "version": "0.8", "date": "1er déc. 2026", "nouveautes": ["Mode optimisation fiscale avec animation d'accueil", "Tableau des bulletins", "Courbes et statistiques par année"], "correctifs": [] },
+        { "version": "0.7", "date": "28 nov. 2026", "nouveautes": ["Plusieurs foyers dans le même Firebase", "Invitation du conjoint par e-mail", "Reprise du foyer existant"], "correctifs": [] },
+        { "version": "0.6", "date": "28 nov. 2026", "nouveautes": ["Vignettes Charges fixes / Épargne / Reste à vivre", "Postes groupés (Communes, Noémie, Samuel) et réduits à une ligne quand ils sont verrouillés", "Épargne verrouillable"], "correctifs": ["Le reste ne retirait pas l'épargne"] },
+        { "version": "0.5", "date": "28 nov. 2026", "nouveautes": ["Épargne personnelle en petits comptes depuis l'accueil, séparée des charges", "« Par compte » replié", "Comptes verrouillés compacts", "Épargne dans l'historique"], "correctifs": [] },
+        { "version": "0.4", "date": "28 nov. 2026", "nouveautes": ["Cadenas sur les postes et les comptes", "Onglets Samuel / Foyer / Noémie", "La paie du mois précédent sert au mois en cours", "Comptes repliés, onglet Épargne", "Synchro manuelle", "Rappel du 1er du mois (Android)"], "correctifs": [] },
+        { "version": "0.3", "date": "28 nov. 2026", "nouveautes": ["Entrées et sorties séparées", "Accueil en mode solde du mois", "Languette d'historique des salaires", "Remise à zéro des salaires chaque début de mois avec rappel", "Connexion Google ou e-mail et synchro Firebase"], "correctifs": [] },
+        { "version": "0.2", "date": "28 nov. 2026", "nouveautes": ["Nouveau nom Ostel et logo maison bleu roi", "Workflow de déploiement GitHub Pages"], "correctifs": [] },
+        { "version": "0.1", "date": "28 nov. 2026", "titre": "« Charges communes »", "nouveautes": ["Trois écrans à faire glisser (Postes, Accueil, Profil)", "Une vignette par personne, pastilles payeur", "Comptes avec répartition en %", "Données gardées sur le téléphone, export et import JSON"], "correctifs": [] }
+      ],
+      "feuille_de_route": [
+        { "cible": "1.0", "statut": "piste", "titre": "Widget Android : emballer l'appli en vraie appli Android (TWA, widget en Kotlin)" },
+        { "statut": "prévu", "titre": "Simulation d'impôt pour un couple marié ou pacsé (imposition commune, 2 parts)" },
+        { "statut": "prévu", "titre": "Barème de l'impôt sur les revenus 2026, une fois la loi de finances 2027 votée" },
+        { "statut": "piste", "titre": "Rappel garanti le 1er du mois : événement récurrent du calendrier, ou fonction Firebase programmée (forfait Blaze)" }
+      ]
+    },
+    {
+      "id": "laubre",
+      "nom": "Laubre",
+      "couleur": "#3c7d44",
+      "resume": "Généalogie : arbre en bulles, générations, actes et import/export GEDCOM.",
+      "type": "pwa",
+      "plateformes": ["PWA"],
+      "version": "0.6.0",
+      "ouvrir": "",
+      "telechargements": [],
+      "remarque": "Toutes les versions ont été livrées par lots le 27 nov. 2026.",
+      "versions": [
+        { "version": "0.6.0", "date": "27 nov. 2026", "titre": "Lot 6", "nouveautes": ["Parent inconnu (bulle grise, branche fermée)", "Contrôle des données manquantes et des incohérences", "Ensuite, sans changement de version : documentation complète (SFG, 6 SFD, diagrammes des flux, schéma de la base)"], "correctifs": ["Écriture inclusive supprimée", "Compteur « 1 familles » corrigé"] },
+        { "version": "0.5.0", "date": "27 nov. 2026", "titre": "Lot 5", "nouveautes": ["Pastille Belle-famille (masquée par défaut) dans les écrans Générations, Profil et Stats"], "correctifs": ["Le bouton « Ajouter » des Générations, jugé inutile, est retiré"] },
+        { "version": "0.4.0", "date": "27 nov. 2026", "titre": "Lot 4", "nouveautes": ["Actes accessibles par appui long", "Choix des générations à l'import GEDCOM"], "correctifs": ["L'URL de la source n'apparaît plus dans la fiche"] },
+        { "version": "0.3.0", "date": "27 nov. 2026", "titre": "Lot 3", "nouveautes": ["Flèche vers le conjoint", "Niveau verrouillé en modification", "Profession", "Sources des actes, part des actes sourcés", "4ᵉ écran Stats", "Recherche", "Import et export GEDCOM"], "correctifs": ["Un événement désactivé compte désormais comme complet", "Superposition du bouton conjoint et graphiques déformés"] },
+        { "version": "0.2.0", "date": "27 nov. 2026", "titre": "Lot 2", "nouveautes": ["Nom de famille en majuscules", "Pastilles Naissance / Mariage / Décès", "Un appui simple sur la bulle verte ouvre la fiche"], "correctifs": ["« / » automatiques dans les dates", "Message de création de la souche"] },
+        { "version": "0.1.0", "date": "27 nov. 2026", "titre": "Lot 1", "nouveautes": ["Base SQLite compatible avec le logiciel PC", "Première ouverture en 3 étapes (base, dossier, souche)", "Arbre en bulles, écrans Générations et Profil", "Zone de swipe, fiche flottante", "Saisie d'un individu, remplissage des lieux (anciennes régions)", "Copie automatique dans le dossier", "Déploiement GitHub Pages"], "correctifs": [] }
+      ],
+      "feuille_de_route": [
+        { "statut": "piste", "titre": "Tester l'import sur le vrai GEDCOM de Genebase" },
+        { "statut": "piste", "titre": "Base hébergée sur Supabase, en gardant SQLite dans le téléphone pour le hors ligne" },
+        { "statut": "piste", "titre": "Photos et documents scannés" },
+        { "statut": "piste", "titre": "Descendants et collatéraux" },
+        { "statut": "piste", "titre": "Export PDF de l'arbre" },
+        { "statut": "piste", "titre": "Fusion de deux versions de la base" },
+        { "statut": "piste", "titre": "Documentation mise à jour à chaque lot" }
+      ]
+    },
+    {
+      "id": "oeniscan",
+      "nom": "Oeniscan",
+      "couleur": "#5a3e9c",
+      "resume": "Lecture d'étiquettes de vin par photo, avec ou sans IA.",
+      "type": "pwa",
+      "plateformes": ["PWA"],
+      "version": "0.3",
+      "ouvrir": "",
+      "telechargements": [],
+      "remarque": "",
+      "versions": [
+        { "version": "0.3", "date": "1er déc. 2026", "titre": "File d'attente et moteur sans IA", "nouveautes": ["Switch Avec IA / Sans IA (lecture Tesseract sur le téléphone, avec règles et dictionnaires)", "Relance avec l'un ou l'autre moteur", "Banc d'essai du moteur sans IA", "Statistiques séparées par moteur", "Référentiel d'appellations, de cépages et de départements"], "correctifs": ["Les scans ne restent plus bloqués quand Gemini est indisponible : file d'attente avec relance automatique toutes les 10 min", "Libération des scans coincés en cours", "Remise en file des scans en erreur", "Droits d'accès intégrés au script d'installation"] },
+        { "version": "0.2.1", "date": "30 nov. 2026", "titre": "Correctifs de déploiement", "nouveautes": ["Fichier .github/workflows/deploy.yml"], "correctifs": ["Droits d'accès aux tables manquants (erreur « permission denied » sur les projets Supabase récents)"] },
+        { "version": "0.2", "date": "30 nov. 2026", "titre": "Passage au gratuit", "nouveautes": ["Moteur passé sur Gemini en offre gratuite, au lieu de l'API Claude payante", "Bascule automatique entre plusieurs modèles Gemini"], "correctifs": ["Coût ramené à 0 €"] },
+        { "version": "0.1", "date": "30 nov. 2026", "titre": "Première version", "nouveautes": ["PWA sur GitHub Pages, avec une base centralisée sur Supabase pour plusieurs testeurs", "Scan de 1 à 3 photos par face (avant et contre-étiquette)", "Analyse par l'API Claude", "Fiche aux colonnes d'Œnoleptica, plus les autres mentions détectées", "Correction et validation des champs, table detections d'apprentissage", "Statistique de fiabilité, logo (œil et verre de vin)"], "correctifs": [] }
+      ],
+      "feuille_de_route": [
+        { "statut": "prévu", "titre": "Reconnaissance d'une bouteille déjà scannée par son image (embeddings), après quelques dizaines de bouteilles validées" },
+        { "statut": "prévu", "titre": "Intégration du moteur sans IA dans Œnoleptica, à 95 % de champs clés justes sur au moins 50 bouteilles" },
+        { "statut": "piste", "titre": "Connexion Google avec inscription automatique et liste d'invités" },
+        { "statut": "piste", "titre": "Photos envoyées en 1024 px et Gemini Flash-Lite en premier, pour ménager les quotas gratuits" }
+      ]
+    }
+  ]
+}
