@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-06",
+  "maj": "2026-12-07",
   "site": {
     "titre": "Nos applications",
     "groupe_exe": "À installer (1.x)",
@@ -181,7 +181,7 @@
         },
         {
           "plateforme": "Android",
-          "fichier": ""
+          "fichier": "telechargements/scribis/Scribis-1.1.0.apk"
         }
       ],
       "remarque": "Seules la 1.0.0 et la 1.1.0 ont été numérotées pendant le développement ; 1.0.1 à 1.0.7 ont été attribuées après coup.",
