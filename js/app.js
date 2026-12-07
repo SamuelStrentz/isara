@@ -3,7 +3,7 @@
    Édition : avec un jeton GitHub enregistré sur l'appareil, Isara lit et écrit directement
    dans le dépôt (data/apps.json et telechargements/), ce qui relance le déploiement. */
 {
-  const ISARA_VERSION = '0.2.0';
+  const ISARA_VERSION = '0.3.0';
   const MAX_FICHIER = 95 * 1024 * 1024; // GitHub refuse les fichiers de plus de 100 Mo
   const API = 'https://api.github.com';
 
@@ -245,6 +245,7 @@
           </dl>
           <div class="dl">${boutons(a)}</div>
           ${a.remarque ? `<p class="note">${esc(a.remarque)}</p>` : ''}
+          ${source(a)}
         </div>
         <section class="hist">
           <h2 class="h2">Historique des versions</h2>
@@ -256,6 +257,9 @@
         </div>
       </div>`;
   }
+
+  const source = a => /^[\w.-]+\/[\w.-]+$/.test(String(a.source || ''))
+    ? `<p class="auto">Mise à jour automatique depuis le CHANGELOG.md de <a href="https://github.com/${esc(a.source)}" target="_blank" rel="noopener">${esc(a.source)}</a></p>` : '';
 
   /* ---------- Éditeur d'une fiche ---------- */
   const champ = (label, k, val, opts = {}) => `<label class="f${opts.large ? ' large' : ''}"><span>${label}</span>${
@@ -274,6 +278,7 @@
     el.innerHTML = `
       <div class="nav"><a class="back" href="${retour}">← ${nouv ? 'Accueil' : 'Retour à la fiche'}</a></div>
       <h1 class="eh">${nouv ? 'Nouvelle appli' : 'Modifier ' + esc(a.nom)}</h1>
+      ${a.source ? `<p class="auto">Cette appli est mise à jour automatiquement depuis son CHANGELOG.md : une version modifiée ici sera remplacée à la prochaine publication si elle figure dans le CHANGELOG.</p>` : ''}
 
       <fieldset class="box"><legend>Fiche</legend>
         <div class="fg">

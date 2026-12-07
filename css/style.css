@@ -231,3 +231,5 @@ legend { font: 700 18px Outfit, Inter, sans-serif; padding: 0 6px; }
   box-shadow: 0 6px 24px rgba(0,0,0,.25);
 }
 .toast.bad { background: #9f2a1f; }
+.auto { font-size: 14px; margin: 12px 0 0; padding: 8px 12px; border-radius: 10px; background: color-mix(in srgb, var(--acc) 12%, transparent); color: var(--ink); }
+.eh + .auto { margin: -6px 0 16px; }

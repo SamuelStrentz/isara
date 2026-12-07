@@ -1,4 +1,4 @@
-# Isara v0.2.0
+# Isara v0.3.0
 
 Le tableau de bord de nos applications : version actuelle, liens, téléchargements APK/EXE, historique des versions et feuille de route. C'est une PWA installable sur téléphone et sur PC, hébergée sur GitHub Pages.
 
@@ -46,6 +46,12 @@ Limite : 95 Mo par fichier (GitHub refuse au-delà de 100 Mo). Pour un fichier p
 
 **Modifier** → **+ Nouvelle version (en haut)** : numéro, date, nouveautés et correctifs (une ligne par élément). Pense à mettre à jour **Version actuelle** dans la fiche.
 
+## Mise à jour automatique depuis les applis
+
+Chaque appli peut publier elle-même ses nouvelles versions sur Isara : il suffit que son dépôt contienne un `CHANGELOG.md` et le workflow `isara.yml`. À chaque modification du CHANGELOG (ou d'un fichier de `livrables/`), le workflow lit les versions, les fusionne dans `data/apps.json` d'Isara, y copie l'APK ou l'EXE, puis Isara se redéploie. Le détail pas à pas est dans `modele-appli/LISEZMOI.md`.
+
+Isara suit la même règle : son propre `CHANGELOG.md` est intégré à chaque déploiement, et Isara a sa fiche dans le tableau.
+
 ## Modifier à la main (facultatif)
 
 Tout est aussi dans `data/apps.json`. Une version :
@@ -73,10 +79,14 @@ sw.js                    service worker (hors ligne, mises à jour)
 manifest.webmanifest     installation comme appli
 icons/                   logo et icônes
 telechargements/         APK et EXE (un dossier par appli)
+scripts/integrer.mjs     intégration d'un CHANGELOG.md dans apps.json
+modele-appli/            workflow et prompt à reprendre dans chaque appli
+CHANGELOG.md             historique d'Isara
 .github/workflows/deploy.yml   déploiement GitHub Pages
 ```
 
 ## Historique d'Isara
 
+- **0.3.0** (7 déc. 2026) : mise à jour automatique depuis le CHANGELOG.md de chaque appli, APK/EXE compris ; CHANGELOG et fiche d'Isara. Le détail est dans `CHANGELOG.md`.
 - **0.2.0** (6 déc. 2026) : modification de tout le site depuis Isara (fiches, versions, feuille de route, applis, textes), envoi des APK/EXE dans le dépôt, historique de Reflex.
 - **0.1.0** (6 déc. 2026) : première version. Fiches des 8 applis, historique des versions repris du document fourni, feuille de route, emplacements APK/EXE, installation hors ligne, déploiement GitHub Actions.

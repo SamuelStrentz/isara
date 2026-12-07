@@ -1,6 +1,6 @@
 /* Service worker d'Isara.
    À chaque nouvelle version d'Isara, change VERSION : les téléphones proposeront la mise à jour. */
-const VERSION = '0.2.0';
+const VERSION = '0.3.0';
 const CACHE = 'isara-' + VERSION;
 const COQUILLE = [
   './',
