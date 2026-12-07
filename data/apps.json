@@ -508,109 +508,132 @@
         {
           "version": "0.12",
           "date": "3 déc. 2026",
+          "titre": "Lot 12",
           "nouveautes": [
-            "Fusion de denrées en double",
-            "Mode et contenance modifiables à la relecture d'un ticket et dans la fiche, avec conversion du stock",
-            "Partage d'une photo de ticket vers Reflex depuis Android"
+            "Priorité aux denrées existantes : un produit plus précis (« Beurre AOP doux ») va dans la denrée du catalogue (« Beurre ») et son libellé devient un alias",
+            "Au scan, lien pour créer quand même la denrée précise",
+            "Bouton « Fusionner avec… » dans la fiche d'une denrée : lots, codes-barres, alias, marques et historique réunis dans la denrée choisie",
+            "Relecture d'un ticket : chaque ligne peut être comptée à l'unité, au poids ou au volume, avec la contenance",
+            "Changement du mode d'une denrée possible même avec du stock, les lots sont convertis",
+            "Partage d'une photo de ticket vers Reflex depuis la galerie Android : l'appli s'ouvre et lance la lecture"
           ],
           "correctifs": [
-            "Un produit plus précis (« Beurre AOP doux ») créait un doublon au lieu d'aller dans la denrée existante"
+            "Un produit plus précis que la denrée existante créait un doublon, et le seuil de la denrée d'origine n'était plus respecté",
+            "Un article lu à l'unité sur un ticket ne pouvait pas être passé au poids avant l'import"
           ]
         },
         {
           "version": "0.11",
           "date": "2 déc. 2026",
+          "titre": "Lot 11",
           "nouveautes": [
-            "Repas envoyés par Macroc, à relire puis valider en sorties de stock",
-            "Conversion des aliments pesés cuits en poids sec",
-            "Alias appris quand on relie un aliment à la main"
+            "Réception des repas envoyés par Macroc, avec un bandeau et une notification",
+            "Écran de relecture : denrée proposée par code Ciqual, code-barres puis nom, quantité modifiable, ligne décochable",
+            "Conversion des quantités : grammes en unités selon le poids unitaire, aliments pesés cuits convertis en poids sec",
+            "Un aliment relié à la main est retenu comme alias pour la fois suivante",
+            "Envois traités effacés au bout de 30 jours"
           ],
           "correctifs": []
         },
         {
           "version": "0.10",
           "date": "2 déc. 2026",
+          "titre": "Lot 10",
           "nouveautes": [
-            "Dates DLC, DDM ou DCR calculées automatiquement selon la denrée, le lieu et l'état (fermé, ouvert, congelé, décongelé), avec un interrupteur dans Réglages"
+            "Dates DLC, DDM ou DCR calculées automatiquement selon la denrée, le lieu (frigo, congélateur, placard) et l'état (fermé, ouvert, décongelé)",
+            "État Fermé ou Ouvert réglable dans la fiche d'un lot",
+            "Date prévue affichée avant de valider une entrée",
+            "Une date saisie à la main prévaut toujours sur la date automatique",
+            "Interrupteur « Dates automatiques » dans les réglages"
           ],
           "correctifs": []
         },
         {
           "version": "0.9",
           "date": "2 déc. 2026",
+          "titre": "Lot 9",
           "nouveautes": [
-            "Base de 384 marques",
-            "Marques apprises sur les tickets et les scans",
-            "Courses réduites aux manquants à cocher"
+            "Base commune de 384 marques courantes, reliées à un produit type (Badoit vers eau gazeuse, Barilla vers pâtes)",
+            "Marques apprises à chaque ticket validé et à chaque scan, modifiables dans la fiche d'une denrée",
+            "Écran Courses réduit aux manquants, à cocher en magasin ; les articles cochés ne comptent plus dans la pastille",
+            "L'entrée de stock retire la coche des denrées rentrées"
           ],
           "correctifs": [
-            "Un libellé qui ne contenait que la marque (« BADOIT 1L ») n'était pas reconnu"
+            "Un libellé de ticket qui ne contenait que la marque (« BADOIT 1L ») n'était pas reconnu"
           ]
         },
         {
           "version": "0.8",
-          "date": "≈ 1er déc. 2026",
+          "date": "1er déc. 2026",
+          "titre": "Lot 8",
           "nouveautes": [
-            "Alias appris à chaque ticket validé (PDT → pomme de terre)",
-            "Abréviations partagées par le foyer"
+            "Alias appris à chaque ticket validé (PDT vers pomme de terre)",
+            "Abréviations partagées par le foyer (initiales, consonnes)"
           ],
           "correctifs": [
-            "L'éditeur de ligne de ticket perdait le curseur",
-            "Les lignes de quantité « 2 x 1,25 » étaient mal rattachées"
+            "L'éditeur de ligne de ticket perdait le curseur pendant la saisie du nom",
+            "Les lignes de quantité « 2 x 1,25 » étaient mal rattachées à leur article"
           ]
         },
         {
           "version": "0.7",
-          "date": "≈ 1er déc. 2026",
+          "date": "1er déc. 2026",
+          "titre": "Lot 7",
           "nouveautes": [
-            "Refonte des catégories en 3 groupes, 16 familles et 99 sous-catégories, avec migration automatique",
-            "Famille « Ross » pour le chien"
+            "Refonte des catégories : 3 groupes, 16 familles, 99 sous-catégories",
+            "Migration automatique des denrées existantes vers les nouvelles catégories",
+            "Famille « Ross (animaux) »"
           ],
           "correctifs": []
         },
         {
           "version": "0.6",
-          "date": "≈ 1er déc. 2026",
+          "date": "1er déc. 2026",
+          "titre": "Lot 6",
           "nouveautes": [
             "Vue Frigo par défaut",
-            "Notifications d'entrée de stock entre vous deux (relais Cloudflare gratuit)",
-            "Icône « ? » quand le choix d'icône est douteux"
+            "Notifications d'entrée de stock entre membres du foyer, via un relais Cloudflare gratuit",
+            "Icône « ? » quand le choix automatique d'icône est douteux, modifiable depuis le catalogue d'icônes"
           ],
           "correctifs": [
-            "La configuration du relais refusait une clé de notification tronquée sans dire pourquoi"
+            "La configuration du relais refusait une clé de notification tronquée sans explication"
           ]
         },
         {
           "version": "0.5",
-          "date": "≈ 30 nov. 2026",
+          "date": "30 nov. 2026",
+          "titre": "Lot 5",
           "nouveautes": [
             "Déplacement du stock d'un lieu à un autre",
-            "Source des entrées (ticket ou manuelle) avec filtre",
-            "Suppression groupée par appui long",
+            "Source des entrées (ticket ou manuelle) affichée dans l'historique, avec un filtre",
+            "Suppression groupée dans l'historique par appui long, avec « Tout sélectionner »",
             "Lecture des tickets par ressemblance des lettres"
           ],
           "correctifs": [
-            "Un changement de lieu ne s'affichait pas",
-            "Le retour refermait la confirmation qui venait de s'ouvrir",
-            "« TAB CHOC LAIT NOIS » était lu comme du lait"
+            "Un changement de lieu ne s'affichait pas dans le stock",
+            "Le bouton retour refermait la confirmation qui venait de s'ouvrir",
+            "« TAB CHOC LAIT NOIS » était reconnu comme du lait"
           ]
         },
         {
           "version": "0.4",
-          "date": "≈ 30 nov. 2026",
+          "date": "30 nov. 2026",
+          "titre": "Lot 4",
           "nouveautes": [
-            "Banque de 8 139 icônes, associées automatiquement aux denrées et modifiables à la main"
+            "Banque de 8 139 icônes associées automatiquement aux denrées",
+            "Choix manuel de l'icône d'une denrée"
           ],
           "correctifs": [
-            "Mauvais choix d'icône quand deux icônes étaient à égalité (Emmental râpé)"
+            "Mauvaise icône choisie quand deux icônes étaient à égalité (Emmental râpé)"
           ]
         },
         {
           "version": "0.3.1",
-          "date": "≈ 29 nov. 2026",
+          "date": "29 nov. 2026",
+          "titre": "Lot 3.1",
           "nouveautes": [
-            "Case « Déjà entamé »",
-            "Fiche créée pour un code-barres inconnu"
+            "Case « Déjà entamé » à l'entrée de stock",
+            "Fiche article créée pour un code-barres inconnu"
           ],
           "correctifs": [
             "Les champs se rechargeaient pendant la saisie",
@@ -619,28 +642,31 @@
         },
         {
           "version": "0.3",
-          "date": "≈ 29 nov. 2026",
+          "date": "29 nov. 2026",
+          "titre": "Lot 3",
           "nouveautes": [
+            "Foyer partagé entre deux comptes Google, avec un code à saisir",
             "Retour à l'écran de base après un ajout",
-            "Lignes de ticket modifiables",
-            "Plus de brouillon",
-            "Bœuf/Veau et Poulet/Volailles séparés",
-            "Foyer partagé avec Noémie (code à 10 caractères)"
+            "Lignes de ticket modifiables avant l'import",
+            "Le retour remonte d'un niveau dans les catégories",
+            "Bœuf et Veau, Poulet et Autres volailles séparés"
           ],
           "correctifs": [
-            "Les données étaient séparées par compte Google",
-            "Les feuilles ne se fermaient pas complètement",
-            "Une erreur de syntaxe bloquait l'écran Courses"
+            "Les données étaient séparées par compte Google au lieu d'être partagées",
+            "Les feuilles rétractables ne se fermaient pas complètement",
+            "Une erreur de syntaxe bloquait l'écran Courses",
+            "Suppression du brouillon d'entrée, source de confusion"
           ]
         },
         {
           "version": "0.2",
-          "date": "≈ 28 nov. 2026",
+          "date": "28 nov. 2026",
+          "titre": "Lot 2",
           "nouveautes": [
-            "Seuils et manquants",
-            "Alertes de date",
+            "Seuils minimum et liste des manquants",
+            "Alertes de dates de consommation",
             "Pertes avec motif",
-            "Lecture des tickets de caisse (enseigne, ville, articles, prix)",
+            "Lecture des tickets de caisse : enseigne, ville, date, articles et prix",
             "Produits non alimentaires",
             "Noms de denrées simplifiés",
             "Feuilles rétractables"
@@ -649,55 +675,64 @@
         },
         {
           "version": "0.1",
-          "date": "≈ 27 nov. 2026",
+          "date": "27 nov. 2026",
+          "titre": "Lot 1",
           "nouveautes": [
-            "Stock affiché en jauges",
-            "Entrée par scan du code-barres ou par catégories",
-            "Base Ciqual",
-            "Historique",
+            "Stock affiché en icônes à jauge de remplissage, avec la quantité restante",
+            "Entrée de stock par scan du code-barres (Open Food Facts) ou par catégories",
+            "Base Ciqual intégrée",
+            "Lieux de stockage : frigo, congélateur, épicerie, réserve",
+            "Historique des entrées",
             "Liste de courses libre",
-            "Mode hors ligne",
-            "Couleur bleu nuit"
+            "Fonctionnement hors ligne",
+            "Synchronisation Firebase"
           ],
           "correctifs": []
         }
       ],
       "feuille_de_route": [
         {
-          "cible": "0.13",
           "statut": "prévu",
-          "titre": "Version PC grand écran : tableaux, filtres, modification en masse"
-        },
-        {
-          "cible": "0.13",
-          "statut": "prévu",
-          "titre": "Statistiques : fréquence de consommation, durée de vie d'un contenant, dépenses par catégorie, mois et magasin, taux de perte"
-        },
-        {
-          "statut": "piste",
-          "titre": "Comparaison des prix entre le village et la grande surface"
-        },
-        {
-          "statut": "piste",
-          "titre": "Liste de courses intelligente triée par rayon"
-        },
-        {
-          "statut": "piste",
-          "titre": "Meilleure lecture des tickets (redressement de la photo, tickets longs en plusieurs photos)"
-        },
-        {
-          "statut": "piste",
-          "titre": "Photo du produit dans le catalogue"
-        },
-        {
-          "statut": "piste",
-          "titre": "Nom et logo définitifs"
+          "titre": "Version PC grand écran : tableaux, filtres, modification en masse du catalogue",
+          "cible": "0.13"
         },
         {
           "statut": "prévu",
-          "titre": "Côté Macroc : bouton « Envoyer à Reflex », pour que la 0.11 serve vraiment"
+          "titre": "Statistiques : fréquence de consommation par denrée, durée de vie moyenne d'un contenant, évolution du stock",
+          "cible": "0.13"
+        },
+        {
+          "statut": "prévu",
+          "titre": "Statistiques : dépenses par catégorie, par mois et par magasin, taux de perte",
+          "cible": "0.13"
+        },
+        {
+          "statut": "piste",
+          "titre": "Comparaison des prix entre le village et la grande surface, à partir des magasins enregistrés",
+          "cible": "0.13"
+        },
+        {
+          "statut": "piste",
+          "titre": "Liste de courses intelligente, générée selon les seuils et le rythme de consommation, triée par rayon",
+          "cible": "0.13"
+        },
+        {
+          "statut": "piste",
+          "titre": "Lecture de ticket améliorée (redressement de la photo, recadrage, tickets longs en plusieurs photos)",
+          "cible": "0.13"
+        },
+        {
+          "statut": "piste",
+          "titre": "Photo du produit dans le catalogue (fournie par Open Food Facts)",
+          "cible": "0.13"
+        },
+        {
+          "statut": "piste",
+          "titre": "Nom et logo définitifs de l'appli",
+          "cible": "0.13"
         }
-      ]
+      ],
+      "source": "SamuelStrentz/reflex"
     },
     {
       "id": "oenoleptica",
