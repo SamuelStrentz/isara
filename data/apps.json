@@ -948,7 +948,8 @@
           "statut": "prévu",
           "titre": "Mettre à jour la documentation pour le lot 9"
         }
-      ]
+      ],
+      "icone": "icons/apps/oenoleptica-perso.png"
     },
     {
       "id": "ostel",
