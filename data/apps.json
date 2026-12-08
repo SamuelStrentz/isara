@@ -505,7 +505,8 @@
           "titre": "Récupérer les pas et les activités de la montre Suunto via Health Connect"
         }
       ],
-      "source": "SamuelStrentz/marendon"
+      "source": "SamuelStrentz/marendon",
+      "icone": "icons/apps/macroc-perso.png"
     },
     {
       "id": "reflex",
