@@ -1686,7 +1686,8 @@
           "titre": "Alerte si de nouvelles règles sont notées moins de 10 jours après les précédentes"
         }
       ],
-      "source": "hudnoemie-ai/vega"
+      "source": "hudnoemie-ai/vega",
+      "icone": "icons/apps/vega-perso.png"
     }
   ]
 }
