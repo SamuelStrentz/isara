@@ -1912,7 +1912,8 @@
           "titre": "Choisir par groupe si la section Maison est visible"
         }
       ],
-      "source": "hudnoemie-ai/Gratitude-"
+      "source": "hudnoemie-ai/Gratitude-",
+      "icone": "icons/apps/gratitude-perso.png"
     }
   ]
 }
