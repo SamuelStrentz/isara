@@ -1142,25 +1142,51 @@
       "resume": "Généalogie : arbre en bulles, générations, actes et import/export GEDCOM.",
       "type": "pwa",
       "plateformes": [
-        "PWA"
+        "PWA",
+        "Windows"
       ],
-      "version": "0.6.0",
+      "version": "1.0.0",
       "ouvrir": "",
-      "telechargements": [],
+      "telechargements": [
+        {
+          "plateforme": "Windows",
+          "fichier": "telechargements/laubre/Laubre-1.0.0-setup.exe"
+        }
+      ],
       "remarque": "Toutes les versions ont été livrées par lots le 27 nov. 2026.",
       "versions": [
+        {
+          "version": "1.0.0",
+          "date": "8 déc. 2026",
+          "titre": "Lot 7 : version PC",
+          "nouveautes": [
+            "Version PC pour Windows : installeur .exe construit avec Tauri, dans le même dépôt que la PWA",
+            "Arbre sur quatre générations à la fois (parents, grands-parents, arrière-grands-parents) avec les années de naissance et de décès",
+            "Menu à gauche (recherche, Arbre, Générations, Profil, Stats, retour à la souche) à la place de la zone de swipe",
+            "Souris : clic pour centrer, double-clic pour la fiche, clic droit pour les actes, Échap pour fermer",
+            "Formulaire de saisie sur deux colonnes, panneaux centrés, Générations sur deux colonnes",
+            "Arbres enregistrés dans un vrai dossier Windows (ex. Documents\\Laubre\\db), lisibles par le logiciel Python et DB Browser for SQLite",
+            "Détection d'une version plus récente du fichier au retour dans la fenêtre, enregistrement de la dernière modification à la fermeture",
+            "Exports .db et GEDCOM par la boîte « Enregistrer sous » de Windows, liens des actes ouverts dans le navigateur",
+            "La PWA ouverte sur un ordinateur (fenêtre large) profite de la même disposition",
+            "Passage en 1.x : le numéro est commun à la PWA et à la version PC"
+          ],
+          "correctifs": [
+            "Taille du « + » des bulles à compléter sur l'arbre du téléphone"
+          ]
+        },
         {
           "version": "0.6.0",
           "date": "27 nov. 2026",
           "titre": "Lot 6",
           "nouveautes": [
-            "Parent inconnu (bulle grise, branche fermée)",
-            "Contrôle des données manquantes et des incohérences",
-            "Ensuite, sans changement de version : documentation complète (SFG, 6 SFD, diagrammes des flux, schéma de la base)"
+            "Parent inconnu : pastille dans la fiche de saisie, bulle grisée, libellé « Parent inconnu » et branche fermée",
+            "Parent inconnu exclu des statistiques, du contrôle, de la recherche et de l'export GEDCOM",
+            "Contrôle des données dans le Profil : informations manquantes et incohérences de dates, avec accès direct à l'individu dans l'arbre"
           ],
           "correctifs": [
-            "Écriture inclusive supprimée",
-            "Compteur « 1 familles » corrigé"
+            "Suppression de l'écriture inclusive dans l'interface et le code",
+            "Compteur des Générations au singulier (« 1 famille »)"
           ]
         },
         {
@@ -1168,10 +1194,11 @@
           "date": "27 nov. 2026",
           "titre": "Lot 5",
           "nouveautes": [
-            "Pastille Belle-famille (masquée par défaut) dans les écrans Générations, Profil et Stats"
+            "Pastille Belle-famille dans les Générations : lignée de la conjointe masquée par défaut, réglage mémorisé par arbre",
+            "Belle-famille prise en compte ou non dans les Générations, le Profil, les Stats et le contrôle"
           ],
           "correctifs": [
-            "Le bouton « Ajouter » des Générations, jugé inutile, est retiré"
+            "Retrait du bouton « Ajouter » de l'écran Générations"
           ]
         },
         {
@@ -1179,11 +1206,11 @@
           "date": "27 nov. 2026",
           "titre": "Lot 4",
           "nouveautes": [
-            "Actes accessibles par appui long",
-            "Choix des générations à l'import GEDCOM"
+            "Appui long sur une bulle ou une vignette : options (fiche, modifier) et accès aux actes renseignés",
+            "Import GEDCOM : choix des générations à importer, avec détail par individu"
           ],
           "correctifs": [
-            "L'URL de la source n'apparaît plus dans la fiche"
+            "La fiche n'affiche plus l'URL de la source, seulement « Acte sourcé »"
           ]
         },
         {
@@ -1191,17 +1218,16 @@
           "date": "27 nov. 2026",
           "titre": "Lot 3",
           "nouveautes": [
-            "Flèche vers le conjoint",
-            "Niveau verrouillé en modification",
-            "Profession",
-            "Sources des actes, part des actes sourcés",
-            "4ᵉ écran Stats",
-            "Recherche",
-            "Import et export GEDCOM"
+            "Flèche vers le conjoint à côté de la bulle centrale",
+            "Profession et source (texte ou lien) pour chaque événement",
+            "Part des actes sourcés dans le Profil",
+            "Quatrième écran Stats : lieux, âges, générations, décennies, prénoms et noms",
+            "Recherche d'un individu par prénom ou nom",
+            "Import et export GEDCOM, sans jamais remplacer un individu déjà présent"
           ],
           "correctifs": [
-            "Un événement désactivé compte désormais comme complet",
-            "Superposition du bouton conjoint et graphiques déformés"
+            "Un événement désactivé compte comme complet dans la complétude",
+            "Le niveau n'est plus modifiable sur un individu existant"
           ]
         },
         {
@@ -1209,12 +1235,12 @@
           "date": "27 nov. 2026",
           "titre": "Lot 2",
           "nouveautes": [
-            "Nom de famille en majuscules",
-            "Pastilles Naissance / Mariage / Décès",
-            "Un appui simple sur la bulle verte ouvre la fiche"
+            "Nom de famille forcé en majuscules",
+            "Pastilles Naissance, Mariage et Décès pour renseigner ou non chaque événement",
+            "Un simple appui sur la bulle verte ouvre la fiche"
           ],
           "correctifs": [
-            "« / » automatiques dans les dates",
+            "Ajout automatique des « / » dans les dates",
             "Message de création de la souche"
           ]
         },
@@ -1223,13 +1249,14 @@
           "date": "27 nov. 2026",
           "titre": "Lot 1",
           "nouveautes": [
-            "Base SQLite compatible avec le logiciel PC",
-            "Première ouverture en 3 étapes (base, dossier, souche)",
-            "Arbre en bulles, écrans Générations et Profil",
-            "Zone de swipe, fiche flottante",
-            "Saisie d'un individu, remplissage des lieux (anciennes régions)",
-            "Copie automatique dans le dossier",
-            "Déploiement GitHub Pages"
+            "Base SQLite compatible avec le logiciel PC, stockée dans le téléphone",
+            "Première ouverture en trois étapes : base, dossier, souche",
+            "Arbre en bulles centré sur la souche, avec recentrage et fiche flottante",
+            "Écrans Générations et Profil, reliés par une zone de swipe",
+            "Fiche de saisie d'un individu avec remplissage des lieux et anciennes régions",
+            "Valeurs proposées à partir de l'enfant et du conjoint",
+            "Copie automatique de la base dans un dossier du téléphone",
+            "Déploiement sur GitHub Pages"
           ],
           "correctifs": []
         }
@@ -1237,7 +1264,7 @@
       "feuille_de_route": [
         {
           "statut": "piste",
-          "titre": "Tester l'import sur le vrai GEDCOM de Genebase"
+          "titre": "Vérifier l'import GEDCOM sur le vrai fichier exporté de Genebase"
         },
         {
           "statut": "piste",
@@ -1249,7 +1276,7 @@
         },
         {
           "statut": "piste",
-          "titre": "Descendants et collatéraux"
+          "titre": "Descendants et collatéraux (frères, sœurs, enfants, cousins)"
         },
         {
           "statut": "piste",
@@ -1257,14 +1284,19 @@
         },
         {
           "statut": "piste",
-          "titre": "Fusion de deux versions de la base"
+          "titre": "Fusion de deux versions de la base (téléphone et PC)"
         },
         {
           "statut": "piste",
-          "titre": "Documentation mise à jour à chaque lot"
+          "titre": "Synchronisation du dossier entre le téléphone et le PC (dossier partagé)"
+        },
+        {
+          "statut": "piste",
+          "titre": "Version Android (APK)"
         }
       ],
-      "icone": "icons/apps/laubre-perso.png"
+      "icone": "icons/apps/laubre.png",
+      "source": "SamuelStrentz/laubre"
     },
     {
       "id": "oeniscan",
