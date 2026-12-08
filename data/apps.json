@@ -1553,7 +1553,8 @@
           "titre": "Nouveau style Popi pour les boutons, les cartes et les icônes de toute l'appli"
         }
       ],
-      "source": "hudnoemie-ai/ma-forme-au-feminin"
+      "source": "hudnoemie-ai/ma-forme-au-feminin",
+      "icone": "icons/apps/ma-forme-au-feminin-perso.png"
     },
     {
       "id": "vega",
