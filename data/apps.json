@@ -749,7 +749,8 @@
           "cible": "0.13"
         }
       ],
-      "source": "SamuelStrentz/reflex"
+      "source": "SamuelStrentz/reflex",
+      "icone": "icons/apps/reflex-perso.png"
     },
     {
       "id": "oenoleptica",
