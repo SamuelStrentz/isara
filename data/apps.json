@@ -1554,6 +1554,138 @@
         }
       ],
       "source": "hudnoemie-ai/ma-forme-au-feminin"
+    },
+    {
+      "id": "vega",
+      "nom": "Véga",
+      "couleur": "#164a5c",
+      "resume": "",
+      "type": "pwa",
+      "plateformes": [
+        "PWA"
+      ],
+      "version": "0.6",
+      "ouvrir": "",
+      "telechargements": [],
+      "remarque": "",
+      "versions": [
+        {
+          "version": "0.6",
+          "date": "8 déc. 2026",
+          "titre": "Numéro de version",
+          "nouveautes": [
+            "Historique des versions tenu dans CHANGELOG.md pour le tableau de bord Isara"
+          ],
+          "correctifs": [
+            "Le numéro de version affiché dans Réglages est maintenant le bon, il indiquait « version 1 »"
+          ]
+        },
+        {
+          "version": "0.5",
+          "date": "7 déc. 2026",
+          "titre": "Tendance météo",
+          "nouveautes": [
+            "Historique des météos choisies, sauvegardé avec le compte",
+            "Tendance des 7 prochains jours d'après les cycles précédents, affichée seulement si elle se répète assez"
+          ],
+          "correctifs": []
+        },
+        {
+          "version": "0.4",
+          "date": "7 déc. 2026",
+          "titre": "Cycles irréguliers",
+          "nouveautes": [
+            "Import de l'historique des règles en collant des dates dans Réglages",
+            "Tous les cycles comptent dans la moyenne, courts ou longs",
+            "Fourchette élargie pour les cycles irréguliers, avec un message qui l'explique"
+          ],
+          "correctifs": []
+        },
+        {
+          "version": "0.3",
+          "date": "7 déc. 2026",
+          "titre": "Règles en cours",
+          "nouveautes": [
+            "Pendant les règles, l'écran affiche « Règles en cours, fin dans ~N jours », côté utilisatrice et côté partenaire",
+            "Phases et ovulation visibles avec une contraception hormonale, marquées comme théoriques",
+            "Bouton ? qui explique le ~, les couleurs et les phases",
+            "Septième météo : Libido allumée",
+            "Trois conseils par météo pour le partenaire, qui changent chaque jour, et cinq conseils « À savoir »",
+            "Interrupteur « Ma phase du cycle », coupé par défaut, avec un texte doux pour le partenaire",
+            "Bandeau pour le partenaire quand les règles commencent ou se terminent, ou quand l'ovulation approche"
+          ],
+          "correctifs": [
+            "Le compte à rebours du partenaire n'annonce plus « règles dans 27 jours » pendant les règles"
+          ]
+        },
+        {
+          "version": "0.2",
+          "date": "7 déc. 2026",
+          "titre": "Journée, calendrier et duo",
+          "nouveautes": [
+            "Connexion avec Google, sauvegarde en ligne et synchronisation des données",
+            "Noter sa journée : flux, dix symptômes, humeur et note privée",
+            "Calendrier mensuel avec règles notées et prévues, fenêtre fertile estimée et bilan santé du mois",
+            "Six météos du jour choisies par elle seule",
+            "Proposition de choisir la météo Migraine quand une migraine est notée",
+            "Onglet Duo : choix de ce que le partenaire voit, avec aperçu de sa vue",
+            "Lien avec le partenaire par code d'invitation valable 24 h et à usage unique, que l'on peut couper à tout moment",
+            "Vue partenaire en lecture seule, avec un conseil selon la météo",
+            "Réglages : modifier la contraception, la durée du cycle et celle des règles",
+            "Export du journal en PDF par l'impression",
+            "Effacer toutes les données supprime aussi la copie en ligne"
+          ],
+          "correctifs": []
+        },
+        {
+          "version": "0.1",
+          "date": "7 déc. 2026",
+          "titre": "Squelette",
+          "nouveautes": [
+            "Appli installable sur l'écran d'accueil, qui fonctionne sans connexion",
+            "Premier lancement en trois écrans : bienvenue, dates du cycle, contraception",
+            "Écran Aujourd'hui avec l'anneau du cycle, le compte à rebours en fourchette et la phase du jour",
+            "Prévision des prochaines règles d'après la moyenne des derniers cycles",
+            "Bouton « Noter mes règles » pour enregistrer un premier jour de règles",
+            "Réglages avec effacement de toutes les données",
+            "Données gardées uniquement sur le téléphone",
+            "Charte graphique Véga : police Outfit, crème, bleu nuit et corail, logo V et étoile",
+            "Mise en ligne gratuite sur GitHub Pages"
+          ],
+          "correctifs": []
+        }
+      ],
+      "feuille_de_route": [
+        {
+          "statut": "piste",
+          "titre": "Notifications sur le téléphone du partenaire (début et fin des règles, ovulation)"
+        },
+        {
+          "statut": "piste",
+          "titre": "Partager la tendance météo avec le partenaire, avec un interrupteur coupé par défaut"
+        },
+        {
+          "statut": "piste",
+          "titre": "Bouton « Mes règles sont finies » pour noter la vraie fin"
+        },
+        {
+          "statut": "piste",
+          "titre": "Croiser la météo avec les symptômes pour affiner les tendances"
+        },
+        {
+          "statut": "piste",
+          "titre": "Rappel doux du soir pour choisir sa météo"
+        },
+        {
+          "statut": "piste",
+          "titre": "Récap du dimanche avec les météos de la semaine"
+        },
+        {
+          "statut": "piste",
+          "titre": "Alerte si de nouvelles règles sont notées moins de 10 jours après les précédentes"
+        }
+      ],
+      "source": "hudnoemie-ai/vega"
     }
   ]
 }
