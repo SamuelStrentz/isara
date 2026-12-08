@@ -760,7 +760,7 @@
         "PWA"
       ],
       "version": "0.8.0",
-      "ouvrir": "",
+      "ouvrir": "https://samuelstrentz.github.io/oenoleptica",
       "telechargements": [],
       "remarque": "Les 1.x désignent l'ancien logiciel PC (Python), les 0.x la PWA. Dates approximatives.",
       "versions": [
