@@ -340,20 +340,40 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.9",
+      "version": "0.10",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
         {
+          "version": "0.10",
+          "date": "8 déc. 2026",
+          "titre": "Lot 10",
+          "nouveautes": [
+            "Journée entière à ne pas compter : pastille sous le total du jour, la journée sort des stats et des recommandations",
+            "Pas du jour saisis sur l'accueil : l'objectif du jour suit les vrais pas",
+            "Bloc « Estimé ou réalisé » dans le profil : pas, activité hors sport et sport, estimés par le profil et réalisés sur 30 jours",
+            "Scan d'un code-barres inconnu : proposition de créer sa fiche, reconnue au scan suivant",
+            "Code-barres des fiches créées à la main transmis à Reflex",
+            "Envoi à Reflex en double, quand on a mangé la même chose à deux (quantités × 2)",
+            "Catalogue partagé avec le foyer Reflex : recettes, aliments perso et produits scannés communs à tout le foyer",
+            "Rappels par notification à 8 h et 20 h via un relais Cloudflare gratuit",
+            "Douze nouvelles phrases pour le mode chambreur"
+          ],
+          "correctifs": []
+        },
+        {
           "version": "0.9",
           "date": "2 déc. 2026",
           "titre": "Lot 9",
           "nouveautes": [
-            "Envoi des repas à Reflex (par repas ou aliment par aliment, recettes envoyées en ingrédients, boissons en ml)",
-            "Notification du foyer",
-            "Marque « Envoyé à Reflex » avec l'état de la demande",
-            "Confirmation avant un renvoi"
+            "Envoi de repas à Reflex comme demande de sortie de stock",
+            "Choix par repas entier ou aliment par aliment, sur plusieurs jours",
+            "Recettes envoyées en ingrédients, au prorata de la portion mangée",
+            "Boissons servies par format envoyées en ml",
+            "Notification du foyer Reflex par le relais de notifications",
+            "Marque « Envoyé à Reflex » sur le repas, avec l'état de la demande (en attente, validé, refusé)",
+            "Confirmation avant de renvoyer un repas déjà envoyé"
           ],
           "correctifs": []
         },
@@ -362,11 +382,11 @@
           "date": "2 déc. 2026",
           "titre": "Lot 8",
           "nouveautes": [
-            "Synchro Firebase (projet de Reflex, sous macroc_users)",
-            "Connexion Google comme Reflex",
+            "Synchronisation Firebase dans le même projet que Reflex, données sous macroc_users",
+            "Connexion Google identique à Reflex",
             "Envoi automatique des données du téléphone à la première connexion, sans doublon",
-            "Sauvegarde JSON",
-            "SDK Firebase gardé en cache pour marcher hors ligne"
+            "Sauvegarde et import JSON qui ajoutent sans doublon",
+            "Fonctionnement hors ligne conservé, SDK Firebase gardé en cache"
           ],
           "correctifs": []
         },
@@ -375,65 +395,62 @@
           "date": "2 déc. 2026",
           "titre": "Lot 7",
           "nouveautes": [
-            "Nom « Macroc »",
+            "Nouveau nom : Macroc",
             "Carte Burger King complète",
             "Nutriments cliquables sur l'accueil",
-            "Phrases taquines plus longues",
-            "Case « toute la table » retirée"
+            "Phrases taquines plus longues"
           ],
           "correctifs": [
+            "Case « toute la table » retirée de la recherche",
             "Collision entre les identifiants Burger King et ceux des aliments perso",
-            "Tuiles qui débordaient"
+            "Tuiles qui débordaient de l'écran"
           ]
         },
         {
           "version": "0.6",
-          "date": "≈ 1er déc. 2026",
+          "date": "1er déc. 2026",
           "titre": "Lot 6",
           "nouveautes": [
-            "Micronutriments en pastilles (vert, orange, rouge)",
-            "Rétinol",
-            "Produits de boulangerie"
+            "Micronutriments affichés en pastilles vert, orange et rouge selon les seuils",
+            "Rétinol ajouté aux micronutriments"
           ],
           "correctifs": [
-            "Décalage des identifiants de nutriments évité (les nouveaux sont toujours ajoutés à la fin)"
+            "Identifiants des nutriments gardés stables lors de l'ajout d'un nouveau nutriment"
           ]
         },
         {
           "version": "0.5",
-          "date": "fin nov. 2026",
+          "date": "30 nov. 2026",
           "titre": "Lot 5",
           "nouveautes": [
-            "D'où vient chaque nutriment dans le détail d'un repas",
-            "Phrases taquines (« mon petit lardon »…)"
+            "Origine de chaque nutriment dans le détail d'un repas",
+            "Phrases taquines quand on dépasse"
           ],
-          "correctifs": [
-            "Erreur SQL sur le HAVING"
-          ]
+          "correctifs": []
         },
         {
           "version": "0.4",
-          "date": "fin nov. 2026",
+          "date": "30 nov. 2026",
           "titre": "Lot 4",
           "nouveautes": [
             "Saisie en parts",
-            "Partage de recettes",
+            "Partage de recettes par export et import",
             "Jauge rouge en cas de dépassement",
-            "Inversion restant / consommé"
+            "Inversion restant et consommé"
           ],
           "correctifs": [
-            "Déploiement remis en workflow deploy.yml en deux étapes",
+            "Déploiement GitHub Pages remis en workflow deploy.yml en deux étapes",
             "Service worker qui servait d'anciens fichiers"
           ]
         },
         {
           "version": "0.3",
-          "date": "fin nov. 2026",
+          "date": "29 nov. 2026",
           "titre": "Lot 3",
           "nouveautes": [
-            "Activités",
+            "Activités sportives",
             "Recommandations",
-            "Aliment perso",
+            "Création d'aliment perso",
             "Profil en sections repliables",
             "Nouvelles mensurations",
             "Onglet Stats"
@@ -442,54 +459,53 @@
         },
         {
           "version": "0.2",
-          "date": "fin nov. 2026",
+          "date": "28 nov. 2026",
           "titre": "Lot 2",
           "nouveautes": [
             "Nom « Lo Marendon! » et logo de pain",
-            "Bandeau",
+            "Bandeau en haut de l'écran",
             "Standards de petit-déjeuner",
             "Couleurs des macros",
-            "Aliments ajoutés en vert, animation à l'ajout",
-            "Éditeur de recettes à gauche"
+            "Aliments ajoutés surlignés en vert",
+            "Animation à l'ajout d'un aliment",
+            "Éditeur de recettes sur l'écran de gauche"
           ],
           "correctifs": [
-            "Plus d'aliments barrés",
-            "Logo décalé (<symbol> remplacé par <g>)",
-            "Masques et graphiques cassés par le CSS global des SVG"
+            "Aliments barrés supprimés",
+            "Logo décalé",
+            "Masques et graphiques cassés par le style des SVG"
           ]
         },
         {
           "version": "0.1",
-          "date": "fin nov. 2026",
+          "date": "27 nov. 2026",
           "titre": "Lot 1",
           "nouveautes": [
-            "Accueil avec le total du jour et les tuiles de repas (pastille pour compter ou non un repas)",
-            "Page repas avec recherche Ciqual et scan Open Food Facts",
-            "Standards de Beuverie",
-            "Profil métabolique (Mifflin, NEAT, EAT, EPOC, TEF, PAL, TDEE)",
-            "Passage d'écran par swipe"
+            "Accueil avec le total calorique du jour et les tuiles de repas",
+            "Pastille pour compter ou non un repas dans le total",
+            "Page repas avec recherche dans Ciqual et scan Open Food Facts",
+            "Boissons standards pour la Beuverie",
+            "Profil métabolique complet (BMR Mifflin, NEAT, EAT, EPOC, TEF, PAL, TDEE)",
+            "Changement d'écran par swipe"
           ],
           "correctifs": []
         }
       ],
       "feuille_de_route": [
         {
-          "statut": "prévu",
-          "titre": "Micronutriments Burger King estimés à partir de Ciqual"
+          "statut": "piste",
+          "titre": "Estimer les micronutriments des produits Burger King à partir de Ciqual"
         },
         {
-          "statut": "prévu",
+          "statut": "piste",
           "titre": "Photos des repas"
         },
         {
-          "statut": "prévu",
-          "titre": "Activités récupérées de la montre Suunto via Health Connect"
-        },
-        {
-          "statut": "prévu",
-          "titre": "Premier test réel de la synchro et de l'envoi à Reflex sur le vrai Firebase (testés seulement sur un Firebase simulé)"
+          "statut": "piste",
+          "titre": "Récupérer les pas et les activités de la montre Suunto via Health Connect"
         }
-      ]
+      ],
+      "source": "SamuelStrentz/marendon"
     },
     {
       "id": "reflex",
@@ -1333,161 +1349,200 @@
       ]
     },
     {
-      "id": "marendon",
-      "nom": "Macroc",
+      "id": "ma-forme-au-feminin",
+      "nom": "Popi",
       "couleur": "#164a5c",
       "resume": "",
       "type": "pwa",
       "plateformes": [
         "PWA"
       ],
-      "version": "0.10",
+      "version": "0.17",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
         {
-          "version": "0.10",
+          "version": "0.17",
           "date": "8 déc. 2026",
-          "titre": "Lot 10",
+          "titre": "Journal des versions",
           "nouveautes": [
-            "Journée entière à ne pas compter : pastille sous le total du jour, la journée sort des stats et des recommandations",
-            "Pas du jour saisis sur l'accueil : l'objectif du jour suit les vrais pas",
-            "Bloc « Estimé ou réalisé » dans le profil : pas, activité hors sport et sport, estimés par le profil et réalisés sur 30 jours",
-            "Scan d'un code-barres inconnu : proposition de créer sa fiche, reconnue au scan suivant",
-            "Code-barres des fiches créées à la main transmis à Reflex",
-            "Envoi à Reflex en double, quand on a mangé la même chose à deux (quantités × 2)",
-            "Catalogue partagé avec le foyer Reflex : recettes, aliments perso et produits scannés communs à tout le foyer",
-            "Rappels par notification à 8 h et 20 h via un relais Cloudflare gratuit",
-            "Douze nouvelles phrases pour le mode chambreur"
+            "Ajout du fichier CHANGELOG.md avec tout l'historique des versions.",
+            "Le numéro de version affiché dans Réglages est le même que celui du journal des versions."
+          ],
+          "correctifs": []
+        },
+        {
+          "version": "0.16",
+          "date": "4 déc. 2026",
+          "titre": "Écran fixe",
+          "nouveautes": [],
+          "correctifs": [
+            "Le retour à ta position de défilement est instantané, sans montée ni descente animée."
+          ]
+        },
+        {
+          "version": "0.15",
+          "date": "4 déc. 2026",
+          "titre": "Défilement conservé",
+          "nouveautes": [],
+          "correctifs": [
+            "L'écran ne remonte plus en haut à chaque action sur la page, les fiches, la séance et le rapport."
+          ]
+        },
+        {
+          "version": "0.14",
+          "date": "4 déc. 2026",
+          "titre": "Animation stable",
+          "nouveautes": [],
+          "correctifs": [
+            "Le décor ne recule plus quand on nourrit Popi.",
+            "Les personnages du fond du décor sont retirés.",
+            "Le rebond de marche est plus doux et le saut de joie s'arrête après 3 sauts."
+          ]
+        },
+        {
+          "version": "0.13",
+          "date": "4 déc. 2026",
+          "titre": "Méchants et chrono",
+          "nouveautes": [
+            "Les 10 méchants dessinés par toi : 7 péchés en boss de la semaine, et un boss par château.",
+            "Les méchants s'abîment quand leurs points de vie baissent.",
+            "Popi et Bibou sont dessinés exactement comme sur ta planche.",
+            "Le chrono de repos et des séries chronométrées continue quand on quitte l'appli et se rattrape au retour.",
+            "L'écran reste allumé pendant la séance.",
+            "Bip et vibration à la fin du chrono, et notification si elle est autorisée.",
+            "Sur Android, lien vers le minuteur du téléphone pendant le repos."
+          ],
+          "correctifs": [
+            "Plus de flash de l'ancien décor au chargement.",
+            "Popi est plus petit sur la route.",
+            "Plus de rechargement automatique à la toute première visite."
+          ]
+        },
+        {
+          "version": "0.12",
+          "date": "4 déc. 2026",
+          "titre": "Décors v2",
+          "nouveautes": [
+            "12 zones par saison dans les décors.",
+            "Dénivelé : Popi suit le relief du décor.",
+            "Nouveaux terrains."
+          ],
+          "correctifs": []
+        },
+        {
+          "version": "0.11",
+          "date": "4 déc. 2026",
+          "titre": "Choix du personnage",
+          "nouveautes": [
+            "Choix entre Popi le chat rose et Bibou le blob.",
+            "Écran de préparation avant la séance, avec le résumé des exercices et le matériel à prévoir."
+          ],
+          "correctifs": []
+        },
+        {
+          "version": "0.10",
+          "date": "4 déc. 2026",
+          "titre": "Décors des saisons",
+          "nouveautes": [
+            "Décors des 4 saisons en couches avec effet de profondeur.",
+            "Personnages qui se promènent dans la scène d'accueil."
           ],
           "correctifs": []
         },
         {
           "version": "0.9",
-          "date": "2 déc. 2026",
-          "titre": "Lot 9",
+          "date": "4 déc. 2026",
+          "titre": "Séances libres",
           "nouveautes": [
-            "Envoi de repas à Reflex comme demande de sortie de stock",
-            "Choix par repas entier ou aliment par aliment, sur plusieurs jours",
-            "Recettes envoyées en ingrédients, au prorata de la portion mangée",
-            "Boissons servies par format envoyées en ml",
-            "Notification du foyer Reflex par le relais de notifications",
-            "Marque « Envoyé à Reflex » sur le repas, avec l'état de la demande (en attente, validé, refusé)",
-            "Confirmation avant de renvoyer un repas déjà envoyé"
+            "Mode libre pour les séances.",
+            "Durée visée pour la séance.",
+            "Changer, passer ou ajouter un exercice en cours de séance.",
+            "Rappel des données de la montre."
           ],
           "correctifs": []
         },
         {
           "version": "0.8",
-          "date": "2 déc. 2026",
-          "titre": "Lot 8",
+          "date": "4 déc. 2026",
+          "titre": "Popi nouveau style",
           "nouveautes": [
-            "Synchronisation Firebase dans le même projet que Reflex, données sous macroc_users",
-            "Connexion Google identique à Reflex",
-            "Envoi automatique des données du téléphone à la première connexion, sans doublon",
-            "Sauvegarde et import JSON qui ajoutent sans doublon",
-            "Fonctionnement hors ligne conservé, SDK Firebase gardé en cache"
+            "Nouveau style de Popi : menthe, contour, gros reflet, bouche de chat.",
+            "Nouvelles expressions : fatigué et motivé."
           ],
           "correctifs": []
         },
         {
           "version": "0.7",
-          "date": "2 déc. 2026",
-          "titre": "Lot 7",
+          "date": "4 déc. 2026",
+          "titre": "Popi mochi et accueil animé",
           "nouveautes": [
-            "Nouveau nom : Macroc",
-            "Carte Burger King complète",
-            "Nutriments cliquables sur l'accueil",
-            "Phrases taquines plus longues"
+            "Popi mochi tout rond.",
+            "Accueil fusionné avec le voyage : marche animée, pentes, chemins de terre, de sable et de neige."
           ],
-          "correctifs": [
-            "Case « toute la table » retirée de la recherche",
-            "Collision entre les identifiants Burger King et ceux des aliments perso",
-            "Tuiles qui débordaient de l'écran"
-          ]
+          "correctifs": []
         },
         {
           "version": "0.6",
-          "date": "1er déc. 2026",
-          "titre": "Lot 6",
+          "date": "4 déc. 2026",
+          "titre": "Mise à jour automatique",
           "nouveautes": [
-            "Micronutriments affichés en pastilles vert, orange et rouge selon les seuils",
-            "Rétinol ajouté aux micronutriments"
+            "L'appli se met à jour toute seule en revalidant son cache.",
+            "Le numéro de version est affiché dans Réglages."
           ],
-          "correctifs": [
-            "Identifiants des nutriments gardés stables lors de l'ajout d'un nouveau nutriment"
-          ]
+          "correctifs": []
         },
         {
           "version": "0.5",
-          "date": "30 nov. 2026",
-          "titre": "Lot 5",
+          "date": "4 déc. 2026",
+          "titre": "Le voyage de Popi",
           "nouveautes": [
-            "Origine de chaque nutriment dans le détail d'un repas",
-            "Phrases taquines quand on dépasse"
+            "Voyage de Popi : chemin, villages, saisons et châteaux de boss.",
+            "Pas du jour."
           ],
           "correctifs": []
         },
         {
           "version": "0.4",
-          "date": "30 nov. 2026",
-          "titre": "Lot 4",
+          "date": "4 déc. 2026",
+          "titre": "Nouvelle icône",
           "nouveautes": [
-            "Saisie en parts",
-            "Partage de recettes par export et import",
-            "Jauge rouge en cas de dépassement",
-            "Inversion restant et consommé"
+            "Nouvelle icône : Popi brillant, bouche de chat, petit haltère."
           ],
-          "correctifs": [
-            "Déploiement GitHub Pages remis en workflow deploy.yml en deux étapes",
-            "Service worker qui servait d'anciens fichiers"
-          ]
+          "correctifs": []
         },
         {
           "version": "0.3",
-          "date": "29 nov. 2026",
-          "titre": "Lot 3",
+          "date": "4 déc. 2026",
+          "titre": "Analyse des montres",
           "nouveautes": [
-            "Activités sportives",
-            "Recommandations",
-            "Création d'aliment perso",
-            "Profil en sections repliables",
-            "Nouvelles mensurations",
-            "Onglet Stats"
+            "Lecture des captures de montre par reconnaissance de texte.",
+            "Conseils de progression."
           ],
           "correctifs": []
         },
         {
           "version": "0.2",
-          "date": "28 nov. 2026",
-          "titre": "Lot 2",
+          "date": "4 déc. 2026",
+          "titre": "Compagnons",
           "nouveautes": [
-            "Nom « Lo Marendon! » et logo de pain",
-            "Bandeau en haut de l'écran",
-            "Standards de petit-déjeuner",
-            "Couleurs des macros",
-            "Aliments ajoutés surlignés en vert",
-            "Animation à l'ajout d'un aliment",
-            "Éditeur de recettes sur l'écran de gauche"
+            "Compagnons à choisir parmi 7 animaux.",
+            "Tenues et objets de fêtes.",
+            "Expressions aléatoires."
           ],
-          "correctifs": [
-            "Aliments barrés supprimés",
-            "Logo décalé",
-            "Masques et graphiques cassés par le style des SVG"
-          ]
+          "correctifs": []
         },
         {
           "version": "0.1",
-          "date": "27 nov. 2026",
-          "titre": "Lot 1",
+          "date": "4 déc. 2026",
+          "titre": "Première version",
           "nouveautes": [
-            "Accueil avec le total calorique du jour et les tuiles de repas",
-            "Pastille pour compter ou non un repas dans le total",
-            "Page repas avec recherche dans Ciqual et scan Open Food Facts",
-            "Boissons standards pour la Beuverie",
-            "Profil métabolique complet (BMR Mifflin, NEAT, EAT, EPOC, TEF, PAL, TDEE)",
-            "Changement d'écran par swipe"
+            "Popi, avec le compagnon Bibou le blob.",
+            "Pièces cosy.",
+            "Boss monstres.",
+            "Rapports de séance.",
+            "Profil à zéro."
           ],
           "correctifs": []
         }
@@ -1495,18 +1550,10 @@
       "feuille_de_route": [
         {
           "statut": "piste",
-          "titre": "Estimer les micronutriments des produits Burger King à partir de Ciqual"
-        },
-        {
-          "statut": "piste",
-          "titre": "Photos des repas"
-        },
-        {
-          "statut": "piste",
-          "titre": "Récupérer les pas et les activités de la montre Suunto via Health Connect"
+          "titre": "Nouveau style Popi pour les boutons, les cartes et les icônes de toute l'appli"
         }
       ],
-      "source": "SamuelStrentz/marendon"
+      "source": "hudnoemie-ai/ma-forme-au-feminin"
     }
   ]
 }
