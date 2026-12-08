@@ -3,6 +3,21 @@
 ## À venir
 - Piste : notification sur le téléphone quand une appli publie une nouvelle version
 
+## 0.4.0 — 2026-12-08 — Catégories et applis partagées
+### Nouveautés
+- Accueil séparé en Logiciels PC, Applications mobiles et Applications web ; une appli PC + Android apparaît dans les deux, comptée une seule fois
+- Filtres PC, Mobile et Web
+- Publication possible depuis un autre compte GitHub, vers SamuelStrentz/isara par défaut
+### Correctifs
+- Le CHANGELOG met à jour l'appli existante (reconnue par son nom ou son dépôt) au lieu d'en créer une deuxième
+- Les doublons déjà créés sont fusionnés automatiquement au déploiement
+
+## 0.3.1 — 2026-12-07 — Correctifs de publication
+### Correctifs
+- isara.yml vérifie d'abord que le jeton peut écrire dans Isara et donne la marche à suivre au lieu de réessayer en boucle
+- isara.yml n'utilise plus les identifiants du dépôt de l'appli (persist-credentials désactivé)
+- Déploiement d'Isara avec upload-pages-artifact v4
+
 ## 0.3.0 — 2026-12-07 — Mise à jour automatique
 ### Nouveautés
 - Les applis publient elles-mêmes leurs versions sur Isara depuis leur CHANGELOG.md, grâce au workflow isara.yml

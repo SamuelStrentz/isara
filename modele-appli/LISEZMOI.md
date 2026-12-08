@@ -4,7 +4,7 @@ Une fois relié, il suffit de pousser un CHANGELOG.md à jour dans le dépôt de
 
 ## Étape 1 : mettre Isara en v0.3.0 (une fois)
 
-Dans le dépôt d'Isara, remplace tous les fichiers par ceux du zip v0.3.0, **sauf `data/apps.json` et le dossier `telechargements/`** : ils contiennent tes modifications faites depuis le site. Pousse. La fiche « Isara » apparaît toute seule après le déploiement.
+Dans le dépôt d'Isara, remplace tous les fichiers par ceux du zip v0.4.0, **sauf `data/apps.json` et le dossier `telechargements/`** : ils contiennent tes modifications faites depuis le site. Pousse. La fiche « Isara » apparaît toute seule après le déploiement.
 
 ## Étape 2 : créer le jeton d'envoi (une fois, 2 minutes)
 
@@ -13,7 +13,7 @@ C'est un deuxième jeton, réservé aux applis. Il ne sert qu'à écrire dans le
 1. github.com → ta photo → **Settings** → **Developer settings** → **Personal access tokens** → **Fine-grained tokens** → **Generate new token**.
 2. **Token name** : `Isara-auto`. **Expiration** : la plus longue proposée (note la date : il faudra le renouveler).
 3. **Repository access** : **Only select repositories** → le dépôt d'Isara uniquement.
-4. **Permissions** → **Repository permissions** → **Contents** : **Read and write**.
+4. **Permissions** → **Repository permissions** → **Contents** : ouvre la liste et choisis **Read and write**. Attention, GitHub propose **Read-only** par défaut : avec ce réglage, la publication est refusée (erreur 403).
 5. **Generate token** et copie-le (`github_pat_…`).
 
 ## Étape 3 : dans chaque dépôt d'appli (5 minutes par appli)
@@ -29,7 +29,7 @@ Le CHANGELOG remplace l'historique saisi à la main pour les versions qu'il cont
 
 Le workflow prend le nom du dépôt comme identifiant : « Macroc » → `macroc`, « Oenoleptica » → `oenoleptica`. Les identifiants d'Isara sont : `insomnia`, `scribis`, `macroc`, `reflex`, `oenoleptica`, `ostel`, `laubre`, `oeniscan`.
 
-Si ça ne correspond pas, va dans Settings → Secrets and variables → Actions → onglet **Variables** → **New repository variable** : `ISARA_APPLI` = l'identifiant. Même chose avec `ISARA_DEPOT` (par exemple `moncompte/isara`) si le dépôt d'Isara ne s'appelle pas `isara` ou n'est pas sur le même compte.
+Si ça ne correspond pas, va dans Settings → Secrets and variables → Actions → onglet **Variables** → **New repository variable** : `ISARA_APPLI` = l'identifiant. Le workflow publie vers `SamuelStrentz/isara` par défaut. Si le dépôt d'Isara change un jour de nom, crée une variable `ISARA_DEPOT` (par exemple `moncompte/isara`).
 
 ## APK et EXE (Insomnia, Scribis…)
 
@@ -42,3 +42,13 @@ Dépose le fichier dans un dossier `livrables/` à la racine du dépôt de l'app
 - **« aucune version trouvée »** : les titres du CHANGELOG doivent ressembler à `## 0.10 — 2026-12-08`.
 - **Le site d'Isara ne se met pas à jour** : onglet Actions du dépôt d'Isara → « Déployer Isara sur GitHub Pages » doit être vert.
 - **Relancer à la main** : Actions → « Publier sur Isara » → **Run workflow**.
+
+## Publier depuis un autre compte GitHub (applis de ta conjointe)
+
+Ses dépôts peuvent publier sur ton Isara exactement comme les tiens. Le workflow vise `SamuelStrentz/isara`, quel que soit le compte qui le lance.
+
+1. **Toi** : donne-lui la valeur de ton jeton `Isara-auto`, par un canal privé. Il ne permet que d'écrire dans Isara.
+2. **Elle, dans chacun de ses dépôts** : refais l'étape 3. Ajoute le secret `ISARA_TOKEN` avec ce jeton, copie `.github/workflows/isara.yml` et ajoute le `CHANGELOG.md`.
+3. Facultatif, pour qu'elle modifie aussi Isara depuis le site : elle colle ce même jeton dans **Modifier le site** sur son téléphone.
+
+Ses applis apparaissent dans Isara au premier envoi. Les publications portent ton nom dans l'historique du dépôt Isara, puisque le jeton est le tien.

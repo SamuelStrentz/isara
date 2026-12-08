@@ -3,7 +3,7 @@
    Édition : avec un jeton GitHub enregistré sur l'appareil, Isara lit et écrit directement
    dans le dépôt (data/apps.json et telechargements/), ce qui relance le déploiement. */
 {
-  const ISARA_VERSION = '0.3.0';
+  const ISARA_VERSION = '0.4.0';
   const MAX_FICHIER = 95 * 1024 * 1024; // GitHub refuse les fichiers de plus de 100 Mo
   const API = 'https://api.github.com';
 
@@ -37,7 +37,7 @@
   let donnees = { maj: '', site: {}, apps: [] };
   let apps = [];
   let shaJson = '';              // version de data/apps.json lue dans le dépôt
-  let filtre = lsGet('isara-filtre') || 'tout';
+  let filtre = ['tout', 'pc', 'mobile', 'web'].includes(lsGet('isara-filtre')) ? lsGet('isara-filtre') : 'tout';
   let brouillon = null;          // fiche en cours de modification
   let brouillonId = '';          // '' = nouvelle appli
   let enAttente = {};            // chemin -> File, envoyés à l'enregistrement
@@ -146,9 +146,9 @@
     donnees = { maj: d.maj || '', site: d.site || {}, apps: Array.isArray(d.apps) ? d.apps : [] };
     apps = donnees.apps.filter(a => a && a.id && a.nom).map(a => ({ ...a, id: String(a.id), nom: String(a.nom) }));
     $('#titre').textContent = donnees.site.titre || 'Nos applications';
-    const exe = apps.filter(a => a.type === 'exe').length;
-    const nbv = apps.reduce((n, a) => n + (a.versions || []).length, 0);
-    $('#sum').innerHTML = `<b>${apps.length}</b> applis, dont <b>${exe}</b> à installer · <b>${nbv}</b> versions publiées`;
+    const n = c => apps.filter(a => categories(a).includes(c)).length;
+    const nbv = apps.reduce((t, a) => t + (a.versions || []).length, 0);
+    $('#sum').innerHTML = `<b>${apps.length}</b> applis : <b>${n('pc')}</b> sur PC, <b>${n('mobile')}</b> sur mobile, <b>${n('web')}</b> sur le web · <b>${nbv}</b> versions publiées`;
     const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(donnees.maj);
     $('#foot-txt').textContent = `Isara v${ISARA_VERSION}` + (m ? ` · données du ${new Date(+m[1], m[2] - 1, +m[3]).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}` : '');
     accueil();
@@ -181,14 +181,25 @@
     </a>`;
   };
 
+  /* Catégories : une appli PC + Android (Scribis) est dans les deux, mais comptée une fois. */
+  function categories(a) {
+    const txt = [...(a.plateformes || []), ...(a.telechargements || []).map(t => `${t.plateforme || ''} ${t.fichier || ''}`)].join(' ').toLowerCase();
+    const c = [];
+    if (/windows|\bpc\b|macos|linux|\.exe\b|\.msi|\.msix|\.dmg/.test(txt)) c.push('pc');
+    if (/android|\bios\b|iphone|\.apk|\.aab/.test(txt)) c.push('mobile');
+    if (a.type !== 'exe' || /\bpwa\b|\bweb\b/.test(txt)) c.push('web');
+    if (!c.length) c.push('pc');
+    return c;
+  }
+
   function accueil() {
     const q = $('#q').value.trim().toLowerCase();
     const s = donnees.site || {};
-    const sel = apps.filter(a => (filtre === 'tout' || a.type === filtre) &&
-      (a.nom.toLowerCase().includes(q) || String(a.resume || '').toLowerCase().includes(q)));
-    const groupes = [['exe', s.groupe_exe || 'À installer (1.x)'], ['pwa', s.groupe_pwa || 'Applications web (0.x)']];
-    const html = groupes.map(([t, titre]) => {
-      const xs = sel.filter(a => (t === 'exe') === (a.type === 'exe'));
+    const sel = apps.filter(a => a.nom.toLowerCase().includes(q) || String(a.resume || '').toLowerCase().includes(q));
+    const groupes = [['pc', s.groupe_pc || 'Logiciels PC'], ['mobile', s.groupe_mobile || 'Applications mobiles'], ['web', s.groupe_pwa || 'Applications web']]
+      .filter(([c]) => filtre === 'tout' || filtre === c);
+    const html = groupes.map(([c, titre]) => {
+      const xs = sel.filter(a => categories(a).includes(c));
       return xs.length ? `<h2 class="grp">${esc(titre)}</h2><div class="grid">${xs.map(tuile).join('')}</div>` : '';
     }).join('');
     $('#list').innerHTML = html || '<div class="empty">Aucune appli ne correspond.</div>';
@@ -470,8 +481,9 @@
       ${edition() ? `<fieldset class="box"><legend>Textes de l'accueil</legend>
         <div class="fg">
           <label class="f large"><span>Titre</span><input id="s-titre" value="${esc(s.titre || 'Nos applications')}"></label>
-          <label class="f"><span>Groupe des applis à installer</span><input id="s-exe" value="${esc(s.groupe_exe || 'À installer (1.x)')}"></label>
-          <label class="f"><span>Groupe des PWA</span><input id="s-pwa" value="${esc(s.groupe_pwa || 'Applications web (0.x)')}"></label>
+          <label class="f"><span>Groupe des logiciels PC</span><input id="s-pc" value="${esc(s.groupe_pc || 'Logiciels PC')}"></label>
+          <label class="f"><span>Groupe des applis mobiles</span><input id="s-mobile" value="${esc(s.groupe_mobile || 'Applications mobiles')}"></label>
+          <label class="f"><span>Groupe des applis web</span><input id="s-pwa" value="${esc(s.groupe_pwa || 'Applications web')}"></label>
         </div>
         <div class="acts"><button type="button" class="primary" id="s-ok" data-sauver>Enregistrer les textes</button><span id="etat" class="meta" aria-live="polite"></span></div>
       </fieldset>` : ''}`;
@@ -507,7 +519,7 @@
       await charger();
     } else if (b.id === 's-ok') {
       const nouvelles = clone(donnees);
-      nouvelles.site = { ...(nouvelles.site || {}), titre: $('#s-titre').value.trim() || 'Nos applications', groupe_exe: $('#s-exe').value.trim(), groupe_pwa: $('#s-pwa').value.trim() };
+      nouvelles.site = { ...(nouvelles.site || {}), titre: $('#s-titre').value.trim() || 'Nos applications', groupe_pc: $('#s-pc').value.trim(), groupe_mobile: $('#s-mobile').value.trim(), groupe_pwa: $('#s-pwa').value.trim() };
       if (await sauver(nouvelles, "Isara : textes de l'accueil")) location.hash = '';
     }
   });

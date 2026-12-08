@@ -137,7 +137,46 @@ if (!cl.versions.length) stop('aucune version trouvée dans le CHANGELOG (titres
 /* ---------- Fusion dans apps.json ---------- */
 const donnees = JSON.parse(fs.readFileSync(cheminJson, 'utf8'));
 donnees.apps = Array.isArray(donnees.apps) ? donnees.apps : [];
-let app = donnees.apps.find(a => a.id === appliId);
+/* Doublons : deux fiches pour la même appli (même nom, ou même dépôt source).
+   On garde la première (celle créée à la main, avec son identifiant d'origine),
+   on y verse les versions et téléchargements de l'autre, puis on supprime l'autre. */
+const cle = v => String(v || '').trim().toLowerCase().replace(/^v(?=\d)/, '');
+const memeSource = (a, b) => a.source && b.source && String(a.source).toLowerCase() === String(b.source).toLowerCase();
+function fusionner(base, autre) {
+  base.versions = Array.isArray(base.versions) ? base.versions : [];
+  for (const v of [...(autre.versions || [])].reverse()) {
+    const i = base.versions.findIndex(x => cle(x.version) === cle(v.version));
+    if (i >= 0) base.versions[i] = { ...base.versions[i], ...v };
+    else base.versions.unshift(v);
+  }
+  if (autre.source) { base.version = autre.version || base.version; base.source = autre.source; }
+  for (const k of ['resume', 'ouvrir', 'remarque']) if (!base[k] && autre[k]) base[k] = autre[k];
+  if ((autre.feuille_de_route || []).length && autre.source) base.feuille_de_route = autre.feuille_de_route;
+  base.telechargements = Array.isArray(base.telechargements) ? base.telechargements : [];
+  for (const t of autre.telechargements || []) {
+    const x = base.telechargements.find(y => (y.plateforme || '').toLowerCase() === (t.plateforme || '').toLowerCase());
+    if (!x) base.telechargements.push(t); else if (t.fichier) x.fichier = t.fichier;
+  }
+  base.plateformes = [...new Set([...(base.plateformes || []), ...(autre.plateformes || [])])];
+}
+let fusions = 0;
+for (let i = 0; i < donnees.apps.length; i++) {
+  for (let j = donnees.apps.length - 1; j > i; j--) {
+    const a = donnees.apps[i], b = donnees.apps[j];
+    if (slug(a.nom) === slug(b.nom) || memeSource(a, b)) {
+      fusionner(a, b);
+      donnees.apps.splice(j, 1);
+      fusions++;
+      console.log(`Isara : doublon fusionné, « ${b.nom} » (${b.id}) versé dans « ${a.nom} » (${a.id}).`);
+    }
+  }
+}
+
+// L'appli existe-t-elle déjà ? Par identifiant, par dépôt source, puis par nom.
+const nomCl = slug(args.nom || cl.nom);
+let app = donnees.apps.find(a => a.id === appliId)
+  || (args.source && donnees.apps.find(a => memeSource(a, { source: args.source })))
+  || donnees.apps.find(a => slug(a.nom) === appliId || (nomCl && slug(a.nom) === nomCl));
 const nouvelle = !app;
 if (!app) {
   const exe = /^[1-9]/.test(cl.versions[0].version);
@@ -150,7 +189,6 @@ if (!app) {
 app.versions = Array.isArray(app.versions) ? app.versions : [];
 const avant = JSON.stringify(app);
 
-const cle = v => String(v || '').trim().toLowerCase().replace(/^v(?=\d)/, '');
 for (const v of [...cl.versions].reverse()) {
   const i = app.versions.findIndex(x => cle(x.version) === cle(v.version));
   if (i >= 0) {
@@ -175,7 +213,7 @@ for (const f of args.fichier) {
   const plateforme = plateformeDe(f);
   if (!plateforme) { console.warn(`Isara : type de fichier non reconnu, ignoré : ${f}`); continue; }
   const ext = path.extname(f).toLowerCase();
-  const dossier = path.join(racine, 'telechargements', appliId);
+  const dossier = path.join(racine, 'telechargements', app.id);
   fs.mkdirSync(dossier, { recursive: true });
   const nom = nomFichier(path.basename(f));
   for (const vieux of fs.readdirSync(dossier)) {
@@ -184,7 +222,7 @@ for (const f of args.fichier) {
   const cible = path.join(dossier, nom);
   const identique = fs.existsSync(cible) && fs.readFileSync(cible).equals(fs.readFileSync(f));
   if (!identique) fs.copyFileSync(f, cible);
-  const lien = `telechargements/${appliId}/${nom}`;
+  const lien = `telechargements/${app.id}/${nom}`;
   app.telechargements = Array.isArray(app.telechargements) ? app.telechargements : [];
   const t = app.telechargements.find(x => (x.plateforme || '').toLowerCase() === plateforme.toLowerCase());
   if (t) t.fichier = lien; else app.telechargements.push({ plateforme, fichier: lien });
@@ -193,7 +231,7 @@ for (const f of args.fichier) {
 }
 
 /* ---------- Écriture ---------- */
-const change = nouvelle || copies.length || JSON.stringify(app) !== avant;
+const change = nouvelle || fusions || copies.length || JSON.stringify(app) !== avant;
 if (change) {
   donnees.maj = new Intl.DateTimeFormat('fr-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
   fs.writeFileSync(cheminJson, JSON.stringify(donnees, null, 2) + '\n');

@@ -1,4 +1,4 @@
-# Isara v0.3.0
+# Isara v0.4.0
 
 Le tableau de bord de nos applications : version actuelle, liens, téléchargements APK/EXE, historique des versions et feuille de route. C'est une PWA installable sur téléphone et sur PC, hébergée sur GitHub Pages.
 
