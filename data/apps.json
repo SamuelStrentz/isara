@@ -116,51 +116,52 @@
       ],
       "feuille_de_route": [
         {
-          "cible": "1.5",
           "statut": "prévu",
-          "titre": "Clavier de l'ordinateur utilisable comme clavier MIDI"
+          "titre": "Clavier de l'ordinateur utilisable comme clavier MIDI",
+          "cible": "1.5"
         },
         {
-          "cible": "1.5",
           "statut": "prévu",
-          "titre": "Copier-coller de clips"
+          "titre": "Copier-coller de clips",
+          "cible": "1.5"
         },
         {
-          "cible": "1.5",
           "statut": "prévu",
-          "titre": "Note de référence au choix dans le suivi de justesse"
+          "titre": "Note de référence au choix dans le suivi de justesse",
+          "cible": "1.5"
         },
         {
-          "cible": "1.6",
           "statut": "prévu",
-          "titre": "Prises multiples (comping)"
+          "titre": "Prises multiples (comping)",
+          "cible": "1.6"
         },
         {
-          "cible": "1.6",
           "statut": "prévu",
-          "titre": "Fondus enchaînés automatiques"
+          "titre": "Fondus enchaînés automatiques",
+          "cible": "1.6"
         },
         {
-          "cible": "1.6",
           "statut": "prévu",
-          "titre": "Normalisation, export MP3"
+          "titre": "Normalisation, export MP3",
+          "cible": "1.6"
         },
         {
-          "cible": "1.7",
           "statut": "prévu",
-          "titre": "Automation du panoramique et des effets"
+          "titre": "Automation du panoramique et des effets",
+          "cible": "1.7"
         },
         {
-          "cible": "1.7",
           "statut": "prévu",
-          "titre": "Marqueurs"
+          "titre": "Marqueurs",
+          "cible": "1.7"
         },
         {
-          "cible": "1.7",
           "statut": "prévu",
-          "titre": "Compensation de latence"
+          "titre": "Compensation de latence",
+          "cible": "1.7"
         }
-      ]
+      ],
+      "icone": "icons/apps/insomnia-perso.png"
     },
     {
       "id": "scribis",
