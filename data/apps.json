@@ -1695,6 +1695,192 @@
       ],
       "source": "hudnoemie-ai/vega",
       "icone": "icons/apps/vega-perso.png"
+    },
+    {
+      "id": "gratitude",
+      "nom": "Gratitude",
+      "couleur": "#164a5c",
+      "resume": "",
+      "type": "pwa",
+      "plateformes": [
+        "PWA"
+      ],
+      "version": "0.10",
+      "ouvrir": "",
+      "telechargements": [],
+      "remarque": "",
+      "versions": [
+        {
+          "version": "0.10",
+          "date": "7 déc. 2026",
+          "titre": "Proches sans compte",
+          "nouveautes": [
+            "Une liste peut être faite pour un proche sans compte (Papa, un ami) : on écrit son prénom",
+            "Sur ces listes, le bouton « Je le prends » apparaît et les cadeaux pris comptent dans le Budget",
+            "Le code d'invitation du groupe est affiché en grand, avec un bouton pour le copier",
+            "« Chez mes proches » est classé par nombre de cadeaux, les listes les plus remplies en haut"
+          ],
+          "correctifs": [
+            "Les très longues listes ne ralentissent plus l'appli : les cadeaux s'affichent par paquets avec « Voir plus »"
+          ]
+        },
+        {
+          "version": "0.9",
+          "date": "6 déc. 2026",
+          "titre": "Saisons et fêtes",
+          "nouveautes": [
+            "Thèmes de saison : hiver, printemps, été, automne, avec des décors derrière les cartes",
+            "Thèmes de fête : Noël, Saint-Valentin, fête des mères, fête des pères, anniversaire",
+            "Réglages pour choisir le thème de saison et le thème de fête"
+          ],
+          "correctifs": [
+            "Le ruban du logo suit la couleur du thème"
+          ]
+        },
+        {
+          "version": "0.8",
+          "date": "6 déc. 2026",
+          "titre": "Isara et budget",
+          "nouveautes": [
+            "Page À propos d'Isara et mentions légales",
+            "Appareil photo plus discret, avec un menu « Ajouter »",
+            "Budget : trois propositions de sélection de cadeaux",
+            "Tiroirs Maison et Fondamentaux sur le profil",
+            "Import d'une liste Youpili"
+          ],
+          "correctifs": [
+            "Le bilan de l'année est accessible depuis Budget et depuis Réglages"
+          ]
+        },
+        {
+          "version": "0.7",
+          "date": "6 déc. 2026",
+          "titre": "Visite guidée",
+          "nouveautes": [
+            "Visite guidée interactive",
+            "Fenêtre « Quoi de neuf ? »",
+            "Réglages : mode clair ou sombre, bandeau, suppression du compte",
+            "Cartes avec bouton pleine largeur"
+          ],
+          "correctifs": [
+            "Secret Santa devenu facultatif"
+          ]
+        },
+        {
+          "version": "0.6",
+          "date": "6 déc. 2026",
+          "titre": "Cagnotte et notifications",
+          "nouveautes": [
+            "Cagnotte sur proposition",
+            "Notifications sans spoiler",
+            "Fil de discussion par cadeau",
+            "Bouton « partant(e) » pour les cagnottes",
+            "Bilan de l'année",
+            "Listes épinglées",
+            "Mise à jour en temps réel"
+          ],
+          "correctifs": [
+            "Le budget compte les listes créées pour quelqu'un"
+          ]
+        },
+        {
+          "version": "0.5",
+          "date": "6 déc. 2026",
+          "titre": "Groupes et événements",
+          "nouveautes": [
+            "Cagnotte à plusieurs",
+            "Événements avec compte à rebours",
+            "Secret Santa",
+            "Listes visibles dans plusieurs groupes ou faites pour quelqu'un",
+            "Taille de tuile réglable par liste"
+          ],
+          "correctifs": [
+            "Compatibilité avec les anciennes listes"
+          ]
+        },
+        {
+          "version": "0.4",
+          "date": "6 déc. 2026",
+          "titre": "Liens et hors ligne",
+          "nouveautes": [
+            "Classement automatique des cadeaux",
+            "Lecture des liens : titre, image et prix",
+            "Fiche d'un proche accessible depuis sa liste",
+            "Partage vers Gratitude depuis le téléphone",
+            "Détection des doublons",
+            "Mode hors ligne"
+          ],
+          "correctifs": [
+            "Tiroirs fermés par défaut",
+            "Balayage sans rechargement de la page",
+            "Catégories ajoutées"
+          ]
+        },
+        {
+          "version": "0.3",
+          "date": "5 déc. 2026",
+          "titre": "Profil et fiche",
+          "nouveautes": [
+            "Idée rapide",
+            "Profil avec suggestions",
+            "Fiche complète : tailles, mesures, morphologie, checklist « avant de payer »"
+          ],
+          "correctifs": [
+            "Fond bleu-gris",
+            "Saisie directe des tailles"
+          ]
+        },
+        {
+          "version": "0.2",
+          "date": "5 déc. 2026",
+          "titre": "Style tuiles ruban",
+          "nouveautes": [
+            "Style bleu avec tuiles ruban",
+            "Page liste en grille de deux colonnes"
+          ],
+          "correctifs": [
+            "Mises à jour immédiates grâce au service worker"
+          ]
+        },
+        {
+          "version": "0.1",
+          "date": "5 déc. 2026",
+          "titre": "Première version",
+          "nouveautes": [
+            "Listes de cadeaux",
+            "Réservations sans spoiler",
+            "Photo rapide",
+            "Anniversaires à venir",
+            "Budget par liste"
+          ],
+          "correctifs": [
+            "Chemins relatifs pour GitHub Pages"
+          ]
+        }
+      ],
+      "feuille_de_route": [
+        {
+          "statut": "prévu",
+          "titre": "Tester à deux comptes : temps réel, partage, Secret Santa, suppression de compte"
+        },
+        {
+          "statut": "prévu",
+          "titre": "Remplacer les liens Youpili de « Mes envies » par les vrais liens des boutiques"
+        },
+        {
+          "statut": "prévu",
+          "titre": "Ajouter le fichier du schéma de base de données au dépôt"
+        },
+        {
+          "statut": "prévu",
+          "titre": "Traiter les avertissements de sécurité de Supabase"
+        },
+        {
+          "statut": "piste",
+          "titre": "Choisir par groupe si la section Maison est visible"
+        }
+      ],
+      "source": "hudnoemie-ai/Gratitude-"
     }
   ]
 }
