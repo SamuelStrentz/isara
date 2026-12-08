@@ -3,7 +3,7 @@
    Édition : avec un jeton GitHub enregistré sur l'appareil, Isara lit et écrit directement
    dans le dépôt (data/apps.json et telechargements/), ce qui relance le déploiement. */
 {
-  const ISARA_VERSION = '0.4.0';
+  const ISARA_VERSION = '0.4.1';
   const MAX_FICHIER = 95 * 1024 * 1024; // GitHub refuse les fichiers de plus de 100 Mo
   const API = 'https://api.github.com';
 
@@ -14,6 +14,9 @@
   const lienOk = u => { u = String(u || '').trim(); return /^https:\/\//i.test(u) || (/^[\w./-]+$/.test(u) && !u.includes('..') && !u.startsWith('/')); };
   const TODO = '<span class="todo">à compléter</span>';
   const initiale = nom => esc(Array.from(String(nom || '?'))[0] || '?');
+  const icone = (a, big) => lienOk(a.icone) && !/^https?:/i.test(a.icone)
+    ? `<img class="ico img${big ? ' big' : ''}" src="${esc(a.icone)}" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ico${big ? ' big' : ''}',textContent:this.dataset.l}))" data-l="${initiale(a.nom)}">`
+    : `<span class="ico${big ? ' big' : ''}" aria-hidden="true">${initiale(a.nom)}</span>`;
   const clone = o => JSON.parse(JSON.stringify(o));
   const sansAccents = s => String(s || '').replace(/œ/g, 'oe').replace(/Œ/g, 'Oe').normalize('NFD').replace(/\p{M}/gu, '');
   const slug = s => sansAccents(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40);
@@ -174,7 +177,7 @@
   const tuile = a => {
     const d = (a.versions || [])[0];
     return `<a class="app" href="#${esc(a.id)}" style="--c:${couleur(a.couleur)}">
-      <span class="ico" aria-hidden="true">${initiale(a.nom)}</span>
+      ${icone(a)}
       <span><span class="nm">${esc(a.nom)}</span><br>
         <span class="pill">v${esc(a.version || '?')}</span>
         <span class="meta">${d && d.date ? esc(d.date) : (a.type === 'exe' ? 'à installer' : 'PWA')}</span></span>
@@ -244,7 +247,7 @@
     el.innerHTML = `
       <div class="nav"><a class="back" href="#">← Toutes les applis</a>${edition() ? `<a class="edit" href="#modifier:${esc(a.id)}">Modifier</a>` : ''}</div>
       <div class="hd">
-        <span class="ico big" aria-hidden="true">${initiale(a.nom)}</span>
+        ${icone(a, true)}
         <div><h1>${esc(a.nom)}</h1><div class="meta">${esc((a.plateformes || []).join(' · '))}</div></div>
       </div>
       <p class="lead">${a.resume ? esc(a.resume) : 'Description ' + TODO}</p>
