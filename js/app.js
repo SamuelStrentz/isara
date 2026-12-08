@@ -281,6 +281,14 @@
     : opts.choix ? `<select data-k="${k}">${opts.choix.map(([v, l]) => `<option value="${esc(v)}"${v === val ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select>`
     : `<input data-k="${k}" type="${opts.type || 'text'}" value="${esc(val)}" placeholder="${esc(opts.ph || '')}"${opts.ro ? ' readonly' : ''}${opts.type === 'url' ? ' inputmode="url" autocapitalize="off"' : ''}>`}</label>`;
 
+  let apercuUrl = '';
+  function apercu(a) {
+    const f = enAttente[a.icone];
+    if (apercuUrl) { URL.revokeObjectURL(apercuUrl); apercuUrl = ''; }
+    if (f) { apercuUrl = URL.createObjectURL(f); return `<img class="ico big img" src="${apercuUrl}" alt="Aperçu du logo">`; }
+    return icone(a, true);
+  }
+
   function editeur() {
     const a = brouillon, nouv = !brouillonId;
     const el = $('#vue-edit');
@@ -302,6 +310,16 @@
           ${champ('Version actuelle', 'version', a.version, { ph: '0.1' })}
           ${champ('Plateformes (séparées par des virgules)', 'plateformes', (a.plateformes || []).join(', '), { ph: 'Windows, Android' })}
           <label class="f"><span>Couleur</span><input data-k="couleur" type="color" value="${esc(couleur(a.couleur))}"></label>
+          <div class="f large"><span>Logo</span>
+            <div class="logo">
+              ${apercu(a)}
+              <div class="acts">
+                <label class="mini file">${a.icone ? 'Changer le logo' : 'Ajouter un logo'}<input type="file" data-logo="1" accept="image/png,image/jpeg,image/webp"></label>
+                ${a.icone ? '<button type="button" class="mini del" data-logo-del="1">Retirer</button>' : ''}
+              </div>
+            </div>
+            <span class="hint">Image carrée, PNG de préférence, 1 Mo au plus. Un logo ajouté ici n'est jamais remplacé par la publication automatique.</span>
+          </div>
           ${champ('Résumé', 'resume', a.resume, { zone: true, large: true, rows: 2 })}
           ${champ("Lien pour ouvrir l'appli (PWA)", 'ouvrir', a.ouvrir, { type: 'url', large: true, ph: 'https://…' })}
           ${champ('Remarque', 'remarque', a.remarque, { zone: true, large: true, rows: 2 })}
@@ -384,6 +402,18 @@
     if (k === 'couleur') $('#vue-edit').style.setProperty('--c', couleur(e.target.value));
   });
   $('#vue-edit').addEventListener('change', e => {
+    if (e.target.dataset.logo && brouillon) {
+      const f = e.target.files && e.target.files[0];
+      if (!f) return;
+      const ext = /png$/i.test(f.type) ? 'png' : /jpe?g$/i.test(f.type) ? 'jpg' : /webp$/i.test(f.type) ? 'webp' : '';
+      if (!ext) { toast('Choisis une image PNG, JPEG ou WebP.', true); e.target.value = ''; return; }
+      if (f.size > 1024 * 1024) { toast(`${f.name} fait ${taille(f.size)} : 1 Mo au plus pour un logo.`, true); e.target.value = ''; return; }
+      if (enAttente[brouillon.icone]) delete enAttente[brouillon.icone];
+      brouillon.icone = `icons/apps/${brouillon.id || slug(brouillon.nom) || 'appli'}-perso.${ext}`;
+      enAttente[brouillon.icone] = f;
+      editeur();
+      return;
+    }
     const i = e.target.dataset.up;
     if (i == null || !brouillon) return;
     const f = e.target.files && e.target.files[0];
@@ -403,6 +433,7 @@
     const b = e.target.closest('button');
     if (!b || !brouillon) return;
     const d = b.dataset;
+    if (d.logoDel) { if (enAttente[brouillon.icone]) delete enAttente[brouillon.icone]; brouillon.icone = ''; editeur(); return; }
     if (d.add) {
       const L = brouillon[d.add];
       if (d.add === 'versions') L.unshift({ version: '', date: new Date().toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' }), titre: '', nouveautes: [], correctifs: [] });
@@ -441,7 +472,10 @@
         const f = enAttente[t.fichier];
         if (f && !t.fichier.startsWith(`telechargements/${a.id}/`)) { delete enAttente[t.fichier]; t.fichier = `telechargements/${a.id}/${nomFichier(f.name)}`; enAttente[t.fichier] = f; }
       }
+      const fl = enAttente[a.icone];
+      if (fl) { const ext = a.icone.split('.').pop(); delete enAttente[a.icone]; a.icone = `icons/apps/${a.id}-perso.${ext}`; enAttente[a.icone] = fl; }
     }
+    if (!a.icone) delete a.icone;
     a.ouvrir = String(a.ouvrir || '').trim();
     if (a.ouvrir && !/^https:\/\//i.test(a.ouvrir)) return toast("Le lien de l'appli doit commencer par https://", true);
     a.telechargements = a.telechargements.map(t => ({ plateforme: String(t.plateforme || '').trim(), fichier: String(t.fichier || '').trim() })).filter(t => t.plateforme || t.fichier);

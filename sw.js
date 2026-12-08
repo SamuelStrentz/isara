@@ -1,6 +1,6 @@
 /* Service worker d'Isara.
    À chaque nouvelle version d'Isara, change VERSION : les téléphones proposeront la mise à jour. */
-const VERSION = '0.4.0';
+const VERSION = '0.4.1';
 const CACHE = 'isara-' + VERSION;
 const COQUILLE = [
   './',
@@ -41,7 +41,7 @@ self.addEventListener('fetch', e => {
   if (url.origin === location.origin && url.pathname.includes('/telechargements/')) return;
 
   // Données et pages : réseau d'abord, pour toujours voir les dernières notes ; cache si hors ligne.
-  if (url.origin === location.origin && (req.mode === 'navigate' || url.pathname.endsWith('/data/apps.json'))) {
+  if (url.origin === location.origin && (req.mode === 'navigate' || url.pathname.endsWith('/data/apps.json') || url.pathname.includes('/icons/apps/'))) {
     e.respondWith(
       fetch(req)
         .then(res => {

@@ -3,6 +3,14 @@
 ## À venir
 - Piste : notification sur le téléphone quand une appli publie une nouvelle version
 
+## 0.4.1 — 2026-12-08 — Logos des applis
+### Nouveautés
+- Logo de chaque appli affiché à la place de la première lettre
+- isara.yml envoie automatiquement le logo trouvé dans le dépôt de l'appli (fichier PNG contenant « icon »)
+- Ajout, changement ou retrait du logo à la main depuis l'éditeur ; un logo ajouté à la main n'est jamais remplacé par la publication automatique
+### Correctifs
+- Un logo modifié s'affiche sans attendre la vidange du cache
+
 ## 0.4.0 — 2026-12-08 — Catégories et applis partagées
 ### Nouveautés
 - Accueil séparé en Logiciels PC, Applications mobiles et Applications web ; une appli PC + Android apparaît dans les deux, comptée une seule fois
