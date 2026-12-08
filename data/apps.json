@@ -329,7 +329,8 @@
           "statut": "piste",
           "titre": "Synchronisation PC ↔ téléphone, gratuite avec Syncthing"
         }
-      ]
+      ],
+      "icone": "icons/apps/scribis-perso.png"
     },
     {
       "id": "macroc",
