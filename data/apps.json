@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-07",
+  "maj": "2026-12-08",
   "site": {
     "titre": "Nos applications",
     "groupe_exe": "À installer (1.x)",
@@ -1331,6 +1331,182 @@
           "titre": "Photos envoyées en 1024 px et Gemini Flash-Lite en premier, pour ménager les quotas gratuits"
         }
       ]
+    },
+    {
+      "id": "marendon",
+      "nom": "Macroc",
+      "couleur": "#164a5c",
+      "resume": "",
+      "type": "pwa",
+      "plateformes": [
+        "PWA"
+      ],
+      "version": "0.10",
+      "ouvrir": "",
+      "telechargements": [],
+      "remarque": "",
+      "versions": [
+        {
+          "version": "0.10",
+          "date": "8 déc. 2026",
+          "titre": "Lot 10",
+          "nouveautes": [
+            "Journée entière à ne pas compter : pastille sous le total du jour, la journée sort des stats et des recommandations",
+            "Pas du jour saisis sur l'accueil : l'objectif du jour suit les vrais pas",
+            "Bloc « Estimé ou réalisé » dans le profil : pas, activité hors sport et sport, estimés par le profil et réalisés sur 30 jours",
+            "Scan d'un code-barres inconnu : proposition de créer sa fiche, reconnue au scan suivant",
+            "Code-barres des fiches créées à la main transmis à Reflex",
+            "Envoi à Reflex en double, quand on a mangé la même chose à deux (quantités × 2)",
+            "Catalogue partagé avec le foyer Reflex : recettes, aliments perso et produits scannés communs à tout le foyer",
+            "Rappels par notification à 8 h et 20 h via un relais Cloudflare gratuit",
+            "Douze nouvelles phrases pour le mode chambreur"
+          ],
+          "correctifs": []
+        },
+        {
+          "version": "0.9",
+          "date": "2 déc. 2026",
+          "titre": "Lot 9",
+          "nouveautes": [
+            "Envoi de repas à Reflex comme demande de sortie de stock",
+            "Choix par repas entier ou aliment par aliment, sur plusieurs jours",
+            "Recettes envoyées en ingrédients, au prorata de la portion mangée",
+            "Boissons servies par format envoyées en ml",
+            "Notification du foyer Reflex par le relais de notifications",
+            "Marque « Envoyé à Reflex » sur le repas, avec l'état de la demande (en attente, validé, refusé)",
+            "Confirmation avant de renvoyer un repas déjà envoyé"
+          ],
+          "correctifs": []
+        },
+        {
+          "version": "0.8",
+          "date": "2 déc. 2026",
+          "titre": "Lot 8",
+          "nouveautes": [
+            "Synchronisation Firebase dans le même projet que Reflex, données sous macroc_users",
+            "Connexion Google identique à Reflex",
+            "Envoi automatique des données du téléphone à la première connexion, sans doublon",
+            "Sauvegarde et import JSON qui ajoutent sans doublon",
+            "Fonctionnement hors ligne conservé, SDK Firebase gardé en cache"
+          ],
+          "correctifs": []
+        },
+        {
+          "version": "0.7",
+          "date": "2 déc. 2026",
+          "titre": "Lot 7",
+          "nouveautes": [
+            "Nouveau nom : Macroc",
+            "Carte Burger King complète",
+            "Nutriments cliquables sur l'accueil",
+            "Phrases taquines plus longues"
+          ],
+          "correctifs": [
+            "Case « toute la table » retirée de la recherche",
+            "Collision entre les identifiants Burger King et ceux des aliments perso",
+            "Tuiles qui débordaient de l'écran"
+          ]
+        },
+        {
+          "version": "0.6",
+          "date": "1er déc. 2026",
+          "titre": "Lot 6",
+          "nouveautes": [
+            "Micronutriments affichés en pastilles vert, orange et rouge selon les seuils",
+            "Rétinol ajouté aux micronutriments"
+          ],
+          "correctifs": [
+            "Identifiants des nutriments gardés stables lors de l'ajout d'un nouveau nutriment"
+          ]
+        },
+        {
+          "version": "0.5",
+          "date": "30 nov. 2026",
+          "titre": "Lot 5",
+          "nouveautes": [
+            "Origine de chaque nutriment dans le détail d'un repas",
+            "Phrases taquines quand on dépasse"
+          ],
+          "correctifs": []
+        },
+        {
+          "version": "0.4",
+          "date": "30 nov. 2026",
+          "titre": "Lot 4",
+          "nouveautes": [
+            "Saisie en parts",
+            "Partage de recettes par export et import",
+            "Jauge rouge en cas de dépassement",
+            "Inversion restant et consommé"
+          ],
+          "correctifs": [
+            "Déploiement GitHub Pages remis en workflow deploy.yml en deux étapes",
+            "Service worker qui servait d'anciens fichiers"
+          ]
+        },
+        {
+          "version": "0.3",
+          "date": "29 nov. 2026",
+          "titre": "Lot 3",
+          "nouveautes": [
+            "Activités sportives",
+            "Recommandations",
+            "Création d'aliment perso",
+            "Profil en sections repliables",
+            "Nouvelles mensurations",
+            "Onglet Stats"
+          ],
+          "correctifs": []
+        },
+        {
+          "version": "0.2",
+          "date": "28 nov. 2026",
+          "titre": "Lot 2",
+          "nouveautes": [
+            "Nom « Lo Marendon! » et logo de pain",
+            "Bandeau en haut de l'écran",
+            "Standards de petit-déjeuner",
+            "Couleurs des macros",
+            "Aliments ajoutés surlignés en vert",
+            "Animation à l'ajout d'un aliment",
+            "Éditeur de recettes sur l'écran de gauche"
+          ],
+          "correctifs": [
+            "Aliments barrés supprimés",
+            "Logo décalé",
+            "Masques et graphiques cassés par le style des SVG"
+          ]
+        },
+        {
+          "version": "0.1",
+          "date": "27 nov. 2026",
+          "titre": "Lot 1",
+          "nouveautes": [
+            "Accueil avec le total calorique du jour et les tuiles de repas",
+            "Pastille pour compter ou non un repas dans le total",
+            "Page repas avec recherche dans Ciqual et scan Open Food Facts",
+            "Boissons standards pour la Beuverie",
+            "Profil métabolique complet (BMR Mifflin, NEAT, EAT, EPOC, TEF, PAL, TDEE)",
+            "Changement d'écran par swipe"
+          ],
+          "correctifs": []
+        }
+      ],
+      "feuille_de_route": [
+        {
+          "statut": "piste",
+          "titre": "Estimer les micronutriments des produits Burger King à partir de Ciqual"
+        },
+        {
+          "statut": "piste",
+          "titre": "Photos des repas"
+        },
+        {
+          "statut": "piste",
+          "titre": "Récupérer les pas et les activités de la montre Suunto via Health Connect"
+        }
+      ],
+      "source": "SamuelStrentz/marendon"
     }
   ]
 }
