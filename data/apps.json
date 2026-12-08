@@ -1112,9 +1112,9 @@
       ],
       "feuille_de_route": [
         {
-          "cible": "1.0",
           "statut": "piste",
-          "titre": "Widget Android : emballer l'appli en vraie appli Android (TWA, widget en Kotlin)"
+          "titre": "Widget Android : emballer l'appli en vraie appli Android (TWA, widget en Kotlin)",
+          "cible": "1.0"
         },
         {
           "statut": "prévu",
@@ -1128,7 +1128,8 @@
           "statut": "piste",
           "titre": "Rappel garanti le 1er du mois : événement récurrent du calendrier, ou fonction Firebase programmée (forfait Blaze)"
         }
-      ]
+      ],
+      "icone": "icons/apps/ostel-perso.png"
     },
     {
       "id": "laubre",
