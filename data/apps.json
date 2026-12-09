@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-08",
+  "maj": "2026-12-09",
   "site": {
     "titre": "Nos applications",
     "groupe_exe": "À installer (1.x)",
@@ -1737,11 +1737,23 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.10",
+      "version": "0.11",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.11",
+          "date": "9 déc. 2026",
+          "titre": "Lots de cadeaux",
+          "nouveautes": [
+            "Sur la liste d'un proche, « Composer un lot » permet de cocher plusieurs cadeaux pour un montant",
+            "Une barre en bas affiche le total, le budget et ce qu'il reste, et les cadeaux trop chers pour le reste se grisent",
+            "« Je prends ce lot » réserve tous les cadeaux cochés d'un coup",
+            "Le budget d'un lot est retenu pour chaque liste, ou repris de l'écran Budget"
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.10",
           "date": "7 déc. 2026",
