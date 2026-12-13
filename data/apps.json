@@ -1737,11 +1737,21 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.24",
+      "version": "0.25",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.25",
+          "date": "13 déc. 2026",
+          "titre": "Carrés plus propres",
+          "nouveautes": [],
+          "correctifs": [
+            "Les listes épinglées n'ont plus que deux tailles de carré, petit sous 20 cadeaux et grand à partir de 20",
+            "Les carrés sont alignés en colonnes, sans trous"
+          ]
+        },
         {
           "version": "0.24",
           "date": "13 déc. 2026",
