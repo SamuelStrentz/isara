@@ -1737,11 +1737,28 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.18",
+      "version": "0.19",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.19",
+          "date": "13 déc. 2026",
+          "titre": "Médailles et profil en tiroir",
+          "nouveautes": [
+            "17 médailles à gagner dans le profil, en trois familles : Collection, Offrir et Organisation",
+            "Collection : 10, 20, 50, 100, 200 et 500 cadeaux ajoutés, sans compter les doublons exacts",
+            "Offrir : 1, 10, 25 et 50 cadeaux réservés",
+            "Organisation : premier lot, 10 cadeaux avec un lien, fiche complète, groupe, groupe de 4 personnes ou plus, cagnotte, liste pour un proche sans compte",
+            "Une médaille gagnée n'est jamais perdue, même si les cadeaux sont supprimés",
+            "Une fenêtre prévient quand une médaille est débloquée",
+            "Appuyer sur une médaille montre comment l'obtenir et l'avancement",
+            "Les médailles déjà méritées au premier affichage sont rangées sans fenêtre",
+            "La fiche du profil est rangée dans le tiroir « Mon profil », fermé par défaut"
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.18",
           "date": "13 déc. 2026",
@@ -1980,10 +1997,6 @@
         {
           "statut": "piste",
           "titre": "Couper les notifications d'un groupe précis"
-        },
-        {
-          "statut": "piste",
-          "titre": "Système de médailles"
         },
         {
           "statut": "prévu",
