@@ -1737,11 +1737,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.25",
+      "version": "0.26",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.26",
+          "date": "13 déc. 2026",
+          "titre": "Carrés mieux rangés",
+          "nouveautes": [],
+          "correctifs": [
+            "Les grands carrés passent en premier, les petits se rangent à côté, il reste moins de vide"
+          ]
+        },
         {
           "version": "0.25",
           "date": "13 déc. 2026",
