@@ -1737,11 +1737,24 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.19",
+      "version": "0.20",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.20",
+          "date": "13 déc. 2026",
+          "titre": "14 nouvelles médailles",
+          "nouveautes": [
+            "Collection : 300 cadeaux, 1 000 cadeaux, 10 favoris, 5 listes créées",
+            "Offrir : 100 cadeaux réservés, 500 € de cadeaux réservés, première cagnotte proposée",
+            "Organisation : groupe créé, groupe de 8 personnes ou plus, 10 messages sur des cadeaux, événement créé, 5 cadeaux dans l'historique, photo de profil, notifications activées",
+            "Les médailles déjà méritées se débloquent à l'ouverture du profil",
+            "Les nouvelles médailles ont un visuel provisoire en attendant les dessins définitifs"
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.19",
           "date": "13 déc. 2026",
@@ -1994,6 +2007,10 @@
         }
       ],
       "feuille_de_route": [
+        {
+          "statut": "prévu",
+          "titre": "Remplacer les visuels provisoires des 14 nouvelles médailles par les dessins définitifs"
+        },
         {
           "statut": "piste",
           "titre": "Couper les notifications d'un groupe précis"
