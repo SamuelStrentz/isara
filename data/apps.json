@@ -1737,11 +1737,21 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.26",
+      "version": "0.27",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.27",
+          "date": "13 déc. 2026",
+          "titre": "Médailles en tiroir",
+          "nouveautes": [
+            "Sur le profil, seule la dernière médaille obtenue s'affiche en grand",
+            "Toutes les médailles sont rangées dans un tiroir fermé"
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.26",
           "date": "13 déc. 2026",
