@@ -1737,11 +1737,23 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.14",
+      "version": "0.15",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.15",
+          "date": "13 déc. 2026",
+          "titre": "Déplacer des cadeaux",
+          "nouveautes": [
+            "Le menu d'un cadeau propose « Déplacer vers… » pour le ranger dans une autre de ses listes",
+            "« Sélectionner » en haut d'une liste permet de déplacer plusieurs cadeaux d'un coup",
+            "Un bouton « Annuler » permet de tout remettre en place juste après un déplacement",
+            "Une confirmation s'affiche quand la liste d'arrivée est visible par plus de monde"
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.14",
           "date": "13 déc. 2026",
