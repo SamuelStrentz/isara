@@ -1737,11 +1737,21 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.15",
+      "version": "0.16",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.16",
+          "date": "13 déc. 2026",
+          "titre": "Tailles automatiques",
+          "nouveautes": [],
+          "correctifs": [
+            "Quand le titre d'un cadeau vient d'un lien collé, la taille du profil est maintenant ajoutée dans la note comme pour un titre tapé",
+            "La taille est aussi ajoutée si le profil se charge après la saisie du titre"
+          ]
+        },
         {
           "version": "0.15",
           "date": "13 déc. 2026",
