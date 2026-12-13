@@ -15,7 +15,7 @@
       "plateformes": [
         "Windows"
       ],
-      "version": "1.4",
+      "version": "1.5",
       "ouvrir": "",
       "telechargements": [
         {
@@ -26,21 +26,47 @@
       "remarque": "Les versions s'appelaient 0.1 à 0.5 pendant le développement : penser à corriger le numéro dans CMakeLists.txt.",
       "versions": [
         {
-          "version": "1.4",
-          "date": "4 déc. 2026",
+          "version": "1.5",
+          "date": "13 déc. 2026",
+          "titre": "Mesures du mix",
           "nouveautes": [
-            "Projets récents au clic droit sur l'icône de la barre des tâches",
-            "Bouton Tap pour le tempo",
-            "Liste des effets triée par ordre alphabétique, avec glisser-déposer",
-            "Suivi de justesse (topline)",
-            "Barre de transport dans l'éditeur MIDI",
-            "Bouton de retour d'écoute par piste"
+            "Fenêtre Mesures : volume perçu (LUFS), maximum sur 3 s, crête vraie, dynamique, variation, bruit de fond, écrêtage et stéréo, pour le master et chaque piste",
+            "Spectre en 8 bandes par piste, du sub à l'air",
+            "Repères en français calculés à partir des mesures (volume du master, saturation, graves, bruit, pistes qui se masquent)",
+            "Explication de chaque mesure au survol des titres de colonnes",
+            "Mesures sur la sélection ou sur tout le projet",
+            "Ctrl + glisser le bord d'un élément de prise l'étire ou le contracte sans changer sa hauteur",
+            "Ctrl + clic dans l'éditeur MIDI pour sélectionner plusieurs notes",
+            "Numéro de version affiché à côté du logo"
           ],
           "correctifs": [
-            "Souffle dans les enceintes : le retour d'écoute est désormais coupé par défaut",
-            "Une piste dupliquée prend le prochain numéro et garde son entrée",
-            "La fenêtre MIDI disparaissait en sortant du plein écran",
-            "Molette inversée dans l'éditeur MIDI"
+            "La sélection sur la grille se cale de nouveau sur les temps avec le bouton de calage",
+            "Un clic droit sur une note MIDI la sélectionne au lieu de la supprimer",
+            "Les raccourcis (espace pour la lecture, etc.) marchent dans la fenêtre du suivi de justesse et dans les fenêtres d'effets",
+            "Alt + Tab permet de revenir à l'écran principal depuis une fenêtre de plugin",
+            "Le zoom se fait autour de la tête de lecture et non plus autour de la souris"
+          ]
+        },
+        {
+          "version": "1.4",
+          "date": "4 déc. 2026",
+          "titre": "Suivi de justesse",
+          "nouveautes": [
+            "Projets récents au clic droit sur l'icône de la barre des tâches Windows et sur le bouton Ouvrir",
+            "Bouton Tap pour trouver le tempo",
+            "Liste des effets et instruments triée par ordre alphabétique",
+            "Glisser-déposer d'un effet du catalogue vers la chaîne",
+            "Suivi de justesse (topline) : note chantée en direct, écart en cents et courbe sur un clavier",
+            "Barre de transport dans l'éditeur MIDI",
+            "Bouton casque de retour d'écoute sur chaque piste",
+            "En créant une note MIDI, glisser en haut ou en bas change sa hauteur",
+            "Clic droit maintenu sur une note et glissé pour changer la vélocité de la sélection"
+          ],
+          "correctifs": [
+            "Souffle dans les enceintes : le retour d'écoute est coupé par défaut",
+            "Une piste dupliquée prend le numéro suivant et garde son entrée",
+            "La fenêtre MIDI ne disparaît plus en sortant du plein écran",
+            "Molette et Ctrl + molette inversées dans l'éditeur MIDI"
           ]
         },
         {
@@ -49,119 +75,130 @@
           "nouveautes": [],
           "correctifs": [
             "Éditeur MIDI : le clic droit place le curseur au lieu d'écrire une note",
-            "Éditeur MIDI : rester appuyé crée une double-croche",
+            "Éditeur MIDI : rester appuyé crée une double croche, glisser l'allonge",
             "Éditeur MIDI : tout sélectionner et copier-coller des notes",
-            "Éditeur MIDI : vélocité modifiable en glissant",
-            "Écran principal : molette et Ctrl+molette inversées"
+            "Éditeur MIDI : vélocité des notes sélectionnées modifiable en glissant",
+            "Écran principal : molette et Ctrl + molette inversées"
           ]
         },
         {
           "version": "1.3",
-          "date": "≈ 4 déc. 2026",
+          "date": "4 déc. 2026",
+          "titre": "Éditeur MIDI",
           "nouveautes": [
-            "Éditeur MIDI type piano roll, ouvert par un double-clic"
+            "Éditeur MIDI avec clavier vertical, ouvert par un double-clic sur une piste avec instrument"
           ],
           "correctifs": [
-            "Le retour au début ramène aussi le curseur",
-            "Les fenêtres VST ne s'affichaient pas"
+            "Revenir au début ramène aussi le curseur au début",
+            "Les fenêtres des VST s'affichent"
           ]
         },
         {
           "version": "1.2",
-          "date": "≈ 3 déc. 2026",
+          "date": "3 déc. 2026",
+          "titre": "Projets et groupes",
           "nouveautes": [
-            "Un dossier par projet, avec Audio et Renders",
-            "Raccourcis Ctrl+R, S, H, Ctrl+Z, Ctrl+S",
-            "Réglages du métronome au clic droit",
-            "Groupes de pistes imbriqués",
-            "Export d'une sélection de mesures",
+            "Un dossier par projet, avec ses enregistrements et un dossier Renders pour les exports",
+            "Raccourcis : Ctrl + R pour enregistrer, S pour couper, H pour humaniser, Ctrl + Z, Ctrl + S",
+            "Réglages du métronome au clic droit : volume, subdivision, mesures de pré-compte",
+            "Groupes de pistes imbriqués avec leurs propres effets",
+            "Sélection de mesures sur la grille et export de cette partie en WAV",
             "Un projet vierge à l'ouverture",
-            "Bulles d'aide au survol",
-            "Fenêtre FX avec instruments et effets séparés"
+            "Bouton carré pour le calage sur les temps",
+            "Bulles d'aide au survol des boutons",
+            "Fenêtre FX avec instruments et effets séparés et la liste des effets appliqués",
+            "Barre du haut allégée : annuler, rétablir et ajouter une piste retirés"
           ],
           "correctifs": [
-            "Un clic dans la grille déplace aussi le curseur",
-            "Les raccourcis Ctrl+lettre ne marchaient pas",
-            "Mauvais chemins des fichiers audio"
+            "Un clic sur un élément de la grille déplace aussi le curseur"
           ]
         },
         {
           "version": "1.1",
-          "date": "≈ 3 déc. 2026",
+          "date": "3 déc. 2026",
+          "titre": "Nouvelle interface",
           "nouveautes": [
-            "Logo en croissant de lune bleuté, thème clair bleu et gris",
-            "Duplication de piste, grille plus grande, transport sous la grille",
-            "Master en haut à gauche et dans le mixeur",
-            "Choix de l'entrée 1 ou 2",
+            "Logo en croissant de lune bleuté et thème clair bleu et gris par défaut",
+            "Duplication de pistes",
+            "Grille agrandie et boutons de lecture juste en dessous",
+            "Piste master en haut à gauche et dans la table de mixage",
+            "Choix de l'entrée 1 ou 2 d'une paire stéréo",
             "Calage sur les temps activé par défaut",
-            "Signature rythmique à côté du BPM, animation au démarrage"
+            "Signature rythmique à côté du tempo",
+            "Animation à l'ouverture"
           ],
           "correctifs": [
-            "Play après pause repart du curseur",
-            "Conflit de nom « Toolbar »"
+            "Lecture après une pause : la lecture reprend là où on avait cliqué"
           ]
         },
         {
           "version": "1.0",
-          "date": "≈ 2 déc. 2026",
+          "date": "2 déc. 2026",
+          "titre": "Première version",
           "nouveautes": [
             "Pistes audio et MIDI, enregistrement et lecture",
-            "Mixeur, effets VST3, métronome, export en WAV"
+            "Table de mixage",
+            "Effets VST3",
+            "Métronome",
+            "Export en WAV"
           ],
-          "correctifs": [
-            "Compilation sous Windows : chemin avec espace, sous-module récupéré en SSH, dossier build manquant",
-            "Plantage sur les textes accentués"
-          ]
+          "correctifs": []
         }
       ],
       "feuille_de_route": [
         {
-          "statut": "prévu",
+          "statut": "piste",
+          "titre": "Effets maison simples (EQ, compresseur, de-esser, limiteur)",
+          "cible": "1.6"
+        },
+        {
+          "statut": "piste",
           "titre": "Clavier de l'ordinateur utilisable comme clavier MIDI",
-          "cible": "1.5"
+          "cible": "1.6"
         },
         {
-          "statut": "prévu",
+          "statut": "piste",
           "titre": "Copier-coller de clips",
-          "cible": "1.5"
+          "cible": "1.6"
         },
         {
-          "statut": "prévu",
+          "statut": "piste",
+          "titre": "Assistant de mixage avec une IA locale (Ollama) qui s'appuie sur les mesures du mix",
+          "cible": "1.7"
+        },
+        {
+          "statut": "piste",
+          "titre": "Réglages proposés par l'assistant appliqués en un clic, avec comparaison avant/après",
+          "cible": "1.7"
+        },
+        {
+          "statut": "piste",
+          "titre": "Comparaison avec un morceau de référence",
+          "cible": "1.8"
+        },
+        {
+          "statut": "piste",
           "titre": "Note de référence au choix dans le suivi de justesse",
-          "cible": "1.5"
+          "cible": "1.8"
         },
         {
-          "statut": "prévu",
-          "titre": "Prises multiples (comping)",
-          "cible": "1.6"
+          "statut": "piste",
+          "titre": "Prises multiples (comping) et fondus enchaînés automatiques",
+          "cible": "1.8"
         },
         {
-          "statut": "prévu",
-          "titre": "Fondus enchaînés automatiques",
-          "cible": "1.6"
+          "statut": "piste",
+          "titre": "Normalisation et export MP3",
+          "cible": "1.8"
         },
         {
-          "statut": "prévu",
-          "titre": "Normalisation, export MP3",
-          "cible": "1.6"
-        },
-        {
-          "statut": "prévu",
-          "titre": "Automation du panoramique et des effets",
-          "cible": "1.7"
-        },
-        {
-          "statut": "prévu",
-          "titre": "Marqueurs",
-          "cible": "1.7"
-        },
-        {
-          "statut": "prévu",
-          "titre": "Compensation de latence",
-          "cible": "1.7"
+          "statut": "piste",
+          "titre": "Automation du panoramique et des effets, marqueurs, compensation de latence",
+          "cible": "1.8"
         }
       ],
-      "icone": "icons/apps/insomnia-perso.png"
+      "icone": "icons/apps/insomnia.png",
+      "source": "SamuelStrentz/insomnia"
     },
     {
       "id": "scribis",
