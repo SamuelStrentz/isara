@@ -1737,13 +1737,13 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.20",
+      "version": "0.21",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
         {
-          "version": "0.20",
+          "version": "0.21",
           "date": "13 déc. 2026",
           "titre": "14 nouvelles médailles",
           "nouveautes": [
@@ -1751,7 +1751,18 @@
             "Offrir : 100 cadeaux réservés, 500 € de cadeaux réservés, première cagnotte proposée",
             "Organisation : groupe créé, groupe de 8 personnes ou plus, 10 messages sur des cadeaux, événement créé, 5 cadeaux dans l'historique, photo de profil, notifications activées",
             "Les médailles déjà méritées se débloquent à l'ouverture du profil",
-            "Les nouvelles médailles ont un visuel provisoire en attendant les dessins définitifs"
+            "Chaque nouvelle médaille a son dessin"
+          ],
+          "correctifs": []
+        },
+        {
+          "version": "0.20",
+          "date": "13 déc. 2026",
+          "titre": "Retour à l'accueil à l'ouverture",
+          "nouveautes": [
+            "L'appli s'ouvre toujours sur la page d'accueil, listes, quand on la rouvre après l'avoir fermée",
+            "Elle revient aussi à l'accueil après plus de 2 minutes en arrière-plan, sauf si une fenêtre est ouverte",
+            "Un clic sur une notification, un lien d'invitation ou un partage ouvre bien la page prévue"
           ],
           "correctifs": []
         },
@@ -2007,10 +2018,6 @@
         }
       ],
       "feuille_de_route": [
-        {
-          "statut": "prévu",
-          "titre": "Remplacer les visuels provisoires des 14 nouvelles médailles par les dessins définitifs"
-        },
         {
           "statut": "piste",
           "titre": "Couper les notifications d'un groupe précis"
