@@ -1737,11 +1737,23 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.21",
+      "version": "0.22",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.22",
+          "date": "13 déc. 2026",
+          "titre": "Version ordinateur",
+          "nouveautes": [
+            "Sur grand écran, le menu passe à gauche et la page utilise toute la largeur",
+            "Événements, listes et cartes de proches s'affichent en colonnes",
+            "Le décor de fond n'apparaît pas sur grand écran",
+            "L'affichage du téléphone ne change pas"
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.21",
           "date": "13 déc. 2026",
