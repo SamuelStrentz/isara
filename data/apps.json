@@ -1737,11 +1737,21 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.17",
+      "version": "0.18",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.18",
+          "date": "13 déc. 2026",
+          "titre": "Test de notification corrigé",
+          "nouveautes": [],
+          "correctifs": [
+            "Le bouton « Envoyer un test » affiche la notification même quand l'appli est ouverte",
+            "Quand le test échoue, le message donne la raison au lieu d'un texte générique"
+          ]
+        },
         {
           "version": "0.17",
           "date": "13 déc. 2026",
