@@ -1737,11 +1737,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.13",
+      "version": "0.14",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.14",
+          "date": "13 déc. 2026",
+          "titre": "Roue visible pour les liens",
+          "nouveautes": [
+            "Quand on colle un lien, un grand logo tourne à la place de l'image pendant que l'appli cherche l'image, le nom et le prix"
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.13",
           "date": "13 déc. 2026",
