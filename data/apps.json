@@ -1737,11 +1737,21 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.28",
+      "version": "0.29",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.29",
+          "date": "13 déc. 2026",
+          "titre": "Profil dans le mode simple",
+          "nouveautes": [
+            "Le mode simple a un bouton Mon profil pour renseigner sa taille de haut, de bas, sa pointure et ses couleurs",
+            "Un gros bouton permet de passer à l'affichage complet depuis ce profil"
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.28",
           "date": "13 déc. 2026",
