@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-09",
+  "maj": "2026-12-13",
   "site": {
     "titre": "Nos applications",
     "groupe_exe": "À installer (1.x)",
@@ -1737,11 +1737,21 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.11",
+      "version": "0.12",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.12",
+          "date": "13 déc. 2026",
+          "titre": "Roue de chargement",
+          "nouveautes": [
+            "Le logo pivote sur lui-même pendant les chargements : ouverture de l'appli, listes, ajout d'un cadeau, lecture d'un lien, réservation",
+            "Le bouton d'envoi affiche le logo qui tourne et se grise pendant l'action"
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.11",
           "date": "9 déc. 2026",
