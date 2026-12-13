@@ -2189,16 +2189,27 @@
       "plateformes": [
         "Android"
       ],
-      "version": "1.0.3",
+      "version": "1.0.4",
       "ouvrir": "",
       "telechargements": [
         {
           "plateforme": "Android",
-          "fichier": "telechargements/dym/DYM-1.0.2.apk"
+          "fichier": "telechargements/dym/DYM-1.0.3.apk"
         }
       ],
       "remarque": "",
       "versions": [
+        {
+          "version": "1.0.4",
+          "date": "13 déc. 2026",
+          "titre": "Nouveau logo",
+          "nouveautes": [
+            "Nouveau logo minimaliste : croche blanche brodée sur fond bordeaux effet velours",
+            "Icône d'appli, écran de démarrage et icône de notification refaits avec ce logo",
+            "Couleur des notifications passée au bordeaux"
+          ],
+          "correctifs": []
+        },
         {
           "version": "1.0.3",
           "date": "13 déc. 2026",
