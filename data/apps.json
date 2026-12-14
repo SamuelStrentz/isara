@@ -2022,11 +2022,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.34",
+      "version": "0.35",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.35",
+          "date": "14 déc. 2026",
+          "titre": "Écran du téléphone",
+          "nouveautes": [],
+          "correctifs": [
+            "La page ne peut plus glisser sur le côté ni déborder de l’écran du téléphone."
+          ]
+        },
         {
           "version": "0.34",
           "date": "14 déc. 2026",
