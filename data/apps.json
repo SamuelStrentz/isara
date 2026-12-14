@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-13",
+  "maj": "2026-12-14",
   "site": {
     "titre": "Nos applications",
     "groupe_exe": "À installer (1.x)",
@@ -1422,7 +1422,8 @@
           "statut": "piste",
           "titre": "Photos envoyées en 1024 px et Gemini Flash-Lite en premier, pour ménager les quotas gratuits"
         }
-      ]
+      ],
+      "icone": "icons/apps/oeniscan-perso.png"
     },
     {
       "id": "ma-forme-au-feminin",
