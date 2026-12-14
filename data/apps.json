@@ -2022,11 +2022,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.32",
+      "version": "0.33",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.33",
+          "date": "14 déc. 2026",
+          "titre": "Filtre « Réservés »",
+          "nouveautes": [
+            "Dans la liste de quelqu’un d’autre, une pastille « Réservés » (entre « Tous » et « Priorités ») n’affiche que les cadeaux déjà pris ou en cagnotte."
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.32",
           "date": "14 déc. 2026",
