@@ -2022,11 +2022,21 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.36",
+      "version": "0.37",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.37",
+          "date": "14 déc. 2026",
+          "titre": "Fin des débordements",
+          "nouveautes": [],
+          "correctifs": [
+            "Les noms très longs (listes, personnes, groupes, événements) passent à la ligne ou sont coupés avec « … » au lieu de déborder de l’écran.",
+            "Testé sur toutes les pages en 320, 360 et 412 px de large."
+          ]
+        },
         {
           "version": "0.36",
           "date": "14 déc. 2026",
