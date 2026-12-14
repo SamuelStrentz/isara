@@ -1344,27 +1344,56 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.3",
+      "version": "1.0.0",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
         {
-          "version": "0.3",
-          "date": "1er déc. 2026",
-          "titre": "File d'attente et moteur sans IA",
+          "version": "1.0.0",
+          "date": "14 déc. 2026",
+          "titre": "Appli Android et lecture ML Kit",
           "nouveautes": [
-            "Switch Avec IA / Sans IA (lecture Tesseract sur le téléphone, avec règles et dictionnaires)",
-            "Relance avec l'un ou l'autre moteur",
-            "Banc d'essai du moteur sans IA",
-            "Statistiques séparées par moteur",
-            "Référentiel d'appellations, de cépages et de départements"
+            "Oeniscan devient une appli Android (APK, Capacitor) compilée par GitHub Actions, publiée en Release et rangée dans livrables/",
+            "Lecture du texte des étiquettes par ML Kit de Google, sur le téléphone, hors ligne et gratuite, à la place de Tesseract",
+            "Résultat immédiat après chaque scan : texte lu et champs rangés par les règles, sans attendre de service externe",
+            "L'IA devient un affinage facultatif du rangement, fait en arrière-plan quand Gemini répond",
+            "Gemini reçoit le texte déjà lu et 2 photos de contrôle au lieu de 6 photos, ce qui sollicite beaucoup moins les quotas gratuits",
+            "File d'attente gérée par l'appli : relance à l'ouverture, au retour dans l'appli, toutes les 5 minutes et après chaque scan",
+            "Boutons « Relire sans IA », « Affiner avec l'IA » et « Annuler l'affinage IA » sur chaque scan",
+            "Une fiche validée n'est plus jamais écrasée par un affinage IA arrivé en retard",
+            "Banc d'essai du moteur sans IA basé sur ML Kit (version mlkit-v1)",
+            "Signature fixe : chaque nouvel APK s'installe par-dessus le précédent",
+            "Numéro de version unique, lu dans package.json par l'appli et par l'APK"
           ],
           "correctifs": [
-            "Les scans ne restent plus bloqués quand Gemini est indisponible : file d'attente avec relance automatique toutes les 10 min",
-            "Libération des scans coincés en cours",
-            "Remise en file des scans en erreur",
-            "Droits d'accès intégrés au script d'installation"
+            "File d'attente du lot 3 abandonnée : plus de tâche planifiée, de secret ni de réglage JWT côté serveur",
+            "Scans bloqués en erreur, incomplets ou en cours remis en lecture automatique à l'ouverture de l'appli",
+            "Prise de photo qui ouvrait la galerie au lieu de l'appareil photo sur Android 11 et plus"
+          ]
+        },
+        {
+          "version": "0.3",
+          "date": "1er déc. 2026",
+          "titre": "Lot 3",
+          "nouveautes": [
+            "Choix du moteur d'analyse sur l'écran de scan : avec IA (Gemini) ou sans IA",
+            "Moteur sans IA sur le téléphone : lecture OCR Tesseract, règles et dictionnaires",
+            "Référentiel de départ : appellations, cépages et départements français",
+            "Le moteur sans IA réapplique les corrections déjà faites dans la base",
+            "Relance de l'analyse d'un scan avec l'un ou l'autre moteur",
+            "Banc d'essai : le moteur sans IA relit une bouteille validée et compare champ par champ",
+            "Test des bouteilles validées 5 par 5 depuis l'écran de fiabilité",
+            "Statistiques de fiabilité séparées pour chaque moteur",
+            "File d'attente des analyses IA avec relance automatique toutes les 10 minutes",
+            "Délai croissant entre deux essais quand Gemini refuse (de 15 minutes à 6 heures)",
+            "Fichier de déploiement GitHub Actions inclus dans le dépôt"
+          ],
+          "correctifs": [
+            "Les scans ne restent plus en erreur quand Gemini est indisponible : ils repartent en file",
+            "Libération automatique des scans bloqués en cours d'analyse",
+            "Remise en file des scans en erreur ou incomplets existants",
+            "Droits d'accès aux tables intégrés au script d'installation"
           ]
         },
         {
@@ -1372,35 +1401,40 @@
           "date": "30 nov. 2026",
           "titre": "Correctifs de déploiement",
           "nouveautes": [
-            "Fichier .github/workflows/deploy.yml"
+            "Fichier de déploiement GitHub Actions (deploy.yml)"
           ],
           "correctifs": [
-            "Droits d'accès aux tables manquants (erreur « permission denied » sur les projets Supabase récents)"
+            "Droits d'accès aux tables manquants sur les projets Supabase récents (erreur « permission denied »)"
           ]
         },
         {
           "version": "0.2",
           "date": "30 nov. 2026",
-          "titre": "Passage au gratuit",
+          "titre": "Lot 2",
           "nouveautes": [
-            "Moteur passé sur Gemini en offre gratuite, au lieu de l'API Claude payante",
-            "Bascule automatique entre plusieurs modèles Gemini"
+            "Moteur d'analyse passé sur Gemini en offre gratuite",
+            "Bascule automatique entre plusieurs modèles Gemini, chacun avec son propre quota"
           ],
           "correctifs": [
-            "Coût ramené à 0 €"
+            "Suppression de l'API Claude payante : coût de fonctionnement ramené à 0 €"
           ]
         },
         {
           "version": "0.1",
           "date": "30 nov. 2026",
-          "titre": "Première version",
+          "titre": "Lot 1",
           "nouveautes": [
-            "PWA sur GitHub Pages, avec une base centralisée sur Supabase pour plusieurs testeurs",
-            "Scan de 1 à 3 photos par face (avant et contre-étiquette)",
-            "Analyse par l'API Claude",
-            "Fiche aux colonnes d'Œnoleptica, plus les autres mentions détectées",
-            "Correction et validation des champs, table detections d'apprentissage",
-            "Statistique de fiabilité, logo (œil et verre de vin)"
+            "PWA installable, hébergée sur GitHub Pages, avec logo œil et verre de vin",
+            "Base centralisée sur Supabase, partagée entre plusieurs testeurs",
+            "Connexion par e-mail et mot de passe, comptes créés par l'administrateur",
+            "Scan de 1 à 3 photos de l'étiquette avant et de la contre-étiquette",
+            "Analyse des photos par IA, avec texte brut lu photo par photo",
+            "Fiche aux colonnes de la table vins d'Œnoleptica",
+            "Autres mentions détectées rangées à part (bio, sulfites, médailles…)",
+            "Confiance et photo source affichées pour chaque champ",
+            "Correction et validation des champs, enregistrées dans la table d'apprentissage",
+            "Liste des scans avec filtre Tous / Les miens",
+            "Écran de fiabilité du moteur et classement des contributeurs"
           ],
           "correctifs": []
         }
@@ -1408,22 +1442,19 @@
       "feuille_de_route": [
         {
           "statut": "prévu",
-          "titre": "Reconnaissance d'une bouteille déjà scannée par son image (embeddings), après quelques dizaines de bouteilles validées"
+          "titre": "Intégration du moteur sans IA dans Œnoleptica, une fois l'objectif atteint (95 % de champs clés justes sur au moins 50 bouteilles)"
         },
         {
           "statut": "prévu",
-          "titre": "Intégration du moteur sans IA dans Œnoleptica, à 95 % de champs clés justes sur au moins 50 bouteilles"
+          "titre": "Reconnaissance d'une bouteille déjà scannée par son image (embeddings), une fois quelques dizaines de bouteilles validées"
         },
         {
           "statut": "piste",
           "titre": "Connexion Google avec inscription automatique et liste d'invités"
-        },
-        {
-          "statut": "piste",
-          "titre": "Photos envoyées en 1024 px et Gemini Flash-Lite en premier, pour ménager les quotas gratuits"
         }
       ],
-      "icone": "icons/apps/oeniscan-perso.png"
+      "icone": "icons/apps/oeniscan.png",
+      "source": "SamuelStrentz/oeniscan"
     },
     {
       "id": "ma-forme-au-feminin",
