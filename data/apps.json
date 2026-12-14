@@ -2022,11 +2022,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.35",
+      "version": "0.36",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.36",
+          "date": "14 déc. 2026",
+          "titre": "Largeur de l’accueil",
+          "nouveautes": [],
+          "correctifs": [
+            "Les listes avec plusieurs groupes ne peuvent plus élargir la page au-delà de l’écran du téléphone."
+          ]
+        },
         {
           "version": "0.35",
           "date": "14 déc. 2026",
