@@ -795,7 +795,7 @@
       "id": "oenoleptica",
       "nom": "Œnoleptica",
       "couleur": "#7a1f3d",
-      "resume": "Gestion de cave : vins, vignerons, stock, dégustation et lecture d'étiquette.",
+      "resume": "Œnoleptica est un gestionnaire numérique et interactif de cave à vin. D'un seul coup d'œil depuis votre mobile, visualisez vos vins, leurs profils de dégustation, les domaines et enregistrez vos dégustations.",
       "type": "pwa",
       "plateformes": [
         "PWA"
