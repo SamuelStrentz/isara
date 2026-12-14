@@ -2022,11 +2022,25 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.30",
+      "version": "0.31",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.31",
+          "date": "14 déc. 2026",
+          "titre": "Listes secrètes",
+          "nouveautes": [
+            "Nouveau tiroir « Listes secrètes » sur l’accueil, fermées par un code à 6 chiffres.",
+            "Le code est vérifié par le serveur : sans lui, personne ne peut lire la liste, pas même les autres membres de l’appli.",
+            "Après 5 codes faux, la liste se bloque 15 minutes.",
+            "Partage par lien, le code se donne à part. Toute personne qui a les deux peut ajouter et cocher des idées.",
+            "La personne qui a créé la liste peut changer le code ou la supprimer.",
+            "Quand tu crées une liste avec le +, tu choisis d’abord : liste normale ou liste secrète."
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.30",
           "date": "13 déc. 2026",
