@@ -2022,11 +2022,21 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.33",
+      "version": "0.34",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.34",
+          "date": "14 déc. 2026",
+          "titre": "Audit et réparation du mode hors ligne",
+          "nouveautes": [],
+          "correctifs": [
+            "Le fichier du mode hors ligne (service worker) avait été vidé par erreur en 0.32 : il est restauré.",
+            "Accès inutiles retirés côté base de données pour les visiteurs non connectés."
+          ]
+        },
         {
           "version": "0.33",
           "date": "14 déc. 2026",
