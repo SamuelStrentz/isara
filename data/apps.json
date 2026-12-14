@@ -2022,11 +2022,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.31",
+      "version": "0.32",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.32",
+          "date": "14 déc. 2026",
+          "titre": "Tutoriel et nouveautés des listes secrètes",
+          "nouveautes": [
+            "Les listes secrètes sont expliquées dans la visite guidée et dans « Nouveautés »."
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.31",
           "date": "14 déc. 2026",
