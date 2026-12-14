@@ -2190,16 +2190,32 @@
       "plateformes": [
         "Android"
       ],
-      "version": "1.0.5",
+      "version": "1.1.0",
       "ouvrir": "",
       "telechargements": [
         {
           "plateforme": "Android",
-          "fichier": "telechargements/dym/DYM-1.0.4.apk"
+          "fichier": "telechargements/dym/DYM-1.0.5.apk"
         }
       ],
       "remarque": "",
       "versions": [
+        {
+          "version": "1.1.0",
+          "date": "14 déc. 2026",
+          "titre": "Nouvelle interface",
+          "nouveautes": [
+            "Bandeau bordeaux effet velours en haut, avec le logo à gauche et le titre Download YouTube Music",
+            "Boutons dossier et paramètres intégrés au bandeau",
+            "Mode clair et mode sombre, au choix dans les paramètres (Clair, Sombre ou Auto selon le réglage d'Android)",
+            "Liens à convertir regroupés dans un panneau, chaque lien numéroté",
+            "Rappel de la marche à suivre pour copier un lien depuis YouTube",
+            "Boutons, barres de progression et cases à cocher aux couleurs du logo",
+            "Pop-ups présentées en volet qui remonte du bas de l'écran",
+            "Icônes de la barre d'état claires sur le bandeau, barre de navigation accordée au thème"
+          ],
+          "correctifs": []
+        },
         {
           "version": "1.0.5",
           "date": "13 déc. 2026",
