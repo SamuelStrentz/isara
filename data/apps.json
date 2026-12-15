@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-14",
+  "maj": "2026-12-15",
   "site": {
     "titre": "Nos applications",
     "groupe_exe": "À installer (1.x)",
@@ -2022,11 +2022,21 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.37",
+      "version": "0.38",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.38",
+          "date": "15 déc. 2026",
+          "titre": "Mot de passe",
+          "nouveautes": [
+            "Un œil à côté du mot de passe pour l’afficher ou le cacher, à la connexion et à l’inscription.",
+            "Un lien « Mot de passe oublié ? » : on reçoit un lien par e-mail et on choisit un nouveau mot de passe dans l’appli."
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.37",
           "date": "14 déc. 2026",
