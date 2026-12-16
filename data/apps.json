@@ -2164,11 +2164,41 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.51",
+      "version": "0.54",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.54",
+          "date": "16 déc. 2026",
+          "titre": "Page de confidentialité",
+          "nouveautes": [
+            "Une page publique de confidentialité explique quelles données sont gardées, y compris pour la connexion avec Google. Elle est accessible depuis Réglages, À propos."
+          ],
+          "correctifs": []
+        },
+        {
+          "version": "0.53",
+          "date": "16 déc. 2026",
+          "titre": "Connexion avec Google",
+          "nouveautes": [
+            "Un bouton « Continuer avec Google » permet de créer son compte ou de se connecter sans mot de passe.",
+            "Le prénom est repris depuis le compte Google, il reste modifiable."
+          ],
+          "correctifs": []
+        },
+        {
+          "version": "0.52",
+          "date": "16 déc. 2026",
+          "titre": "Connexion plus claire",
+          "nouveautes": [
+            "L’écran d’accueil a deux onglets, « Créer un compte » et « Me connecter », à la place du petit lien en bas.",
+            "Un lien d’invitation ou un appareil neuf ouvre directement la création de compte.",
+            "Après l’inscription, le message demande de regarder dans les spams et un bouton permet de renvoyer le mail de confirmation."
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.51",
           "date": "16 déc. 2026",
