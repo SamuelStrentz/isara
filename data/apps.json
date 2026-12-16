@@ -2022,11 +2022,22 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.41",
+      "version": "0.42",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.42",
+          "date": "16 déc. 2026",
+          "titre": "Budget cadeaux : les cœurs d'abord",
+          "nouveautes": [
+            "La sélection du budget prend d'abord les cadeaux à trois cœurs, puis deux, puis un, tant que ça rentre dans le budget de la personne.",
+            "Une croix en haut à droite de chaque cadeau proposé permet de l'écarter : il est remplacé par le meilleur suivant dans le budget restant.",
+            "Un cadeau écarté n'est plus proposé sur cet appareil, avec un bouton pour tout remettre."
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.41",
           "date": "16 déc. 2026",
