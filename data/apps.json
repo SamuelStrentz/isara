@@ -2164,11 +2164,21 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.60",
+      "version": "0.61",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.61",
+          "date": "16 déc. 2026",
+          "titre": "Notifications dès l'inscription",
+          "nouveautes": [
+            "À la création du compte, une étape propose d'activer les notifications ; sur iPhone elle explique d'abord comment ajouter l'appli à l'écran d'accueil.",
+            "Le guide « Pour bien démarrer » gagne une ligne « Active les notifications », cochée automatiquement une fois activées."
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.60",
           "date": "16 déc. 2026",
