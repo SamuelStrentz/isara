@@ -2150,11 +2150,21 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.47",
+      "version": "0.48",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.48",
+          "date": "16 déc. 2026",
+          "titre": "Installation facile",
+          "nouveautes": [
+            "Une fenêtre propose d’installer Gratitude quand on l’utilise dans le navigateur (bouton « Installer » sur Chrome, consignes sur iPhone ou depuis Messenger).",
+            "L’installation reste disponible dans les Réglages."
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.47",
           "date": "16 déc. 2026",
