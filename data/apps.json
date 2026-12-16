@@ -2150,11 +2150,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.48",
+      "version": "0.49",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.49",
+          "date": "16 déc. 2026",
+          "titre": "Fenêtre d'installation",
+          "nouveautes": [],
+          "correctifs": [
+            "La fenêtre « Installe Gratitude » s’affiche au centre de l’écran, un peu vers le haut, au lieu d’en bas."
+          ]
+        },
         {
           "version": "0.48",
           "date": "16 déc. 2026",
