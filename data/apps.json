@@ -2150,11 +2150,21 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.50",
+      "version": "0.51",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.51",
+          "date": "16 déc. 2026",
+          "titre": "Écran de bienvenue",
+          "nouveautes": [
+            "À la première visite dans le navigateur, un écran propose d’installer l’appli avant de créer son compte. On peut aussi continuer sans installer.",
+            "Nouvelle phrase d’accueil : « Pour tes envies et celles de tes proches. »"
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.50",
           "date": "16 déc. 2026",
