@@ -2164,11 +2164,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.58",
+      "version": "0.59",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.59",
+          "date": "16 déc. 2026",
+          "titre": "Retrait de la recherche",
+          "nouveautes": [],
+          "correctifs": [
+            "La barre de recherche dans les listes est retirée : elle n'était pas assez claire à l'usage."
+          ]
+        },
         {
           "version": "0.58",
           "date": "16 déc. 2026",
