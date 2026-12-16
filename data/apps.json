@@ -2092,11 +2092,26 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.45",
+      "version": "0.46",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.46",
+          "date": "16 déc. 2026",
+          "titre": "Inviter dans un groupe depuis l'appli",
+          "nouveautes": [
+            "Dans un groupe, un bouton permet d'inviter quelqu'un qui a déjà l'appli en tapant son prénom.",
+            "La personne invitée reçoit une notification et accepte ou refuse depuis l'onglet Groupes. Celui qui invite est prévenu quand elle accepte, pas quand elle refuse.",
+            "Un raccourci invite d'un coup tous les membres d'un autre de ses groupes, chacun acceptant de son côté.",
+            "À la création d'un groupe, la fenêtre d'invitation s'ouvre tout de suite, puis celle du partage des listes.",
+            "Les invitations en attente sont visibles dans la page du groupe."
+          ],
+          "correctifs": [
+            "Le bandeau de notification ouvre bien le cadeau concerné."
+          ]
+        },
         {
           "version": "0.45",
           "date": "16 déc. 2026",
