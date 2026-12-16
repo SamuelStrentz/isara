@@ -2150,11 +2150,21 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.49",
+      "version": "0.50",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.50",
+          "date": "16 déc. 2026",
+          "titre": "Réglages en onglets, listes secrètes dans le profil",
+          "nouveautes": [
+            "Les Réglages sont rangés dans des onglets fermés : Apparence, Bilan et aide, Notifications, Mode simple, Compte, À propos. Chacun s'ouvre au toucher et reste ouvert ou fermé comme tu l'as laissé.",
+            "Le tiroir « Listes secrètes » quitte l'accueil et passe dans l'onglet Profil."
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.49",
           "date": "16 déc. 2026",
