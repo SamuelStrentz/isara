@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-15",
+  "maj": "2026-12-16",
   "site": {
     "titre": "Nos applications",
     "groupe_exe": "À installer (1.x)",
@@ -2022,11 +2022,33 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.38",
+      "version": "0.40",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.40",
+          "date": "16 déc. 2026",
+          "titre": "Cœurs de priorité",
+          "nouveautes": [
+            "Chaque cadeau peut avoir 1 à 3 cœurs : « J’aime bien », « J’aimerais vraiment » ou « Je ne peux pas vivre sans ».",
+            "Le choix se fait par un petit menu sur le cadeau, ou dans le formulaire d’ajout et de modification.",
+            "Les cœurs sont visibles sur les cadeaux, le tri « Priorités d’abord » suit leur nombre, et une pastille « ♥♥♥ Indispensables » apparaît dans les filtres.",
+            "Les anciennes priorités passent en trois cœurs."
+          ],
+          "correctifs": []
+        },
+        {
+          "version": "0.39",
+          "date": "16 déc. 2026",
+          "titre": "Les notifications mènent au cadeau",
+          "nouveautes": [
+            "Appuyer sur une notification ouvre la liste, descend jusqu’au cadeau concerné et le met en avant avec une étiquette « Nouveau ».",
+            "Si plusieurs idées ont été ajoutées d’un coup, elles sont toutes mises en avant."
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.38",
           "date": "15 déc. 2026",
