@@ -2022,11 +2022,23 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.40",
+      "version": "0.41",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.41",
+          "date": "16 déc. 2026",
+          "titre": "Cœurs plus discrets et cliquables",
+          "nouveautes": [
+            "Sur ta propre liste, touche les cœurs d’un cadeau pour changer sa priorité directement.",
+            "Les anciennes priorités passent à un cœur."
+          ],
+          "correctifs": [
+            "Les cœurs de priorité sont plus petits sur les cadeaux et ne cachent plus la photo."
+          ]
+        },
         {
           "version": "0.40",
           "date": "16 déc. 2026",
