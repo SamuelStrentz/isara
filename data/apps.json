@@ -2092,11 +2092,32 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.43",
+      "version": "0.45",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.45",
+          "date": "16 déc. 2026",
+          "titre": "Priorité sur la photo",
+          "nouveautes": [],
+          "correctifs": [
+            "Le bouton de priorité en bas des cadeaux de sa propre liste disparaît : les cœurs sur la photo suffisent, avec un cœur vide pour en ajouter."
+          ]
+        },
+        {
+          "version": "0.44",
+          "date": "16 déc. 2026",
+          "titre": "Partager ses listes en rejoignant un groupe",
+          "nouveautes": [
+            "Quand tu rejoins ou crées un groupe, une fenêtre te laisse cocher tout de suite les listes à partager avec lui.",
+            "Un bouton « Partager mes listes ici » est aussi dans la page du groupe, pour le faire plus tard."
+          ],
+          "correctifs": [
+            "Sur l'accueil, la ligne des groupes d'une personne est limitée à deux noms suivis de « +N », au lieu de prendre beaucoup de place."
+          ]
+        },
         {
           "version": "0.43",
           "date": "16 déc. 2026",
