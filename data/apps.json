@@ -2092,11 +2092,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.46",
+      "version": "0.47",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.47",
+          "date": "16 déc. 2026",
+          "titre": "Le nom de la personne en premier",
+          "nouveautes": [],
+          "correctifs": [
+            "Dans les groupes, chaque liste affiche d'abord le prénom de la personne en gros, puis le titre de la liste et les groupes en dessous."
+          ]
+        },
         {
           "version": "0.46",
           "date": "16 déc. 2026",
