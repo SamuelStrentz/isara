@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-16",
+  "maj": "2026-12-17",
   "site": {
     "titre": "Nos applications",
     "groupe_exe": "À installer (1.x)",
@@ -210,20 +210,38 @@
         "Windows",
         "Android"
       ],
-      "version": "1.9.9",
+      "version": "2.0.0",
       "ouvrir": "",
       "telechargements": [
         {
           "plateforme": "Windows",
-          "fichier": "telechargements/scribis/Scribis-1.9.9.exe"
+          "fichier": "telechargements/scribis/Scribis-2.0.0.exe"
         },
         {
           "plateforme": "Android",
-          "fichier": "telechargements/scribis/Scribis-1.9.9.apk"
+          "fichier": "telechargements/scribis/Scribis-2.0.0.apk"
         }
       ],
       "remarque": "Seules la 1.0.0 et la 1.1.0 ont été numérotées pendant le développement ; 1.0.1 à 1.0.7 ont été attribuées après coup.",
       "versions": [
+        {
+          "version": "2.0.0",
+          "date": "17 déc. 2026",
+          "titre": "Nouveau logo en verre et onglets fiables",
+          "nouveautes": [
+            "Nouveau logo : le même S, posé sur un carré effet verre liquide (application, raccourcis Windows, icône Android, crédits)",
+            "Crédits : logo du groupe Isara",
+            "PC : quand le dernier fichier est fermé, Scribis reste sur l'écran principal avec un petit texte discret pour créer ou ouvrir un fichier (plus de retour à l'accueil)"
+          ],
+          "correctifs": [
+            "PC : après avoir fermé d'un clic à côté la question « Enregistrer les modifications ? », plus aucun bouton ne répondait (onglets bloqués, croix des onglets, fermeture de la fenêtre) ; la question reçoit maintenant « Annuler »",
+            "PC : une action qui échoue ou reste bloquée ne bloque plus les suivantes (changer d'onglet, fermer un onglet, menus)",
+            "PC : la fermeture de la fenêtre n'attend plus les autres actions",
+            "PC : après un aperçu PDF, l'export restait suspendu (erreur « destroy is not a function ») et bloquait tous les boutons ; l'aperçu se ferme désormais toujours proprement",
+            "PC : la roue des paramètres n'ouvre plus aussi les crédits (seuls le logo et le nom les ouvrent)",
+            "Crédits : le logo de Scribis n'a plus de cadre décalé autour"
+          ]
+        },
         {
           "version": "1.9.9",
           "date": "16 déc. 2026",
