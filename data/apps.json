@@ -1198,54 +1198,87 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.8.0",
+      "version": "1.0.0",
       "ouvrir": "https://samuelstrentz.github.io/oenoleptica",
       "telechargements": [],
       "remarque": "Les 1.x désignent l'ancien logiciel PC (Python), les 0.x la PWA. Dates approximatives.",
       "versions": [
         {
+          "version": "1.0.0",
+          "date": "17 déc. 2026",
+          "titre": "Lot 10",
+          "nouveautes": [
+            "Œnoleptica devient une appli Android (APK, Capacitor), compilée et signée par GitHub Actions",
+            "APK rangé dans livrables/ et publié en Release à chaque version",
+            "Dossier local choisi une seule fois : l'autorisation d'accès n'est plus redemandée à chaque ouverture",
+            "Export des caves et des vignerons par le menu de partage d'Android",
+            "Icône et écran de lancement aux couleurs d'Œnoleptica",
+            "Navigation par glissement : vers la gauche depuis l'accueil pour les vignerons, vers la droite pour le profil",
+            "Le bouton + ouvre deux bulles, Ajouter un vin et Dégustation (plus Vigneron sur l'écran des vignerons)",
+            "Un tap à côté des bulles ou le bouton retour d'Android referme les bulles",
+            "Le menu en croix par appui long sur le bouton + est remplacé par les bulles et le glissement",
+            "La PWA reste disponible avec le même code"
+          ],
+          "correctifs": []
+        },
+        {
+          "version": "0.5.1",
+          "date": "26 nov. 2026",
+          "titre": "Lot 6",
+          "nouveautes": [
+            "Import des vignerons depuis un fichier .sql, sans doublon",
+            "Sur l'écran Vignerons, appui long vers la gauche pour importer, vers la droite pour exporter"
+          ],
+          "correctifs": []
+        },
+        {
           "version": "0.8.0",
           "date": "28 nov. 2026",
           "titre": "Lot 9",
           "nouveautes": [
-            "Photo d'étiquette avec lecture sur le téléphone, qui pré-remplit le vin et le vigneron",
-            "Import du référentiel dans Profil",
-            "referentiel.db Jurançon (62 domaines, 378 vins)"
+            "Bouton appareil photo dans « Ajouter une bouteille » pour photographier l'étiquette",
+            "Lecture de l'étiquette sur le téléphone, sans envoi de la photo",
+            "Proposition des 3 vins les plus probables, pris dans la cave et dans le référentiel",
+            "Pré-remplissage du formulaire, avec le millésime, le degré et la contenance lus sur l'étiquette",
+            "Vigneron sélectionné s'il est déjà dans la cave, sinon pré-rempli en nouveau vigneron",
+            "Import d'un référentiel de vins dans Profil, rangé à part des caves"
           ],
           "correctifs": [
-            "« inférieure ou égale » dans les messages d'erreur"
+            "Accord au féminin dans les messages d'erreur (« La note doit être inférieure ou égale à 100 »)"
           ]
         },
         {
           "version": "0.7.0",
-          "date": "≈ 27 nov. 2026",
+          "date": "26 nov. 2026",
           "titre": "Lot 8",
           "nouveautes": [
-            "Champ Profil (style du vin)",
-            "Formats en liste, de 37,5 cl à 18 L",
-            "Vignerons triés par prénom et groupés par région",
-            "À côté : 8 PDF de documentation"
+            "Champ « Profil » (sec, demi-sec, moelleux…) sous les cépages, prioritaire sur le calcul",
+            "Formats en liste déroulante, de 37,5 cl Fillette à 18 L Melchior",
+            "Conversion des anciens formats « 150 cl » et « 300 cl » en « 1,5 L » et « 3 L »",
+            "Vignerons triés par prénom et regroupés par région"
           ],
           "correctifs": [
-            "Espaces en trop quand la quantité est à 0",
-            "Bandeau retiré",
-            "Catégorie VCS masquée, la liste s'ouvre maintenant vers le haut"
+            "Espaces en trop sur les vignettes quand la quantité est à 0",
+            "Bandeau du logo retiré des écrans principaux",
+            "La catégorie VCS était cachée : les listes s'ouvrent vers le haut quand la place manque"
           ]
         },
         {
           "version": "0.6.0",
-          "date": "≈ 27 nov. 2026",
+          "date": "26 nov. 2026",
           "titre": "Lot 7",
           "nouveautes": [
-            "Champ domaine pour le vigneron",
+            "Champ domaine en premier dans la fiche d'un vigneron",
             "Listes déroulantes pour l'appellation et la catégorie",
-            "Notes sur 100, avec conversion des anciennes",
-            "Boutons discrets Importer/Exporter",
-            "Écran de lancement doré",
-            "« Avis » renommé « Catégorie »",
-            "Onglet Statistiques"
+            "Note globale sur 100, avec conversion des anciennes notes",
+            "Boutons discrets Importer et Exporter sur l'écran Vignerons",
+            "Écran de lancement aux couleurs du logo, avec Œnoleptica en lettres dorées",
+            "« Avis » renommé « Catégorie » (VCC, VCM, VCS)",
+            "Onglet Statistiques : bouteilles par couleur, appellation et département, et maturité"
           ],
-          "correctifs": []
+          "correctifs": [
+            "L'appui long sur l'écran Vignerons retrouve ses actions d'origine"
+          ]
         },
         {
           "version": "0.5.x",
@@ -1260,81 +1293,82 @@
         },
         {
           "version": "0.5.0",
-          "date": "≈ 26 nov. 2026",
+          "date": "25 nov. 2026",
           "titre": "Lot 5",
           "nouveautes": [
-            "Cépage affiché sur la vignette s'il n'y a ni cuvée ni cru",
-            "Vue « En cave » par défaut",
-            "Bouton + qui crée un vigneron sur la page Vignerons",
-            "Export SQL des vignerons par appui long, avec partage",
-            "Effet goutte d'eau",
-            "Liste déroulante des domaines"
+            "Cépage affiché sur la vignette quand il n'y a ni cuvée ni cru",
+            "Vue « En cave » par défaut à l'ouverture",
+            "Sur l'écran Vignerons, le bouton + crée un vigneron",
+            "Export d'un vigneron ou de tous en script SQL par appui long, avec partage Android",
+            "Effet goutte d'eau au toucher des cartes et des boutons",
+            "Liste déroulante des domaines de la cave dans le formulaire d'ajout"
           ],
           "correctifs": [
-            "Un panneau ouvert par appui long se refermait aussitôt"
+            "Un panneau ouvert par appui long se refermait aussitôt",
+            "Petit bouton + en haut de l'écran Vignerons retiré"
           ]
         },
         {
           "version": "0.4.0",
-          "date": "≈ 26 nov. 2026",
+          "date": "25 nov. 2026",
           "titre": "Lot 4",
           "nouveautes": [
-            "Moteur de profil par couches (cépage, appellation, terroir, millésime, âge)",
-            "Fiche de dégustation, ouverte en glissant vers le haut",
-            "Roue des arômes, radar",
-            "Fenêtre de dégustation",
-            "Apprentissage depuis les notes",
-            "Alertes de saisie"
+            "Moteur de profil organoleptique par couches : cépage, appellation, terroir, millésime, âge",
+            "Fiche de dégustation, ouverte en glissant vers le haut depuis le bouton central",
+            "Roue des arômes et radar du profil dans la fiche d'un vin",
+            "Fenêtre de dégustation (à attendre, à son apogée, à boire sans tarder)",
+            "Détail du calcul de chaque valeur",
+            "Apprentissage à partir des dégustations",
+            "Alertes sur les saisies incohérentes (cépage saisi comme appellation)"
           ],
           "correctifs": []
         },
         {
           "version": "0.3.0",
-          "date": "≈ 25 nov. 2026",
+          "date": "25 nov. 2026",
           "titre": "Lot 3",
           "nouveautes": [
-            "Dossier local db/ copié automatiquement",
-            "Bouton Stock dans la fiche et le catalogue"
+            "Dossier local choisi sur le téléphone, avec une copie automatique de chaque cave dans db/",
+            "Ouverture des caves du dossier depuis l'appli",
+            "Proposition de recharger un fichier modifié ailleurs",
+            "Bouton Stock dans la fiche d'un vin et dans le catalogue d'un vigneron"
           ],
           "correctifs": [
-            "La fiche ne se fermait pas en la glissant vers le bas"
+            "La fiche d'un vin ne se fermait pas en la glissant vers le bas"
           ]
         },
         {
           "version": "0.2.0",
-          "date": "≈ 25 nov. 2026",
+          "date": "25 nov. 2026",
           "titre": "Lot 2",
           "nouveautes": [
-            "Saisie de la ville qui remplit CP, département et ancienne région",
-            "Fiche détaillée d'un vin",
-            "Table des profils de cépages",
-            "Nom et logo Œnoleptica",
-            "Plusieurs caves",
-            "Historique des achats",
+            "Saisie de la ville d'un vigneron qui remplit le code postal, le département, l'ancienne région et le pays",
+            "Fiche détaillée d'un vin avec un bouton pour le modifier",
+            "Profils organoleptiques types des cépages",
+            "Nouveau nom et nouveau logo : Œnoleptica",
+            "Création et ouverture de plusieurs caves",
+            "Historique des entrées et sorties de stock",
             "Catalogue d'un vigneron"
           ],
           "correctifs": [
-            "Majuscule forcée sur chaque mot",
-            "Script du logo bloquant le commit, retiré"
+            "Les formulaires ne mettent plus une majuscule à chaque mot"
           ]
         },
         {
           "version": "0.1.0",
-          "date": "≈ 24 nov. 2026",
+          "date": "25 nov. 2026",
           "titre": "Lot 1",
           "nouveautes": [
-            "Refonte en Vue 3 avec SQLite WASM",
-            "« Créer ma cave »",
-            "Bouton central (tap, ou appui long et glissement)",
-            "Vignettes avec pastilles",
-            "Stock en +/− tracé par des mouvements",
-            "Formulaire d'ajout",
-            "Liste des vignerons",
-            "Profil avec import et export .db"
+            "Création d'une cave déjà structurée au premier lancement, ou ouverture d'une base existante",
+            "Bouton central : tap pour ajouter une bouteille, appui long et glissement pour naviguer",
+            "Vignettes des vins avec la couleur, le millésime, le domaine, l'appellation et le stock",
+            "Modification du stock en +/−, tracée par des mouvements datés",
+            "Formulaire d'ajout d'un vin, avec vigneron, cépages et avis",
+            "Recherche et filtres Tous, En cave, Épuisés",
+            "Liste des vignerons en consultation",
+            "Profil : chiffres de la cave, import et export du fichier .db, installation de l'appli"
           ],
-          "correctifs": [
-            "Dossier .github manquant lors de l'envoi sur GitHub, recréé à la main"
-          ]
+          "correctifs": []
         },
         {
           "version": "Prototype « cave »",
@@ -1361,34 +1395,47 @@
       "feuille_de_route": [
         {
           "statut": "prévu",
-          "titre": "Photo d'étiquette : reconnaître par la cuvée seule et lire l'étiquette avec la contre-étiquette ; à terme, brancher le moteur d'Oeniscan"
+          "titre": "Photo d'étiquette : reconnaître un vin par le nom de sa cuvée seul, quand le domaine n'est pas lu"
         },
         {
           "statut": "prévu",
-          "titre": "Référentiel : domaines sans vin, listes Vivino incomplètes, degrés d'alcool, appellations au-delà du Jurançon"
+          "titre": "Photo d'étiquette : lire l'étiquette et la contre-étiquette ensemble"
         },
         {
           "statut": "prévu",
-          "titre": "Données : corriger les cépages saisis comme appellations ; compléter millésimes et terroirs du moteur de profil"
+          "titre": "Mise à jour de la documentation PDF pour la photo d'étiquette"
         },
         {
           "statut": "piste",
-          "titre": "Hébergement : sauvegarde automatique vers Supabase, ou version APK pour ne plus réautoriser le dossier à chaque lancement"
-        },
-        {
-          "statut": "prévu",
-          "titre": "Synchronisation entre le PC et le téléphone"
+          "titre": "Intégrer le moteur de reconnaissance d'Oeniscan une fois fiable"
         },
         {
           "statut": "piste",
-          "titre": "Porter les fonctions du logiciel PC : import/export CSV, commande par mail, actions groupées (à vérifier)"
+          "titre": "Compléter le référentiel (domaines sans vin, degrés d'alcool, autres appellations que le Jurançon)"
         },
         {
-          "statut": "prévu",
-          "titre": "Mettre à jour la documentation pour le lot 9"
+          "statut": "piste",
+          "titre": "Corriger les cépages saisis comme appellations (Riesling, Pinot gris, Gewurztraminer)"
+        },
+        {
+          "statut": "piste",
+          "titre": "Compléter les millésimes et les terroirs du moteur de profil"
+        },
+        {
+          "statut": "piste",
+          "titre": "Sauvegarde automatique vers Supabase"
+        },
+        {
+          "statut": "piste",
+          "titre": "Message « Nouvelle version disponible » dans l'appli Android"
+        },
+        {
+          "statut": "piste",
+          "titre": "Synchronisation avec le logiciel PC"
         }
       ],
-      "icone": "icons/apps/oenoleptica-perso.png"
+      "icone": "icons/apps/oenoleptica.png",
+      "source": "SamuelStrentz/oenoleptica"
     },
     {
       "id": "ostel",
