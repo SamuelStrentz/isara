@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-17",
+  "maj": "2026-12-18",
   "site": {
     "titre": "Nos applications",
     "groupe_exe": "À installer (1.x)",
@@ -2251,11 +2251,47 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.61",
+      "version": "0.65",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.65",
+          "date": "16 déc. 2026",
+          "titre": "Animation des médailles",
+          "nouveautes": [
+            "Quand une médaille est gagnée, sur n'importe quel écran, elle apparaît en grand, tourne sur elle-même et des confettis tombent. Plusieurs médailles gagnées d'un coup s'enchaînent. L'animation est réduite si le téléphone demande moins d'animations."
+          ],
+          "correctifs": []
+        },
+        {
+          "version": "0.64",
+          "date": "16 déc. 2026",
+          "titre": "Aperçu des écrans (appli test)",
+          "nouveautes": [
+            "Dans l'appli test uniquement, un bouton « Aperçu » permet de parcourir les écrans d'un nouvel arrivant sans créer de compte, et de repartir de zéro. Il n'existe pas dans l'appli d'origine."
+          ],
+          "correctifs": []
+        },
+        {
+          "version": "0.63",
+          "date": "16 déc. 2026",
+          "titre": "Présentation de l'appli",
+          "nouveautes": [
+            "Avant la création du compte, quatre cartes expliquent à quoi sert Gratitude. Elles ne s'affichent qu'une fois, et le lien « Comment ça marche ? » de l'écran de connexion permet de les revoir."
+          ],
+          "correctifs": []
+        },
+        {
+          "version": "0.62",
+          "date": "16 déc. 2026",
+          "titre": "Logo de l'écran de bienvenue",
+          "nouveautes": [],
+          "correctifs": [
+            "Le logo s'affiche à nouveau sur l'écran « Bienvenue ! » de création du profil (il apparaissait comme un carré vide)."
+          ]
+        },
         {
           "version": "0.61",
           "date": "16 déc. 2026",
