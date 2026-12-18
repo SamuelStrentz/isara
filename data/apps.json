@@ -2251,11 +2251,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.66",
+      "version": "0.67",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.67",
+          "date": "18 déc. 2026",
+          "titre": "Écran de bienvenue qui revenait à chaque ouverture",
+          "nouveautes": [],
+          "correctifs": [
+            "L'écran « Installer l'appli » ne réapparaît plus à chaque ouverture : il s'affiche seulement à la toute première visite, sans compte, dans le navigateur. « Continuer sans installer » est enfin mémorisé."
+          ]
+        },
         {
           "version": "0.66",
           "date": "18 déc. 2026",
