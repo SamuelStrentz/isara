@@ -2251,11 +2251,22 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.67",
+      "version": "0.68",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.68",
+          "date": "18 déc. 2026",
+          "titre": "Budget simplifié",
+          "nouveautes": [
+            "Budget par personne : quatre tranches de prix (0–10 €, 10–50 €, 50–100 €, 100 €+), à choisir ou non. Rien de coché veut dire « pas de limite ». Une flèche « Budget précis » déplie le curseur pour fixer le montant exact.",
+            "Les priorités par personne disparaissent. Si le budget global ne suffit pas, l'appli retire d'abord les cadeaux les plus chers.",
+            "Toucher un cadeau de la sélection ouvre la liste de la personne, avec ce cadeau mis en surbrillance, et un bandeau « Retour à ma sélection » ramène au Budget, sélection conservée (30 minutes)."
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.67",
           "date": "18 déc. 2026",
