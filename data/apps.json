@@ -2251,11 +2251,21 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.68",
+      "version": "0.69",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.69",
+          "date": "18 déc. 2026",
+          "titre": "Budget : calculs expliqués",
+          "nouveautes": [],
+          "correctifs": [
+            "Sous chaque personne de la sélection, le calcul est détaillé : cadeaux proposés + cadeaux déjà réservés = total, et ce qu'il reste du budget.",
+            "Quand tu écartes un cadeau et qu'aucun autre ne rentre dans le budget, un message reste affiché sur la carte au lieu d'un simple bandeau qui disparaît, et il dit si c'est le budget de la personne ou le budget global qui bloque."
+          ]
+        },
         {
           "version": "0.68",
           "date": "18 déc. 2026",
