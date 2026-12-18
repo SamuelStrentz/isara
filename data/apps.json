@@ -2251,11 +2251,23 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.72",
+      "version": "0.73",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.73",
+          "date": "18 déc. 2026",
+          "titre": "Concerts et événements",
+          "nouveautes": [
+            "Nouveau type de liste « Concerts & événements », pour soi ou en liste secrète pour quelqu'un.",
+            "Recherche des prochaines dates près d'une adresse (Ticketmaster), avec la distance depuis chez soi et depuis chez la personne, et un repère « Pratique pour vous deux ».",
+            "« Je prends ça » : la date devient prise pour les autres (1 place, ou 2 avec « j'y vais aussi » ou une autre personne). La personne concernée ne voit rien.",
+            "« Offrir une autre sortie » : recherche libre, rangée dans une liste secrète « Concerts pour… »."
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.72",
           "date": "18 déc. 2026",
