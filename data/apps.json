@@ -2251,11 +2251,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.69",
+      "version": "0.70",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.70",
+          "date": "18 déc. 2026",
+          "titre": "Budget : un seul curseur",
+          "nouveautes": [],
+          "correctifs": [
+            "Les bulles de tranches de prix sont retirées : chaque personne a un seul curseur de budget, repéré par la cible 🎯. Les budgets déjà réglés sont conservés."
+          ]
+        },
         {
           "version": "0.69",
           "date": "18 déc. 2026",
