@@ -2251,11 +2251,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.74",
+      "version": "0.75",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.75",
+          "date": "18 déc. 2026",
+          "titre": "L'historique des cadeaux plus facile à trouver",
+          "nouveautes": [],
+          "correctifs": [
+            "L'historique des cadeaux n'était accessible que depuis Réglages, onglet Bilan et aide. Il a maintenant aussi son bouton dans l'onglet Profil et dans la page Budget, à côté du Bilan de l'année."
+          ]
+        },
         {
           "version": "0.74",
           "date": "18 déc. 2026",
