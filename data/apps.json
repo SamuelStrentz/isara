@@ -2251,11 +2251,23 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.71",
+      "version": "0.72",
       "ouvrir": "",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.72",
+          "date": "18 déc. 2026",
+          "titre": "Profil et groupes plus simples",
+          "nouveautes": [
+            "La photo de profil s'enregistre dès qu'on la choisit.",
+            "La carte « Mon profil » passe tout en haut de l'onglet Profil.",
+            "Dans un groupe, « Inviter quelqu'un » et « Événements » sont dans des tiroirs fermés par défaut (ouverts/fermés mémorisés pendant la session).",
+            "Surnom de groupe : chaque membre peut renommer un groupe pour lui seul (crayon dans le groupe). Nouvelle table Supabase group_aliases (lecture/écriture limitées à son auteur). Le propriétaire garde « Changer le vrai nom » pour tous."
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.71",
           "date": "18 déc. 2026",
