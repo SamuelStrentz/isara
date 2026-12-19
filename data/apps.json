@@ -2251,11 +2251,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.90",
+      "version": "0.91",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.91",
+          "date": "19 déc. 2026",
+          "titre": "Pastille en haut à droite",
+          "nouveautes": [],
+          "correctifs": [
+            "La pastille de sélection passe en haut à droite de la photo ; les cœurs de priorité reviennent à gauche et l'icône du lien s'écarte pour lui faire de la place."
+          ]
+        },
         {
           "version": "0.90",
           "date": "19 déc. 2026",
