@@ -2251,11 +2251,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.110",
+      "version": "0.111",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.111",
+          "date": "19 déc. 2026",
+          "titre": "Liste « Concerts & événements » retirée",
+          "nouveautes": [
+            "Le type de liste « Concerts & événements » n'est plus proposé à la création d'une liste (aucune liste de ce type n'existait)."
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.110",
           "date": "19 déc. 2026",
