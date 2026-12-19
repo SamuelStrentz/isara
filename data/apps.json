@@ -2251,11 +2251,22 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.104",
+      "version": "0.105",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.105",
+          "date": "19 déc. 2026",
+          "titre": "Liens Youpili remplacés par ceux des boutiques",
+          "nouveautes": [
+            "Un bandeau propose de remplacer les liens Youpili d'une liste par ceux des boutiques, d'un seul clic ; l'ancien lien est conservé.",
+            "Les cadeaux dont le lien ne marche plus portent l'étiquette « Lien à remplacer ».",
+            "Fonction link-fix : suit les redirections Youpili ; remplace automatiquement seulement pour les comptes qui l'ont accepté."
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.104",
           "date": "19 déc. 2026",
