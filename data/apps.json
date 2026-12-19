@@ -2251,11 +2251,21 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.86",
+      "version": "0.87",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.87",
+          "date": "19 déc. 2026",
+          "titre": "Filtres plus clairs avec les dossiers",
+          "nouveautes": [
+            "Dans une liste qui contient des dossiers, « Dossiers » a sa pastille sur une ligne à part, sous « Tous » et les filtres de priorité et de prix.",
+            "Dans la vue « Dossiers » et à l'intérieur d'un dossier, les filtres de priorité et de prix sont masqués : il ne reste que « Tous » et « Dossiers »."
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.86",
           "date": "19 déc. 2026",
