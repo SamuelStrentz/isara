@@ -2251,11 +2251,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.93",
+      "version": "0.95",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.95",
+          "date": "19 déc. 2026",
+          "titre": "Pas de doublon sur les réservations secrètes",
+          "nouveautes": [],
+          "correctifs": [
+            "Sur une liste à plusieurs, on ne peut pas réserver un cadeau déjà réservé par l'autre : « Quelqu'un s'en occupe déjà »"
+          ]
+        },
         {
           "version": "0.94",
           "date": "19 déc. 2026",
