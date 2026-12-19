@@ -2251,11 +2251,21 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.97",
+      "version": "0.98",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.98",
+          "date": "19 déc. 2026",
+          "titre": "Partage : la fiche s'ouvre",
+          "nouveautes": [
+            "Après « Partager vers Gratitude », la fiche du cadeau s'ouvre pour régler priorité, note, prix",
+            "Choix (ou création) d'un dossier à l'ajout, par « Partager » et en ajout manuel"
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.97",
           "date": "19 déc. 2026",
