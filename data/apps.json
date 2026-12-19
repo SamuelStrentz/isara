@@ -2251,11 +2251,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.83",
+      "version": "0.84",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.84",
+          "date": "19 déc. 2026",
+          "titre": "Dossiers sans barre",
+          "nouveautes": [],
+          "correctifs": [
+            "Sur la tuile d'un dossier, la barre foncée devant les cartes est retirée : il ne reste que le fond de couleur et les cartes."
+          ]
+        },
         {
           "version": "0.83",
           "date": "19 déc. 2026",
