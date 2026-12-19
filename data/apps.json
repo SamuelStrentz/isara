@@ -2251,11 +2251,21 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.98",
+      "version": "0.99",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.99",
+          "date": "19 déc. 2026",
+          "titre": "Partager : la fiche complète",
+          "nouveautes": [
+            "« Partager » : choix de la liste puis fiche complète préremplie (priorité, dossier, note)",
+            "Après l'ajout, la liste s'affiche en « Tous », triée par « Plus récents »"
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.98",
           "date": "19 déc. 2026",
