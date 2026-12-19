@@ -2251,11 +2251,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.95",
+      "version": "0.96",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.96",
+          "date": "19 déc. 2026",
+          "titre": "Tailles : fausse alerte",
+          "nouveautes": [],
+          "correctifs": [
+            "« Gorges du Fier » (ou tout mot « gorge ») ne déclenche plus la taille de soutien-gorge"
+          ]
+        },
         {
           "version": "0.95",
           "date": "19 déc. 2026",
