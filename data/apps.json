@@ -2251,11 +2251,24 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.79",
+      "version": "0.80",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.80",
+          "date": "19 déc. 2026",
+          "titre": "Listes à plusieurs",
+          "nouveautes": [
+            "Une liste peut être remplie à deux (ou plus) : le créateur invite quelqu'un de ses groupes avec le bouton « Partager ».",
+            "La personne invitée accepte ou refuse depuis l'accueil (carte d'invitation + notification), puis ajoute, modifie et supprime des idées avec le créateur.",
+            "« Ajouté par … » sur les idées des autres, notification quand une idée arrive, section « Listes à plusieurs » sur l'accueil, étiquette « à plusieurs » sur les listes partagées.",
+            "Seul le créateur invite, retire quelqu'un, déplace des idées ou supprime la liste ; chacun peut quitter.",
+            "Table list_editors (invitations, règles de sécurité), colonne items.added_by, fonctions can_edit_list, my_list_invites, migration 20261219_listes_partagees.sql."
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.79",
           "date": "19 déc. 2026",
