@@ -2251,11 +2251,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.108",
+      "version": "0.109",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.109",
+          "date": "19 déc. 2026",
+          "titre": "Recherche dans les listes",
+          "nouveautes": [
+            "Barre de recherche en haut de chaque liste : titre, boutique ou note"
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.108",
           "date": "19 déc. 2026",
