@@ -2251,11 +2251,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.102",
+      "version": "0.103",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.103",
+          "date": "19 déc. 2026",
+          "titre": "Suivi des cadeaux sur sa propre page",
+          "nouveautes": [
+            "Le suivi s'ouvre maintenant sur une page dédiée (carte « Suivi des cadeaux » dans Budget & suivi) au lieu d'un tiroir"
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.102",
           "date": "19 déc. 2026",
