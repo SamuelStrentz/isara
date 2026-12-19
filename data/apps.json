@@ -2251,11 +2251,22 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.107",
+      "version": "0.108",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.108",
+          "date": "19 déc. 2026",
+          "titre": "Cadeau retiré : le suivi est gardé",
+          "nouveautes": [
+            "Quand on retire d'une liste un cadeau déjà réservé, il disparaît de la liste mais reste dans le suivi de la personne qui l'avait réservé, avec la mention « Retiré de la liste ».",
+            "L'étape et le numéro de suivi sont conservés.",
+            "Colonne removed_at sur les cadeaux ; fonctions remove_item (archive si réservé ou suivi, sinon supprime) et my_removed_reserved."
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.107",
           "date": "19 déc. 2026",
