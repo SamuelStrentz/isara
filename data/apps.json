@@ -2251,11 +2251,21 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.101",
+      "version": "0.102",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.102",
+          "date": "19 déc. 2026",
+          "titre": "Suivi des cadeaux",
+          "nouveautes": [
+            "Onglet « Budget & suivi » : tiroir « Suivi des cadeaux » (privé) avec les cadeaux réservés rangés par personne",
+            "Étapes colorées : Réservé, Payé, En livraison (dates d'arrivée, numéro de suivi), Livré, Emballé"
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.101",
           "date": "19 déc. 2026",
