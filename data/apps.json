@@ -2251,11 +2251,21 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.105",
+      "version": "0.106",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.106",
+          "date": "19 déc. 2026",
+          "titre": "Suivi : cartes comme dans les listes",
+          "nouveautes": [
+            "Cadeaux de l'appli : même carte que dans les listes (prix, boutique, titre), en plus petit, avec bandeau d'étape",
+            "Cadeaux ajoutés à la main : pastilles avec l'étape"
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.105",
           "date": "19 déc. 2026",
