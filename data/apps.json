@@ -2251,11 +2251,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.92",
+      "version": "0.93",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.93",
+          "date": "19 déc. 2026",
+          "titre": "Bouton Dossiers plus discret",
+          "nouveautes": [],
+          "correctifs": [
+            "Le nombre de dossiers n'est plus dans une pastille colorée, qui faisait penser à une notification : c'est un simple chiffre gris."
+          ]
+        },
         {
           "version": "0.92",
           "date": "19 déc. 2026",
