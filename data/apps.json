@@ -2251,11 +2251,21 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.80",
+      "version": "0.81",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.81",
+          "date": "19 déc. 2026",
+          "titre": "Budget réparti à parts égales",
+          "nouveautes": [
+            "Dans Budget, le budget global est réparti à parts égales (par pas de 5 €) entre les personnes cochées, et se recalcule quand on en coche ou décoche une ou quand on change le total.",
+            "Quand on bouge le curseur d'une personne, sa part est « ajustée » et les autres se partagent le reste. Bouton « Répartir à parts égales » pour tout remettre à plat, et ligne « Réparti : X sur Y »."
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.80",
           "date": "19 déc. 2026",
