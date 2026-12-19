@@ -2251,11 +2251,24 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.82",
+      "version": "0.83",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.83",
+          "date": "19 déc. 2026",
+          "titre": "Dossiers plus simples",
+          "nouveautes": [
+            "Les dossiers s'ouvrent (correction d'un plantage)",
+            "La vue « Dossiers » montre aussi les cadeaux hors dossier",
+            "Le filtre « Dossiers » n'apparaît que s'il existe des dossiers (facultatif)",
+            "Images de dossier sans carte blanche",
+            "La rangée de filtres garde sa position"
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.82",
           "date": "19 déc. 2026",
