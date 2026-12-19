@@ -2257,6 +2257,16 @@
       "remarque": "",
       "versions": [
         {
+          "version": "0.94",
+          "date": "19 déc. 2026",
+          "titre": "Réservation secrète sur liste à plusieurs",
+          "nouveautes": [
+            "« Je le prends en secret » : réserver sur une liste à plusieurs sans que l'autre le voie ni soit notifié",
+            "« Ajouté par » affiché sur tous les cadeaux d'une liste à plusieurs"
+          ],
+          "correctifs": []
+        },
+        {
           "version": "0.93",
           "date": "19 déc. 2026",
           "titre": "Bouton Dossiers plus discret",
