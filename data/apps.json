@@ -2251,11 +2251,23 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.112",
+      "version": "0.113",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.113",
+          "date": "19 déc. 2026",
+          "titre": "Suivi des cadeaux : code et mode flou",
+          "nouveautes": [
+            "Code à 4 chiffres sur la page Suivi des cadeaux, valable sur tous les appareils ; la page se reverrouille quand on la quitte.",
+            "Mode flou : images, titres et prénoms floutés, mémorisé même après fermeture de l'appli ; un tap sur un cadeau le révèle.",
+            "La carte du Budget cache son résumé quand le code ou le flou est actif.",
+            "Table suivi_code (sans accès direct) et fonctions suivi_code_status, suivi_code_check (5 essais puis pause de 5 minutes), suivi_code_set, suivi_code_clear."
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.112",
           "date": "19 déc. 2026",
