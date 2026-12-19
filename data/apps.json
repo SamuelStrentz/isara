@@ -2251,11 +2251,22 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.111",
+      "version": "0.112",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.112",
+          "date": "19 déc. 2026",
+          "titre": "8 nouvelles médailles",
+          "nouveautes": [
+            "8 médailles : Premier dossier, Bien rangé, Cadeau remis, Tournée de cadeaux, Merci !, À plusieurs mains, Mon petit nom, Secret bien gardé (39 au total, avec les anciennes). « Soirée en vue » est mise de côté : la liste Concerts & événements a été retirée.",
+            "« Mémoire d'éléphant » compte maintenant les cadeaux marqués « Offert » ; « Coups de cœur » parle de cœurs.",
+            "My_badge_stats() : nouveaux compteurs (folders, given, thanks, coedit, aliases, secrets) ; migration 20261219_medailles_suite.sql."
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.111",
           "date": "19 déc. 2026",
