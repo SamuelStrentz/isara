@@ -2251,11 +2251,22 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.99",
+      "version": "0.100",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.100",
+          "date": "19 déc. 2026",
+          "titre": "Prix à jour, soldes et ruptures",
+          "nouveautes": [
+            "Chaque nuit, le serveur relit les liens des cadeaux : la carte affiche le prix actuel du site, avec « Solde » et l'ancien prix barré quand il baisse.",
+            "Un cadeau en rupture de stock sur le site porte le bandeau « Pas disponible pour le moment ».",
+            "Nouvelles colonnes live_price, live_was, live_stock sur les cadeaux, et fonction price-watch lancée chaque nuit."
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.99",
           "date": "19 déc. 2026",
