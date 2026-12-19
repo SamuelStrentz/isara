@@ -2251,11 +2251,22 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.78",
+      "version": "0.79",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.79",
+          "date": "19 déc. 2026",
+          "titre": "Dossiers : tu les crées toi-même",
+          "nouveautes": [
+            "Un bouton « + Dossier » apparaît à côté de « Sélectionner » dans la liste pour créer un dossier à la main."
+          ],
+          "correctifs": [
+            "La suggestion automatique de dossiers par catégorie est retirée : les dossiers ne se créent plus que par toi."
+          ]
+        },
         {
           "version": "0.78",
           "date": "19 déc. 2026",
