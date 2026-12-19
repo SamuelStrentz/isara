@@ -2251,11 +2251,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.100",
+      "version": "0.101",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.101",
+          "date": "19 déc. 2026",
+          "titre": "Soldes en rouge, ruptures en gris",
+          "nouveautes": [],
+          "correctifs": [
+            "Un cadeau en solde a un contour, une étiquette et un prix rouges ; un cadeau en rupture est entièrement grisé."
+          ]
+        },
         {
           "version": "0.100",
           "date": "19 déc. 2026",
