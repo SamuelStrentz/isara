@@ -2251,11 +2251,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.106",
+      "version": "0.107",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.107",
+          "date": "19 déc. 2026",
+          "titre": "Budget allégé",
+          "nouveautes": [
+            "Bilan de l'année et Historique des cadeaux ne sont plus dans l'onglet Budget & suivi : ils restent dans Profil > Réglages > Bilan et aide"
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.106",
           "date": "19 déc. 2026",
