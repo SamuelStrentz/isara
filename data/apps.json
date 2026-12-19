@@ -2251,11 +2251,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.85",
+      "version": "0.86",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.86",
+          "date": "19 déc. 2026",
+          "titre": "Cartes de dossier plus petites",
+          "nouveautes": [],
+          "correctifs": [
+            "Sur la tuile d'un dossier, les cartes sont plus petites et ne dépassent plus en bas."
+          ]
+        },
         {
           "version": "0.85",
           "date": "19 déc. 2026",
