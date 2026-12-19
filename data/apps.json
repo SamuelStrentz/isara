@@ -2251,11 +2251,23 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.91",
+      "version": "0.92",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.92",
+          "date": "19 déc. 2026",
+          "titre": "Dossiers sur leur propre page",
+          "nouveautes": [
+            "Les dossiers ont leur propre page : un bouton « Dossiers » en haut de la liste ouvre les tuiles, et chaque dossier s'ouvre sur une page avec ses filtres et sa flèche de retour.",
+            "« Sélectionner » se trouve dans le « … » de chaque cadeau ; une fois lancé, un appui sur les autres cadeaux suffit à les cocher."
+          ],
+          "correctifs": [
+            "La pastille de sélection sur les photos disparaît, le contour bleu des cadeaux cochés reste."
+          ]
+        },
         {
           "version": "0.91",
           "date": "19 déc. 2026",
