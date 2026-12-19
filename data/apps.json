@@ -2251,11 +2251,21 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.103",
+      "version": "0.104",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.104",
+          "date": "19 déc. 2026",
+          "titre": "Cadeaux hors appli dans le suivi",
+          "nouveautes": [
+            "Bouton « Ajouter un cadeau (hors appli) » : pour qui + nom du cadeau, mêmes étapes, dates et suivi",
+            "Tuiles plus petites (3 par ligne)"
+          ],
+          "correctifs": []
+        },
         {
           "version": "0.103",
           "date": "19 déc. 2026",
