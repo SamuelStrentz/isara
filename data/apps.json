@@ -2251,11 +2251,41 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.87",
+      "version": "0.90",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.90",
+          "date": "19 déc. 2026",
+          "titre": "Pastille plus discrète",
+          "nouveautes": [],
+          "correctifs": [
+            "La pastille de sélection est plus petite, et le bouton « Sélectionner » écrit sous chaque cadeau disparaît : le contour bleu suffit à voir ce qui est coché."
+          ]
+        },
+        {
+          "version": "0.89",
+          "date": "19 déc. 2026",
+          "titre": "Pastille de sélection et icône dossier",
+          "nouveautes": [
+            "Chaque cadeau de sa propre liste a une pastille ronde en haut à gauche de la photo : un appui coche le cadeau et lance la sélection, pour ranger ou déplacer plusieurs cadeaux. Le bouton « Sélectionner » est retiré (l'appui long fonctionne toujours).",
+            "Dans « Tous », une petite icône de dossier signale discrètement les cadeaux qui font déjà partie d'un dossier."
+          ],
+          "correctifs": [
+            "La vue « Dossiers » ne montre plus que les dossiers, sans les cadeaux qui n'en font pas partie."
+          ]
+        },
+        {
+          "version": "0.88",
+          "date": "19 déc. 2026",
+          "titre": "Filtres dans un dossier",
+          "nouveautes": [],
+          "correctifs": [
+            "Quand on ouvre un dossier, les filtres de priorité et de prix sont de nouveau disponibles ; ils restent masqués seulement dans la vue « Dossiers »."
+          ]
+        },
         {
           "version": "0.87",
           "date": "19 déc. 2026",
