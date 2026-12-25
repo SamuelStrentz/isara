@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-19",
+  "maj": "2026-12-25",
   "site": {
     "titre": "Nos applications",
     "groupe_exe": "À installer (1.x)",
@@ -2251,11 +2251,20 @@
       "plateformes": [
         "PWA"
       ],
-      "version": "0.113",
+      "version": "0.114",
       "ouvrir": "https://hudnoemie-ai.github.io/Gratitude-/#/",
       "telechargements": [],
       "remarque": "",
       "versions": [
+        {
+          "version": "0.114",
+          "date": "25 déc. 2026",
+          "titre": "Mot de passe oublié : le lien marche",
+          "nouveautes": [],
+          "correctifs": [
+            "Le lien de réinitialisation du mot de passe (et de confirmation d'adresse) n'était plus lu : l'appli le remplaçait par l'accueil à l'ouverture, donc la page « Nouveau mot de passe » ne s'affichait jamais. C'est corrigé."
+          ]
+        },
         {
           "version": "0.113",
           "date": "19 déc. 2026",
